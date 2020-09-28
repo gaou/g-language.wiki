@@ -31,7 +31,7 @@
 \\
 
 # Related Projects
-  * [[http://www.iab.keio.ac.jp/en/|Institute for Advanced Biosciences]]
+  * [Institute for Advanced Biosciences](http://www.iab.keio.ac.jp/en/)
   * [[http://www.g-language.org/gem/models/static.cgi|GEM System]]
   * [[http://www.g-language.org/GenomeProjector|GenomeProjector]]
   * [[http://www.g-language.org/PathwayProjector/|PathwayProjector]]
