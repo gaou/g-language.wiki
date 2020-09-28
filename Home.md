@@ -1,0 +1,104 @@
+# Welcome!
+The G-language Genome Analysis Environment is a generic genome analysis environment aiming to:
+  - Construct an integrated environment for the development of analysis software.
+  - Systematically accumulate existing analysis software methodologies for analysis and their results.
+  - Construct generic analysis packages that allow users to avoid redundancy in the process of analysis.
+
+
+
+G-language Genome Analysis Environment provides a greater variety of useful genome analysis tools compared to most existing analysis software packages, and is also easily pluggable.
+All of its tools are accessible as Perl modules .
+Its Bacteria Analysis System enables users to quickly and effectively analyze bacterial genomes by simply inputting their Genbank files. 
+Its Graphical User Interface is friendly to users who are unfamiliar with computer programming.
+Users can easily add programs to the G-language system as well as edit existing programs, when in need for additional analysis methods. 
+The G-language Genome Analysis Environment will save programming time, and will guide users into a higher level of genome informatics. 
+
+
+# News
+  * 2016/01/04 v.1.9.1 released!
+This release fixes a serious bug in translate() introduced in 1.9.0 release. See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2014/11/14 v.1.9.0 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2011/04/29 v.1.8.13 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2010/12/22 G-language Bookmarklet 0.7 released, with custom ring generator.
+  * 2010/10/07 G-language Bookmarklet updated to include Reflect.ws support. Documentations page is also updated with many documents. 
+  * 2010/08/27 v.1.8.12 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+
+  * 2010/07/22 Our latest publication for the REST/SOAP services is out in NAR Web Server Issue. "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([[http://www.ncbi.nlm.nih.gov/pubmed/20439313|PubMed]]).
+
+
+  * 2010/02/05 v.1.8.11 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2009/12/04 v.1.8.10 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2009/08/16 v.1.8.9 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2009/03/26 REST Web Service is released!
+See [[rest|the documentations]] for details.
+  * 2009/03/14 v.1.8.8 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2009/03/13 v.1.8.7 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2009/03/11 v.1.8.6 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2008/11/01 v.1.8.5 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+**__This version includes very important bug fix.__**
+  * 2008/07/07 MacOS X Leopard version 1.8.4 available!
+  * 2008/05/16 v.1.8.4 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2008/04/21 v.1.8.3 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2008/03/01 Book about G-language System is published ! (in Japanese)
+[[http://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/|Here is the link to Amazon.co.jp]].
+
+{{isbn978-4-501-62260-2.jpg|}}
+
+  * 2008/02/27 v.1.8.2 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2008/02/14 AJAX Document Center
+New AJAX Document Center is now available [[http://www.g-language.org/gdoc/|here]]!.
+  * 2008/02/14 v.1.8.1 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2008/01/09 v.1.8.0 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2007/11/15 v.1.7.8 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2007/11/05 v.1.7.7 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2007/10/30 MacOS X Leopard compatible version available!
+  * 2007/10/23 v.1.7.6 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2007/10/22 updated tutorials to reflect latest API.
+  * 2007/09/26 v.1.7.5 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2007/09/9 v.1.7.4 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2007/09/8 v.1.7.3 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2007/08/30 v.1.7.2 released!
+See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+  * 2007/08/28 Open-Bio-JP is featured in an article in Nikkei Biotech BTJ Journal.  ([[http://biotech.nikkeibp.co.jp/btjjn/pdf/btjjn0708b.pdf|only available in Japanese. PDF]])
+  * 2007/08/20 Two new tutorials ([[http://www.g-language.org/wiki/tutorialgcskewenglish|GC Skew]] and [[http://www.g-language.org/wiki/tutorialcodonusageenglish|Codon Usage]]) are posted.
+  * 2007/08/19 Added an [[http://www.g-language.org/wiki/IntroductionToG-languageEnglish|Introductory Tutorial]].
+  * 2007/08/16 Web-page renewal.
+
+  * 2007/07/20 v.1.7.1 released!
+See [[Changelog]] for details. ([[http://bioinformatics.org/project/?group_id=133|Download]]).
+
+  * 2007/06/11 MacOS X Tiger (Intel) binary released!
+Binary is available at the following URL. ([[http://www.g-language.org/data/G-languageGAE-1.6.10-MacOSX-Tiger-Intel.dmg|Download]]).
+
+You will find the following after installation. 
+/Applications/G-languageShell.app 
+
+If you have the previous version installed (1.6.2), delete the following prior to installation: 
+/Applications/G-language Interpreter.app 
+/usr/local/* 
+
+X11 is required. 
+
+If you want to use it in your Terminal, set the environmental variable as follows: 
+export PATH="/usr/local/g-language/bin:$PATH" 
