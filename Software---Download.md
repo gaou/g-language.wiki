@@ -1,6 +1,6 @@
-====== Download ======
+# Download
 
-===== lightweight version =====
+## lightweight version
 
   * [[http://search.cpan.org/search?query=Glite|Bio::Glite (available at CPAN)]]
 
