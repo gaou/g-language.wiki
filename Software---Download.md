@@ -11,7 +11,7 @@
 Note that you need to use "load" for genome loading instead of "new G", and $gb->seq() for retrieving sequence data instead of "$gb->{SEQ}". 
 ## standard Perl package & source code (for all UNIX) 
 
-  * [(tar ball package)](https://sourceforge.jp/projects/glang/files/|v.1.9.1)
+  * [v.1.9.1 (tar ball package)](https://sourceforge.jp/projects/glang/files/)
 
 This is a standard CPAN-style installer. Just do the following:
 
