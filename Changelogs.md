@@ -121,8 +121,8 @@ gcskew('embl:U00096');
   * fixed a bug that adds blank line when encountering very long feature entry in G::IO::GenBankO
   * deprecated the following methods:
 
-'codon_counter
-amino_counter'
+`  codon_counter
+amino_counter`
 
   * deleted the following methods:
 
