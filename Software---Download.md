@@ -52,7 +52,7 @@ KNOB runs on any Intel-compatible PC/Macs without affecting the installed OS. Si
 KNOB can also be run with virtualization software such as VMWare, Parallels, Qemu, coLinux, and etc.
 
 > By default KNOB runs in Japanese environment. To use KNOB in English environment, type the following when booting.
->>     knoppix lang=en
+>>    knoppix lang=en
 ##  Older Versions 
   * [older versions > v.1.6.9 are available here](http://sourceforge.jp/projects/glang/releases/?package_id=6163)
   * [older versions < v.1.6.9 are available here](http://bioinformatics.org/project/filelist.php?group_id=133)
