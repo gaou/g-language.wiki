@@ -54,7 +54,7 @@ KNOB can also be run with virtualization software such as VMWare, Parallels, Qem
 > By default KNOB runs in Japanese environment. To use KNOB in English environment, type the following when booting.
 >>     knoppix lang=en
 ##  Older Versions 
-  * [[http://sourceforge.jp/projects/glang/releases/?package_id=6163|older versions > v.1.6.9 are available here.]]
+  * [older versions > v.1.6.9 are available here](http://sourceforge.jp/projects/glang/releases/?package_id=6163)
   * [[http://bioinformatics.org/project/filelist.php?group_id=133|older versions < v.1.6.9 are available here.]]
   * [[http://www.g-language.org/data/G-languageGAE-1.6.10-MacOSX-Tiger-Intel.dmg|v.1.6.10 binary package (.dmg) for MacOS X Tiger]]
 
