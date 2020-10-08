@@ -340,39 +340,39 @@ most work just like sdb in G::DB::SDB.
 
 ## v.1.7.2    2007.08.30 
 
-        * now requires DBD::SQLite.
-        * fixed importing bugs in G::Seq::GCSkew.
-        * fixed File::ShareDir related bugs in glang and g2s
-        * fixed set_operon() to match the current RegulonDB format. (patch by Hiroyuki Nakamura. Thanx:)
-        * fixed line-break problem for $gb->output() (in G::IO::GenBankO)
-        * added -circular option to $gb->getseq(), $gb->get_gbkseq() (see help command for details)
-        * $gb->get_cdsseq() correctly handles joined CDS entry which spans across the ends of circular chromosome
-        * $gb->{CDS$n} is no longer separate: it is now an alias (reference or pointer) to corresponding $gb->{FEATURE$i}.
-        * using the above, $gb->{locus_tag name} and $gb->{gene name} now works! For example, in E.coli, all of the following can access the same data.
+  * now requires DBD::SQLite.
+  * fixed importing bugs in G::Seq::GCSkew.
+  * fixed File::ShareDir related bugs in glang and g2s
+  * fixed set_operon() to match the current RegulonDB format. (patch by Hiroyuki Nakamura. Thanx:)
+  * fixed line-break problem for $gb->output() (in G::IO::GenBankO)
+  * added -circular option to $gb->getseq(), $gb->get_gbkseq() (see help command for details)
+  * $gb->get_cdsseq() correctly handles joined CDS entry which spans across the ends of circular chromosome
+  * $gb->{CDS$n} is no longer separate: it is now an alias (reference or pointer) to corresponding $gb->{FEATURE$i}.
+  * using the above, $gb->{locus_tag name} and $gb->{gene name} now works! For example, in E.coli, all of the following can access the same data.
 
 `  $gb->{FEATURE4}->{translation}
    $gb->{CDS2}->{translation}
    $gb->{thrA}->{translation}
    $gb->{b0002}->{translation}`
 
-        * fixes in G::Prelude to take advantage of the above. For example, the following now works:
+  * fixes in G::Prelude to take advantage of the above. For example, the following now works:
 
 `  $gb->next_feature("thrA");
    $gb->get_geneseq("thrA");
    $gb->startcodon("thrA");
    $gb->before_startcodon("thrA");`
 
-        * added $gb->find(). This method allows to search within the genome database instance $gb. See help for details.
+  * added $gb->find(). This method allows to search within the genome database instance $gb. See help for details.
 
 ## v.1.7.1    2007.07.20 
 
-        * Perl 5.8 is required now.
-        * fixed persistant workspace bug for G-language Shell.
+  * Perl 5.8 is required now.
+  * fixed persistant workspace bug for G-language Shell.
 
 ## v.1.7.0    2007.07.10 
 
-        * added sample genomes
-        * merged G-language Manager and g2s.pl to the package
+  * added sample genomes
+  * merged G-language Manager and g2s.pl to the package
 
 # v.1.6.x 
 
