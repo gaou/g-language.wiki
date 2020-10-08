@@ -177,7 +177,7 @@ _codon_usage_printer`
   * updated gcsi() to version 2
   * added UNIX piping for G-language Shell. For example, now you can do the following:
 
-  $gb->find() |grep replication |head -n 5
+`   $gb->find() |grep replication |head -n 5`
 
 ## v.1.8.5    2008.11.01  
   *fixed a bug of seqinfo() in handling capitalized sequence data.
