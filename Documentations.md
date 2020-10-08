@@ -1,5 +1,6 @@
 # Document Center 
 ^ AJAX Document Center | [http://ws.g-language.org/gdoc/](http://ws.g-language.org/gdoc/)|
+
 Double click on an entry to see its documentation.
 # Tutorials 
 ^ Introduction to G-language GAE      | [[IntroductionToG-languageEnglish|English]]  | [[IntroductionToG-languageJapanese|Japanese]] |
