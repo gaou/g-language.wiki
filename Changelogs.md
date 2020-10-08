@@ -310,7 +310,6 @@ amino_counter`
   * minor modifications to G::DB::BDB
 
 ## v.1.7.3    2007.09.08 
-
        * p, say, puts are moved to G::Messenger (from G::Shell::Log) and are exported by default.
        * fixed line-break bug for $gb->output() (in G::IO::GenBankO) introduced by the 1.7.2 update.
        * made $gb->cds() depend on $gb->feature()
@@ -327,7 +326,7 @@ amino_counter`
        
 exported methods are:
 
-`                db_dbi
+               ` db_dbi
                  db_exists
                  db_path
                  db_set_path
