@@ -319,10 +319,10 @@ amino_counter`
                          -driver=>"mysql", 
                          -database=>"mus_musculus_core_46_36g", 
                          -host=>"ensembldb.ensembl.org", 
-                         -port=>3306, 
-                         -primarykey=>"gene_id"
-                        );
-  say $db->{239967}->{status};`
+                         -port=>3306,  
+                         -primarykey=>"gene_id" 
+                        ); 
+  say $db->{239967}->{status};` 
        
 exported methods are:
 
@@ -331,11 +331,11 @@ exported methods are:
                  db_path
                  db_set_path
                  db_save
-                 db_load`
+                 db_load
  
 most work just like sdb in G::DB::SDB.
 
-      *G::DB::GDBI, G::DB::GDBAPI (previous versions of Orochi) are removed.
+      * G::DB::GDBI, G::DB::GDBAPI (previous versions of Orochi) are removed.
 
 
 ## v.1.7.2    2007.08.30 
