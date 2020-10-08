@@ -89,7 +89,9 @@
   * opt_as_gb() now accepts filenames and accession numbers. For example, the following now works:
 <code perl>
 gcskew('NC_000913');
+
 gcskew('somewhere/hoge.gbk');
+
 gcskew('embl:U00096');
 </code>
   
