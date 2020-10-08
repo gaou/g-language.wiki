@@ -88,9 +88,9 @@
   * changed sequence retrieval from BioPerl to togoWS (about x5~x10 faster)
   * opt_as_gb() now accepts filenames and accession numbers. For example, the following now works:
 
-`  gcskew('NC_000913');
-gcskew('somewhere/hoge.gbk');
-gcskew('embl:U00096');`
+ `  gcskew('NC_000913');
+ gcskew('somewhere/hoge.gbk');
+ gcskew('embl:U00096');`
 
 
   * taken out g2s from the main distribution. g2s is now available at [http://www.g-language.org/g2s/](http://www.g-language.org/g2s/)
@@ -126,9 +126,9 @@ amino_counter`
 
   * deleted the following methods:
 
-`  codon_amino_counter
-_codon_amino_printer
-_codon_usage_printer`
+ `  codon_amino_counter
+ _codon_amino_printer
+ _codon_usage_printer`
 
 
 ## v.1.8.9    2009.08.16  
@@ -139,7 +139,7 @@ _codon_usage_printer`
   * added opt_inputType()
   * added URL support for readFile. Now you can do 
 
-`  print readFile('http://togows.dbcls.jp/entry/pubmed/12538262')`
+ `  print readFile('http://togows.dbcls.jp/entry/pubmed/12538262')`
 
   * bug fix around $gb->output() for format other than GenBank.
   * support for taxonomy annotation for GenBank files (header) (contributed by Haruo Suzuki)
@@ -177,7 +177,7 @@ _codon_usage_printer`
   * updated gcsi() to version 2
   * added UNIX piping for G-language Shell. For example, now you can do the following:
 
-`   $gb->find() |grep replication |head -n 5`
+ `   $gb->find() |grep replication |head -n 5`
 
 ## v.1.8.5    2008.11.01  
   * fixed a bug of seqinfo() in handling capitalized sequence data.
@@ -226,12 +226,12 @@ _codon_usage_printer`
   * help shows documentation when there is only one possible entry
   * G::IO now keeps the pointer to the last instance created by new G(), which can be accessed by lastInstance G() or lastInstance G::IO(). SubOpt::opt_as_gb() now returns this lastInstance when there is no argument specified, so you can now do analysis in G-language Shell without making a variable for the G instance, as follows:
 
-`  G > load ecoli
-  G > gcskew
-  [ecoli graph comes up]
-  G > load bsub
-  G > gcskew
-  [bsub graph comes up]`
+ `  G > load ecoli
+   G > gcskew
+   [ecoli graph comes up]
+   G > load bsub
+   G > gcskew
+   [bsub graph comes up]`
 
 
 ## v.1.8.0    2008.01.09  
