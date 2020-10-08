@@ -280,9 +280,9 @@ amino_counter`
   * added $gb->around_startcodon() and $gb->around_stopcodon()
   * removed G::Seq::Eliminate::eliminate_pat(). try the following instead:
 
-  foreach $cds ($gb->cds()){
+ `  foreach $cds ($gb->cds()){
       next if ($gb->around_startcodon($cds, 50, 50) =~ /pattern/);
-  }
+  }`
 
   *removed G::Seq::Eliminate::valid_CDS(). try the following instead:
 
