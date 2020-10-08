@@ -29,7 +29,7 @@ To download everything,
 
 ##  for MacOS X 10.5 (Leopard) Intel 
 
-  * [[http://www.g-language.org/data/G-languageGAE-1.8.4-MacOSX-Leopard-Intel.dmg|v.1.8.4 binary package (.dmg)]]
+  * [v.1.8.4 binary package (.dmg)](http://www.g-language.org/data/G-languageGAE-1.8.4-MacOSX-Leopard-Intel.dmg)
 
 This is a standard MacOS X Installer package, so download, double click on the installer, and follow the instructions. X11 is required for installation. After installation, you will find "G-languageShell" in the Application folder. 
 
