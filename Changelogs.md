@@ -120,6 +120,7 @@ gcskew('embl:U00096');
   * fixed a bug in handling join feature without feature attribute immediately before the sequence
   * fixed a bug that adds blank line when encountering very long feature entry in G::IO::GenBankO
   * deprecated the following methods:
+
 'codon_counter
 amino_counter'
 
