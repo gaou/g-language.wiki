@@ -92,6 +92,7 @@ gcskew('NC_000913');
 gcskew('somewhere/hoge.gbk');
 gcskew('embl:U00096');
 </code>
+
   
   * taken out g2s from the main distribution. g2s is now available at http://www.g-language.org/g2s/
   * updated the copyright date to 2010. Happy new year to all:)
