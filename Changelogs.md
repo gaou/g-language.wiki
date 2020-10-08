@@ -87,11 +87,11 @@
   * ? command is introduced to G-language Shell (equivalent to "help")
   * changed sequence retrieval from BioPerl to togoWS (about x5~x10 faster)
   * opt_as_gb() now accepts filenames and accession numbers. For example, the following now works:
-<code perl>
-gcskew('NC_000913');
+
+`  gcskew('NC_000913');
 gcskew('somewhere/hoge.gbk');
-gcskew('embl:U00096');
-</code>
+gcskew('embl:U00096');`
+
 
   * taken out g2s from the main distribution. g2s is now available at [http://www.g-language.org/g2s/](http://www.g-language.org/g2s/)
   * updated the copyright date to 2010. Happy new year to all:)
