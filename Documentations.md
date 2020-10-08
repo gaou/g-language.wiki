@@ -59,7 +59,7 @@ Double click on an entry to see its documentation.
 
 > This is the main article. Please cite this paper when you publish your research work using G-language System.
 
-* "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, //Journal of Pesticide Science//, 2006, 31(3):282-288([[http://www.jstage.jst.go.jp/article/jpestics/31/3/282/_pdf|PDF]]).
+  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, //Journal of Pesticide Science//, 2006, 31(3):282-288([[http://www.jstage.jst.go.jp/article/jpestics/31/3/282/_pdf|PDF]]).
 
 > This is a review describing G-language System and related software packages. Please also cite this article.
 
@@ -71,13 +71,13 @@ Double click on an entry to see its documentation.
 
 > This paper describes the REST/SOAP Web services of the G-language System.
 
-====== Further Reading ======
+# Further Reading 
 
 ^Review Articles^^^
 | Large-scale Modeling for Systems Biology | [[BIOforumEurope1|Japanese]] | [[http://www.g-language.org/data/gaou/doc/BIOforumEurope-54-55.pdf|English]]|
 | Visualizing Complex Omics Information | [[BioforumEurope2|Japanese]] | [[http://www.g-language.org/data/gaou/doc/BIOforumEurope-2008.pdf|English]]|
 
-====== Old versions ======
+# Old versions 
   * [[http://www.g-language.org/documentation.html|Old Page]]
 
 
