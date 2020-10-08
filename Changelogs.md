@@ -213,7 +213,7 @@ _codon_usage_printer`
   * added help -w for searching web services through BioMOBY.
   * added G::Tools::WebServices::ws for running BioMOBY web services.
   * this is mainly the result of[BioHackathon 2008](http://hackathon.dbcls.jp/). Philosophy behind this implementation is documented
- [here](http://hackathon.dbcls.jp/wiki/TestingBioMoby).
+  [here](http://hackathon.dbcls.jp/wiki/TestingBioMoby).
 
 ## v.1.8.1    2008.02.14  
   * mionor fix for dnawalk, genome_map3, circular_map for Genome Projector
