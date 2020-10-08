@@ -335,7 +335,7 @@ exported methods are:
  
 most work just like sdb in G::DB::SDB.
 
-      * G::DB::GDBI, G::DB::GDBAPI (previous versions of Orochi) are removed.
+       * G::DB::GDBI, G::DB::GDBAPI (previous versions of Orochi) are removed.
 
 
 ## v.1.7.2    2007.08.30 
