@@ -21,7 +21,7 @@ This is a standard CPAN-style installer. Just do the following:
 
 Cutting-edge development version is available at following URL:
 
-   * [[http://www.g-language.org/data/g-language/](http://www.g-language.org/data/g-language/)]
+   * [http://www.g-language.org/data/g-language/](http://www.g-language.org/data/g-language/)
 
 To download everything,
 
