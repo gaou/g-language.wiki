@@ -70,8 +70,8 @@ KNOB can also be run with virtualization software such as VMWare, Parallels, Qem
 
 > We do not have open CVS/SVN, and we do not have plans to open them.
 
-  * [[http://sourceforge.net/projects/g-language/|Development site (sourceforge.net)]]
-  * [[http://sourceforge.jp/projects/glang/|Development site (Japanese)]]
+  * [Development site (sourceforge.net)](https://sourceforge.net/projects/g-language/)
+  * [Development site (Japanese)](http://sourceforge.jp/projects/glang/)
   * [[http://bioinformatics.org/project/?group_id=133|Old development site (bioinformatics.org)]]
 
 
