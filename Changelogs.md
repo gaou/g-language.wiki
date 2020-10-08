@@ -4,14 +4,14 @@
 
 [[optimization|Optimization work in progress list]]
 
-===== v.1.9.2    in development =====
+## v.1.9.2    in development 
   * added .gbff extension to be interpreted as GenBank format
   * added protein_id shortcut in the G::IO structure
   * updated TogoWS URL
-===== v.1.9.1    2016.01.04 =====
+## v.1.9.1    2016.01.04 
   * bug fix in base_counter
   * fixed a serious bug in the previous revision, where the default codon table was set to be number 25 instead of 1
-===== v.1.9.0    2014.11.14  =====
+## v.1.9.0    2014.11.14  
   * added -amino option to to_fasta()
   * added -mean option to cumulative()
   * added -output=>"f" to nucleotide_periodicity()
@@ -45,7 +45,7 @@
   * Removed G::Tools::EMBOSS (merged to G::Tools::WebServices)
   * Removed requirements of SOAP::Lite, Bio::Perl, Graph::Layout::Aesthetic at installation
   * changed default behavior of G::Tools::Statistics::cor() to return Pearson linear correlation instead of R^2
-===== v.1.8.13    2011.04.29  =====
+## v.1.8.13    2011.04.29  
   * one2three and three2one are now exported (with amino acid sequence support)
   * bug fix for GenBank output of transl_except feature (lack of brackets) 
   * bug fix of G-language Shell that did not unlink tmp files
@@ -64,7 +64,7 @@
   * added support for multiple sequences to to_fasta()
   * added support for commands to readFile()
 
-===== v.1.8.12    2010.08.27  =====
+## v.1.8.12    2010.08.27  
   * corrected taxonomy for shortened description of bacilli, streptococcus, and synechococcus. (patch by haruo)
   * added KEGG/SwissProt parser to readFile();
   * bug fix for outputting partial gene locus info for complementary genes in GenBank format.
@@ -74,7 +74,7 @@
   * fixes for G::Seq::Codon.
   * support for linear chromosomes in circular_map() and introns and exons in genome_map3()
 
-===== v.1.8.11    2010.02.05  =====
+## v.1.8.11    2010.02.05  
   * Bug fix in G::Seq::Util::longest_ORF
   * Bug fix in handling multiple instances of FASTA/FASTQ data for multiple locus datasets.
   * Bug fix in handling single letter exon.
@@ -98,7 +98,7 @@ gcskew('embl:U00096');
   * removed G::Seq::Tandem::graphical_LTR_search (almost identical to seq2png)
   * removed deprecated "long sequence" and "without annotation" options of load()
 
-===== v.1.8.10    2009.12.04  =====
+## v.1.8.10    2009.12.04  
   * history is now persistent in G-language Shell
   * codon_usage now accepts tRNAscan-SE output
   * added support for contig: feature location in GenBank
@@ -130,7 +130,7 @@ _codon_amino_printer
 _codon_usage_printer
 </code>
 
-===== v.1.8.9    2009.08.16  =====
+## v.1.8.9    2009.08.16  
   * changed set_operon() to support DOOR database instead of ODB.
   * optimized G::Seq::Align
   * optimized G::Seq::AminoAcid
@@ -146,7 +146,7 @@ _codon_usage_printer
   * updates SubOpt to handle graph and data directories on a timely fashion 
   * added G::Seq::PatSearch::kmer_table() and cgr()
 
-===== v.1.8.8    2009.03.14  =====
+## v.1.8.8    2009.03.14  
   * fixed genome_map2() and plasmid_map() SVG generation.
   * added readFile() and writeFile(). see help for details.
   * updated $gb->intergenic() to include stable RNA genes as genetic elements, and modified genomicskew() accordingly.
@@ -158,14 +158,14 @@ _codon_usage_printer
   * stopped EXPORTing many methods starting with an underscore (_) that are only used within the modules.
   * added method_list() that returns an array of available G-language GAE functions.
 
-===== v.1.8.7    2009.03.13  =====
+## v.1.8.7    2009.03.13  
   * added -print=>1 option to $gb->find()
   * fixed bug of calc_pI(), peptide_mass(), nucleotide_periodicity(), palindrome(), codon_usage()
   * changed	the deafult behavior to	return fasta as a string as well as outputting to a file
   * updated set_operon() to match RegulonDB 6.0. added $genome->{$cds}->{operonEvidence} for E.coli. Moreover, about 200 bacterial genomes are now supported through Operon DataBase (ODB).
   * implemented togoWS(), interface to togoWS.
 
-===== v.1.8.6    2009.03.11  =====
+## v.1.8.6    2009.03.11  
   *fixed a bug in $gb->before_startcodon, after_startcodon, before_stopcodon, after_stopcodon, where the functions returned wrong sequence when the requested length was not available at sequence ends.
   *fixed a bug for	handling -type option in G::Seq::PatSearch and find_dif()
   *added G::Tools::Statistics::cumulative()
@@ -176,14 +176,14 @@ _codon_usage_printer
 
   $gb->find() |grep replication |head -n 5
 
-===== v.1.8.5    2008.11.01  =====
+## v.1.8.5    2008.11.01  
   *fixed a bug of seqinfo() in handling capitalized sequence data.
   *fixed $gb->output() bug in handling '%'
   *fixed multi-fasta related bug in G::IO::FastaI, and optimized
   *fixed gcf file permission
   *fixed a bug in GenBank parser. **WARNING: previous versions may not have correctly parsed "join" definitions that span for multiple lines.**
 
-===== v.1.8.4    2008.05.16  =====
+## v.1.8.4    2008.05.16  
   *added "rep_origin" feature support for rep_ori_ter()
   *refactored $gb->gene2id(), $gb->seq_info() and G::Seq::Util::seqinfo()
   *refactoring of G::IO::Handler
@@ -193,7 +193,7 @@ _codon_usage_printer
   *fixed a bug in G::DynamicLoader, which probably was not working for a long time...
   *MacOS X release now includes EMBOSS, blastall, blat, clustalw2 preinstalled.
 
-===== v.1.8.3    2008.04.21  =====
+## v.1.8.3    2008.04.21  
   *removed deprecated G::Seq::Usage, which was previously integrated to G::Seq::Codon
   *added error handling for G::Seq::GCskew::gcsi for when genome size is too small
   *$gb->find() is now case insensitive
@@ -205,13 +205,13 @@ _codon_usage_printer
   *added -at, -purine and -keto options for gcsi()
   *updated bundled genomes
 
-===== v.1.8.2    2008.02.27  =====
+## v.1.8.2    2008.02.27  
   *now requires MOBY::Client::Central
   *added help -w for searching web services through BioMOBY.
   *added G::Tools::WebServices::ws for running BioMOBY web services.
   *this is mainly the result of [[http://hackathon.dbcls.jp/|BioHackathon 2008]]. Philosophy behind this implementation is documented [[http://hackathon.dbcls.jp/wiki/TestingBioMoby|here]].
 
-===== v.1.8.1    2008.02.14  =====
+## v.1.8.1    2008.02.14  
   *mionor fix for dnawalk, genome_map3, circular_map for Genome Projector
   *G::Tools::GMap::generateGMap() can now handle levels greater than 6
   *HTML::Form now required for installation
@@ -230,18 +230,18 @@ _codon_usage_printer
   [bsub graph comes up]
 
 
-===== v.1.8.0    2008.01.09  =====
+## v.1.8.0    2008.01.09  
 
   *added -e option to G command (Shell). This is experimental.
   *fixed loading bug (for .glang directory) in glang command
   *fixed a bug in db_save
   *This release is for KNOB 4.0 only.
 
-====== v.1.7.x ======
+# v.1.7.x 
 
 
 
-===== v.1.7.8    2007.11.15  =====
+## v.1.7.8    2007.11.15  
   *introduced "load()" method, which is equivalent to "new G()", so something like the following is now preferred.
 
                 $gb = load "ecoli"
@@ -254,14 +254,14 @@ _codon_usage_printer
   *added -length option for G::Seq::PatSearch::oligomer_counter()
   *added G::Seq::PatSearch::signature() and updated G::Seq::Codon for documentation and for addition of Ew, P2, codon_mva, deletion of entropy_cu, entropy_scu, codon_pca. (thanks to Haruo Suzuki of Idaho Univ.!)
 
-===== v.1.7.7    2007.11.05  =====
+## v.1.7.7    2007.11.05  
   *fixed bugs in find_dif(), find_ter(), find_dnaAbox() introduced or upgraded in 1.7.6.
   *removed G::Tools::KEGG_API3 (merged with G::Tools::KEGG_API)
   *lazy loading of external modules to achieve x2~x3 faster loading using x2-x3 less memory.
   *first integration of Infinity (distributed computing) modules.
   *code optimization. Now entire packages is less than 30,000 lines
 
-===== v.1.7.6    2007.10.23  =====
+## v.1.7.6    2007.10.23  
   *fixed a bug in 1.7.5 installer
   *removed G::Seq::PatSearch::find_seq()
   *added G::Seq::PatSearch::oligomer_search(), and updated other functions in this class to use this function. Now oligomer_counter() can search oligomers using degenerate nucleotide alphabet or regular expressions. See the help for these functions for details.
@@ -272,7 +272,7 @@ _codon_usage_printer
   *added circular_map(), a very good-looking SVG image generator by Nobuhiro Kido, used in GenomeProjector.
   *added dnawalk(), by Keita Ikegami, used in GenomeProjector.
 
-===== v.1.7.5    2007.09.26 =====
+## v.1.7.5    2007.09.26 
   *added $gb->around_startcodon() and $gb->around_stopcodon()
   *removed G::Seq::Eliminate::eliminate_pat(). try the following instead:
 
@@ -296,7 +296,7 @@ _codon_usage_printer
   *G::System::STeP is now deprecated.
 
 
-===== v.1.7.4    2007.09.09 =====
+## v.1.7.4    2007.09.09 
   *G::Prelude is renamed to G::IO::Handler
   *G::Skyline is renamed to G::IO
   *moved G::IO::Bioperl::convert to G::IO::_bp2gb. removed G::IO::Bioperl.
@@ -305,7 +305,7 @@ _codon_usage_printer
   *G::DB::Boranch is merged with G::DB::SDB and is removed.
   *minor modifications to G::DB::BDB
 
-===== v.1.7.3    2007.09.08 =====
+## v.1.7.3    2007.09.08 
 
        *p, say, puts are moved to G::Messenger (from G::Shell::Log) and are exported by default.
        *fixed line-break bug for $gb->output() (in G::IO::GenBankO) introduced by the 1.7.2 update.
@@ -335,7 +335,7 @@ most work just like sdb in G::DB::SDB.
       *G::DB::GDBI, G::DB::GDBAPI (previous versions of Orochi) are removed.
 
 
-===== v.1.7.2    2007.08.30 =====
+## v.1.7.2    2007.08.30 
 
         *now requires DBD::SQLite.
         *fixed importing bugs in G::Seq::GCSkew.
@@ -361,19 +361,19 @@ most work just like sdb in G::DB::SDB.
 
         *added $gb->find(). This method allows to search within the genome database instance $gb. See help for details.
 
-===== v.1.7.1    2007.07.20 =====
+## v.1.7.1    2007.07.20 
 
         *Perl 5.8 is required now.
         *fixed persistant workspace bug for G-language Shell.
 
-===== v.1.7.0    2007.07.10 =====
+## v.1.7.0    2007.07.10 
 
         *added sample genomes
         *merged G-language Manager and g2s.pl to the package
 
-====== v.1.6.x ======
+# v.1.6.x 
 
-===== v.1.6.13   2007.07.07 =====
+## v.1.6.13   2007.07.07 
 
         *enabled searching for all modules with help -s|-g|-b without any keyword
         *G::Tools::GMap::generateGMap stopped tiling in the x-direction by default
@@ -384,7 +384,7 @@ most work just like sdb in G::DB::SDB.
         *added gcsi()
         *added -filter option to find_ori_ter()
 
-===== v.1.6.12   2007.06.23 =====
+## v.1.6.12   2007.06.23 
         *added clear_cache command to G-language Shell
         *Math::FFT is now required.
         *removed the following deprecated modules
@@ -399,7 +399,7 @@ most work just like sdb in G::DB::SDB.
         *moved all methods related to GenomeMap to G::Seq::GenomeMap class
         *added genome_map3
 
-===== v.1.6.11   2007.06.13 =====
+## v.1.6.11   2007.06.13 
 
         *added documentation to G::Seq::Primitive
         *added shuffleseq method
@@ -410,12 +410,12 @@ most work just like sdb in G::DB::SDB.
         *added Rcmd::Normality. $rcmd->normtest performs test of normality using Anderson-Darling, Kolmogorov-Smirnov Lilliefors, or Shapiro-Wilk method.
         *modified Rcmd to have $rcmd->set_mode() for temporary usage. Rcmd now inherits Rcmd::Clustering and Rcmd::Normality
 
-===== v.1.6.10   2007.06.10 =====
+## v.1.6.10   2007.06.10 
 
         *bug fixes of G-language Shell. 
         *packaging for MacOS X 10.4 (Intel)
 
-===== v.1.6.9    2007.06.07 =====
+## v.1.6.9    2007.06.07 
 
         *added G::Tools::Statistics. exported methods are:
 
@@ -434,7 +434,7 @@ most work just like sdb in G::DB::SDB.
 
 where cor include options for Spearman's, Pearson's, and Kendall's methods, and ttest supports both independent and paired Student's t-test.
 
-===== v.1.6.8    2007.06.06 =====
+## v.1.6.8    2007.06.06 
 
         *cleaned up the codes of G-language Shell
         *logging features are moved to G::Shell::Log logging now works quite nicely
@@ -446,7 +446,7 @@ where cor include options for Spearman's, Pearson's, and Kendall's methods, and 
 
         *Fixed a bug in EMBL parser (multiple-locus, join)
 
-===== v.1.6.7    2007.06.05 =====
+## v.1.6.7    2007.06.05 
 
         *added $gb->rRNA(), $gb->tRNA(), $gb->gene() or  $gb->feature("rRNA"), $gb->feature("tRNA"), $gb->feature("gene") or $gb->feature("any feature type") which functions like $gb->cds()
 
@@ -455,18 +455,18 @@ where cor include options for Spearman's, Pearson's, and Kendall's methods, and 
         *added manual for 35 "prelude" methods
         *removed G::G.pm
 
-===== v.1.6.6    2007.06.01 =====
+## v.1.6.6    2007.06.01 
 
         * Added G::Shell::EUtils
         * This module provides pubmed and entrez commands to search through NCBI Entrez from G-language Shell use the help function of G-language Shell for details.
 
-===== v.1.6.5    2007.05.31 =====
+## v.1.6.5    2007.05.31 
 
         * Added help command to G-language Shell
         * Added G::Shell::Help to do the above purpose
         * help also searches for Bioperl functions :-)
 
-===== v.1.6.4    2007.05.29 =====
+## v.1.6.4    2007.05.29 
 
         * First package using Module::Install
         * SIGINT (Control-C) trap in Shell
@@ -480,27 +480,27 @@ where cor include options for Spearman's, Pearson's, and Kendall's methods, and 
 	set_strand
 	genes_from_ori
 
-===== v.1.6.3    2007.01.12 =====
+## v.1.6.3    2007.01.12 
 
         * G::Seq::, G::SystemsBiology::, G::Tools:: classes now use SelfLoader. This resulted in 20% speed-up.
 
-===== v.1.6.2    2006.05.13 =====
+## v.1.6.2    2006.05.13 
 
         * porting to MacOS X
 
-===== v.1.6.1    2006.04.11 =====
+## v.1.6.1    2006.04.11 
 
         * porting to KNOB (Knoppix for Bio)
 
-====== < v.1.6 ======
+# < v.1.6 
 
-===== v.1.4.9    2004.11.14 =====
+## v.1.4.9    2004.11.14 
 
    * porting to Windows (final version for Windows) 
 We are no longer supporting Windows
     * Included G-language Shell (Interpreter)
 
-===== v.1.1.0    2002.07.31 =====
+## v.1.1.0    2002.07.31 
 
   * micro module core
 The former 'Prelude' core has been subdivided into micro module cores each responsible for specific functions. This enables more Object Oriented style of architecture, and better flexibility in plugging. Another advantage is to use Skyline core functions without doing 'use G;'. This can be alternatively called internally as 'use G::Skyline'.
@@ -551,6 +551,6 @@ Because BSML output is enabled, annotated G object can directly be put into the 
   * Bug fix and addition of modules
 Bug in Prelude ($gb->del_key(), parsing of FT w/o value, -w switch compliancy) is fixed, and several new modules are incorporated into the Odyssey functions layer. The documentations for the new functions will be available at our website by the official release of version 2.
 
-===== v.1.0.0    2001.09.11 =====
+## v.1.0.0    2001.09.11 
 
         * initial relase
