@@ -378,49 +378,49 @@ most work just like sdb in G::DB::SDB.
 
 ## v.1.6.13   2007.07.07 
 
-        * enabled searching for all modules with help -s|-g|-b without any keyword
-        * G::Tools::GMap::generateGMap stopped tiling in the x-direction by default
-        * moved view_cds from G::Seq::GCskew to G::Seq::Util
-        * fixed the appearance of help -g
-        * tidying up of the codes of G::Seq::Util
-        * added -cumulative option for gcskew(), and cum_gcskew() is deprecated.
-        * added gcsi()
-        * added -filter option to find_ori_ter()
+  * enabled searching for all modules with help -s|-g|-b without any keyword
+  * G::Tools::GMap::generateGMap stopped tiling in the x-direction by default
+  * moved view_cds from G::Seq::GCskew to G::Seq::Util
+  * fixed the appearance of help -g
+  * tidying up of the codes of G::Seq::Util
+  * added -cumulative option for gcskew(), and cum_gcskew() is deprecated.
+  * added gcsi()
+  * added -filter option to find_ori_ter()
 
 ## v.1.6.12   2007.06.23 
-        * added clear_cache command to G-language Shell
-        * Math::FFT is now required.
-        * removed the following deprecated modules
+  * added clear_cache command to G-language Shell
+  * Math::FFT is now required.
+  * removed the following deprecated modules
 
 `        G::SystemsBiology::Serizawa
          G::SystemsBiology::EcellReader
          G::SystemsBiology::Pathway
          G::Tools::RCluster (this is moved to Rcmd::Clustering`
 
-        * fixed line length bug in Rcmd.pm
-        * added G::Tools::GMap for generating Google Map View
-        * moved all methods related to GenomeMap to G::Seq::GenomeMap class
-        * added genome_map3
+  * fixed line length bug in Rcmd.pm
+  * added G::Tools::GMap for generating Google Map View
+  * moved all methods related to GenomeMap to G::Seq::GenomeMap class
+  * added genome_map3
 
 ## v.1.6.11   2007.06.13 
 
-        * added documentation to G::Seq::Primitive
-        * added shuffleseq method
-        * made the "did you mean?" prediction of "help" smarter.
-        * help -s now showing abstract of the searched methods updated documentations to match this.
-        * added Ruby-style "p" for G-language Shell which prints the formatted data structures. "puts" also works in Ruby-style, and Perl6 "say" is a nice replacement of print, which prints lists separated by comma and also ending with a newline.
-        * added Rcmd::Clutering: $rcmd->kmeans(), $rcmd->som(), $rcmd->hclust() added. see help document for details.
-        * added Rcmd::Normality. $rcmd->normtest performs test of normality using Anderson-Darling, Kolmogorov-Smirnov Lilliefors, or Shapiro-Wilk method.
-        * modified Rcmd to have $rcmd->set_mode() for temporary usage. Rcmd now inherits Rcmd::Clustering and Rcmd::Normality
+  * added documentation to G::Seq::Primitive
+  * added shuffleseq method
+  * made the "did you mean?" prediction of "help" smarter.
+  * help -s now showing abstract of the searched methods updated documentations to match this.
+  * added Ruby-style "p" for G-language Shell which prints the formatted data structures. "puts" also works in Ruby-style, and Perl6 "say" is a nice replacement of print, which prints lists separated by comma and also ending with a newline.
+  * added Rcmd::Clutering: $rcmd->kmeans(), $rcmd->som(), $rcmd->hclust() added. see help document for details.
+  * added Rcmd::Normality. $rcmd->normtest performs test of normality using Anderson-Darling, Kolmogorov-Smirnov Lilliefors, or Shapiro-Wilk method.
+  * modified Rcmd to have $rcmd->set_mode() for temporary usage. Rcmd now inherits Rcmd::Clustering and Rcmd::Normality
 
 ## v.1.6.10   2007.06.10 
 
-        * bug fixes of G-language Shell. 
-        * packaging for MacOS X 10.4 (Intel)
+  * bug fixes of G-language Shell. 
+  * packaging for MacOS X 10.4 (Intel)
 
 ## v.1.6.9    2007.06.07 
 
-        * added G::Tools::Statistics. exported methods are:
+  * added G::Tools::Statistics. exported methods are:
 
 `                mean
                  sum
