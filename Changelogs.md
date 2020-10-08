@@ -284,7 +284,7 @@ amino_counter`
       next if ($gb->around_startcodon($cds, 50, 50) =~ /pattern/);
   }`
 
-  *removed G::Seq::Eliminate::valid_CDS(). try the following instead:
+  * removed G::Seq::Eliminate::valid_CDS(). try the following instead:
 
 `   foreach $cds ($gb->cds()){
       my $genelength = length($gb->get_geneseq($cds))
