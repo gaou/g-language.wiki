@@ -539,6 +539,7 @@ SubOpt protocol is also enhanced so that now it can take bioperl object as well 
           gcskew($bioperl, -window=>1000, -output=>"show");`
 
   * new interpreter for loading options
+
 Multiple options can now be used. For example, 
 
 `   $gb = new G("hoge.embl", "EMBL", "no msg", "without annotation", "longest ORF annotation", "multiple locus");`
