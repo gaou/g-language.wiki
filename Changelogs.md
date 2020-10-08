@@ -310,10 +310,10 @@ amino_counter`
   * minor modifications to G::DB::BDB
 
 ## v.1.7.3    2007.09.08 
-       * p, say, puts are moved to G::Messenger (from G::Shell::Log) and are exported by default.
-       * fixed line-break bug for $gb->output() (in G::IO::GenBankO) introduced by the 1.7.2 update.
-       * made $gb->cds() depend on $gb->feature()
-       * G::DB::BDB (codename: Bluebird and Orochi) implemented. Something like following works now:)
+   * p, say, puts are moved to G::Messenger (from G::Shell::Log) and are exported by default.
+   * fixed line-break bug for $gb->output() (in G::IO::GenBankO) introduced by the 1.7.2 update.
+   * made $gb->cds() depend on $gb->feature()
+   * G::DB::BDB (codename: Bluebird and Orochi) implemented. Something like following works now:)
 
  `  $db = db_load("gene",  
                       -driver=>"mysql", 
