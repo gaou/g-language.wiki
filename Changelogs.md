@@ -286,10 +286,10 @@ amino_counter`
 
   *removed G::Seq::Eliminate::valid_CDS(). try the following instead:
 
-  foreach $cds ($gb->cds()){
+`   foreach $cds ($gb->cds()){
       my $genelength = length($gb->get_geneseq($cds))
       next if ($genelength > 10000 || $genelength < 20);
-  }
+  }`
 
   * moved G::Seq::Eliminate::eliminate_atg to G::Seq::Util::filter_cds_by_atg. G::Seq::Eliminate is deprecated.
   * removed maskseq, pasteseq, cds_echo, print_gene_function_list, atgcon from G::Seq::Util
@@ -316,23 +316,23 @@ amino_counter`
        * made $gb->cds() depend on $gb->feature()
        * G::DB::BDB (codename: Bluebird and Orochi) implemented. Something like following works now:)
 
-  $db = db_load("gene",  
+`  $db = db_load("gene",  
                       -driver=>"mysql", 
                       -database=>"mus_musculus_core_46_36g", 
                       -host=>"ensembldb.ensembl.org", 
                       -port=>3306, 
                       -primarykey=>"gene_id"
                      );
-  say $db->{239967}->{status};
+  say $db->{239967}->{status};`
        
 exported methods are:
 
-                 db_dbi
+`                db_dbi
                  db_exists
                  db_path
                  db_set_path
                  db_save
-                 db_load
+                 db_load`
  
 most work just like sdb in G::DB::SDB.
 
@@ -351,17 +351,17 @@ most work just like sdb in G::DB::SDB.
         * $gb->{CDS$n} is no longer separate: it is now an alias (reference or pointer) to corresponding $gb->{FEATURE$i}.
         * using the above, $gb->{locus_tag name} and $gb->{gene name} now works! For example, in E.coli, all of the following can access the same data.
 
-  $gb->{FEATURE4}->{translation}
-  $gb->{CDS2}->{translation}
-  $gb->{thrA}->{translation}
-  $gb->{b0002}->{translation}
+`  $gb->{FEATURE4}->{translation}
+   $gb->{CDS2}->{translation}
+   $gb->{thrA}->{translation}
+   $gb->{b0002}->{translation}`
 
         * fixes in G::Prelude to take advantage of the above. For example, the following now works:
 
-  $gb->next_feature("thrA");
-  $gb->get_geneseq("thrA");
-  $gb->startcodon("thrA");
-  $gb->before_startcodon("thrA");
+`  $gb->next_feature("thrA");
+   $gb->get_geneseq("thrA");
+   $gb->startcodon("thrA");
+   $gb->before_startcodon("thrA");`
 
         * added $gb->find(). This method allows to search within the genome database instance $gb. See help for details.
 
@@ -393,10 +393,10 @@ most work just like sdb in G::DB::SDB.
         * Math::FFT is now required.
         * removed the following deprecated modules
 
-         G::SystemsBiology::Serizawa
+`        G::SystemsBiology::Serizawa
          G::SystemsBiology::EcellReader
          G::SystemsBiology::Pathway
-         G::Tools::RCluster (this is moved to Rcmd::Clustering
+         G::Tools::RCluster (this is moved to Rcmd::Clustering`
 
         * fixed line length bug in Rcmd.pm
         * added G::Tools::GMap for generating Google Map View
@@ -423,7 +423,7 @@ most work just like sdb in G::DB::SDB.
 
         * added G::Tools::Statistics. exported methods are:
 
-                 mean
+`                mean
                  sum
                  variance
                  standard_deviation
@@ -434,7 +434,7 @@ most work just like sdb in G::DB::SDB.
                  median
                  least_squares_fit
                  cor
-                 ttest
+                 ttest`
 
 where cor include options for Spearman's, Pearson's, and Kendall's methods, and ttest supports both independent and paired Student's t-test.
 
