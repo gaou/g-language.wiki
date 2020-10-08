@@ -513,13 +513,13 @@ G::Skyline inherits G::IO::GenBankO, which inherits G::IO::GenBankI, which inher
 
 The following is the explanation of [new|altered] modules:
 
-  G.pm              Inherits G::Skyline. Now only responsible for 'new G()' options and output options
+` G.pm              Inherits G::Skyline. Now only responsible for 'new G()' options and output options
   G::Prelude        Core of core. Base class with manipulation methods only.
   G::IO::GenBankI   Inherits G::Prelude. Embedded with GenBank parsers.
   G::IO::GenBankO   Inherits G::GenBankI. Responsible for GenBank flatfile output.     
   G::IO::Bioperl    Responsible for the conversion of Bio::Seq::RichSeq to G::Skyline
   G::IO::Annotation Embedded with annotation functions
-  G::Skyline        Dummy class that multiply inherit the above classes
+  G::Skyline        Dummy class that multiply inherit the above classes`
 
 complement() and translate() are moved to G::Seq::Primitive so that they can be 'use'-ed internally from odyssey modules.
 
@@ -528,20 +528,20 @@ As stated above, with stronger object oriented form, it is easier to expand the 
   * enhanced bioperl porting
 Conversion of Bio::Seq::RichSeq object to G::Skyline object is further enhanced, now almost perfectly mirroring including the header and the 'join' field.
         
-   G::IO::Bioperl::convert(struct Bio::Seq::RichSeq, struct G::Skyline); 
+` G::IO::Bioperl::convert(struct Bio::Seq::RichSeq, struct G::Skyline);`
 
 easily converts the bioperl object.
 
 SubOpt protocol is also enhanced so that now it can take bioperl object as well as G object. Therefore, all odyssey functions can be directly accessed from bioperl as follows:
 
-          $in = new Bio::SeqIO('-file'=>"hoge.embl");
+`         $in = new Bio::SeqIO('-file'=>"hoge.embl");
           $bioperl = $in->next_seq();
-          gcskew($bioperl, -window=>1000, -output=>"show");
+          gcskew($bioperl, -window=>1000, -output=>"show");`
 
   * new interpreter for loading options
 Multiple options can now be used. For example, 
 
-   $gb = new G("hoge.embl", "EMBL", "no msg", "without annotation", "longest ORF annotation", "multiple locus");
+`   $gb = new G("hoge.embl", "EMBL", "no msg", "without annotation", "longest ORF annotation", "multiple locus");`
 
 is now possible. Order can be random.
 
