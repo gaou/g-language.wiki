@@ -45,7 +45,7 @@ This is a standard MacOS X Installer package, so download, double click on the i
 
   * Download the CD/DVD image from the KNOPPIX for Bio Project website ([English](http://knob.sourceforge.jp/en), [Japanese](http://knob.sourceforge.jp/ja))
 
-KNOPPIX for Bio (KNOB) is one CD-bootable Linux for bioinformatics based on [KNOPPIX-JP](http://unit.aist.go.jp/itri/knoppix/index-en.html|KNOPPIX-JP)]. KNOB has many bioinformatics tools preinstalled, like BioRuby, BioPerl, Biopython, EMBOSS, ClustalW, BLAST, FASTA, G-language, R, Bioconductor, Taverna, etc...
+KNOPPIX for Bio (KNOB) is one CD-bootable Linux for bioinformatics based on [KNOPPIX-JP](http://unit.aist.go.jp/itri/knoppix/index-en.html|KNOPPIX-JP). KNOB has many bioinformatics tools preinstalled, like BioRuby, BioPerl, Biopython, EMBOSS, ClustalW, BLAST, FASTA, G-language, R, Bioconductor, Taverna, etc...
 
 KNOB runs on any Intel-compatible PC/Macs without affecting the installed OS. Since the G-language Project does not support the Windows platform, Windows users are recommended to use KNOB instead. 
 
