@@ -422,7 +422,7 @@ most work just like sdb in G::DB::SDB.
 
   * added G::Tools::Statistics. exported methods are:
 
-`                mean
+　             ` mean
                  sum
                  variance
                  standard_deviation
