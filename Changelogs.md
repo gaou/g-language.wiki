@@ -439,44 +439,44 @@ where cor include options for Spearman's, Pearson's, and Kendall's methods, and 
 
 ## v.1.6.8    2007.06.06 
 
-        * cleaned up the codes of G-language Shell
-        * logging features are moved to G::Shell::Log logging now works quite nicely
-        * modified the loading message
-        * '-h' option shows help message for G command
+  * cleaned up the codes of G-language Shell
+  * logging features are moved to G::Shell::Log logging now works quite nicely
+  * modified the loading message
+  * '-h' option shows help message for G command
 
-        * removed "without annotation" option for new G()
-        * removed "long sequence" option for new G()
+  * removed "without annotation" option for new G()
+  * removed "long sequence" option for new G()
 
-        * Fixed a bug in EMBL parser (multiple-locus, join)
+  * Fixed a bug in EMBL parser (multiple-locus, join)
 
 ## v.1.6.7    2007.06.05 
 
-        * added $gb->rRNA(), $gb->tRNA(), $gb->gene() or  $gb->feature("rRNA"), $gb->feature("tRNA"), $gb->feature("gene") or $gb->feature("any feature type") which functions like $gb->cds()
+  * added $gb->rRNA(), $gb->tRNA(), $gb->gene() or  $gb->feature("rRNA"), $gb->feature("tRNA"), $gb->feature("gene") or $gb->feature("any feature type") which functions like $gb->cds()
 
-        * added $gb->previous_feature(), $gb->next_feature(), $gb->previous_cds(), $gb->next_cds() which returns the feature ID of the next or previous features or CDS. See help for details.
+  * added $gb->previous_feature(), $gb->next_feature(), $gb->previous_cds(), $gb->next_cds() which returns the feature ID of the next or previous features or CDS. See help for details.
 
-        * added manual for 35 "prelude" methods
-        * removed G::G.pm
+  * added manual for 35 "prelude" methods
+  * removed G::G.pm
 
 ## v.1.6.6    2007.06.01 
 
-        * Added G::Shell::EUtils
-        * This module provides pubmed and entrez commands to search through NCBI Entrez from G-language Shell use the help function of G-language Shell for details.
+  * Added G::Shell::EUtils
+  * This module provides pubmed and entrez commands to search through NCBI Entrez from G-language Shell use the help function of G-language Shell for details.
 
 ## v.1.6.5    2007.05.31 
 
-        * Added help command to G-language Shell
-        * Added G::Shell::Help to do the above purpose
-        * help also searches for Bioperl functions :-)
+  * Added help command to G-language Shell
+  * Added G::Shell::Help to do the above purpose
+  * help also searches for Bioperl functions :-)
 
 ## v.1.6.4    2007.05.29 
 
-        * First package using Module::Install
-        * SIGINT (Control-C) trap in Shell
-	* added many shell commands for Shell
-	* caching of genome data, which speeds up the system by 5-10 fold
-        * use "no cache" option to use no caching, "force cache" option to rebuild cache in new G() when necessary.
-        * added the following methods
+  * First package using Module::Install
+  * SIGINT (Control-C) trap in Shell
+  * added many shell commands for Shell
+  * caching of genome data, which speeds up the system by 5-10 fold
+  * use "no cache" option to use no caching, "force cache" option to rebuild cache in new G() when necessary.
+  * added the following methods
 
 	query_arm
 	dist_in_cc
@@ -485,23 +485,23 @@ where cor include options for Spearman's, Pearson's, and Kendall's methods, and 
 
 ## v.1.6.3    2007.01.12 
 
-        * G::Seq::, G::SystemsBiology::, G::Tools:: classes now use SelfLoader. This resulted in 20% speed-up.
+  * G::Seq::, G::SystemsBiology::, G::Tools:: classes now use SelfLoader. This resulted in 20% speed-up.
 
 ## v.1.6.2    2006.05.13 
 
-        * porting to MacOS X
+  * porting to MacOS X
 
 ## v.1.6.1    2006.04.11 
 
-        * porting to KNOB (Knoppix for Bio)
+  * porting to KNOB (Knoppix for Bio)
 
 # < v.1.6 
 
 ## v.1.4.9    2004.11.14 
 
-   * porting to Windows (final version for Windows) 
+  * porting to Windows (final version for Windows) 
 We are no longer supporting Windows
-    * Included G-language Shell (Interpreter)
+  * Included G-language Shell (Interpreter)
 
 ## v.1.1.0    2002.07.31 
 
@@ -556,4 +556,4 @@ Bug in Prelude ($gb->del_key(), parsing of FT w/o value, -w switch compliancy) i
 
 ## v.1.0.0    2001.09.11 
 
-        * initial relase
+  * initial relase
