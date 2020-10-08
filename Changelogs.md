@@ -124,7 +124,9 @@ gcskew('embl:U00096');
 codon_counter
 amino_counter
 </code>
+
   * deleted the following methods:
+
 <code>
 codon_amino_counter
 _codon_amino_printer
