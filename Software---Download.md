@@ -72,7 +72,7 @@ KNOB can also be run with virtualization software such as VMWare, Parallels, Qem
 
   * [Development site (sourceforge.net)](https://sourceforge.net/projects/g-language/)
   * [Development site (Japanese)](http://sourceforge.jp/projects/glang/)
-  * [[http://bioinformatics.org/project/?group_id=133|Old development site (bioinformatics.org)]]
+  * [Old development site (bioinformatics.org)](http://bioinformatics.org/project/?group_id=133)
 
 
 \\
