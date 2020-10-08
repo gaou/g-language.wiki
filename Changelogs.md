@@ -316,7 +316,7 @@ amino_counter`
        * made $gb->cds() depend on $gb->feature()
        * G::DB::BDB (codename: Bluebird and Orochi) implemented. Something like following works now:)
 
-`  $db = db_load("gene",  
+ `  $db = db_load("gene",  
                       -driver=>"mysql", 
                       -database=>"mus_musculus_core_46_36g", 
                       -host=>"ensembldb.ensembl.org", 
