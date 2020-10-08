@@ -63,7 +63,7 @@ KNOB can also be run with virtualization software such as VMWare, Parallels, Qem
 
 > English mailing list is currently not available. We set them up soon.
 
-  *[Users mailing list (Japanese)](http://lists.sourceforge.jp/mailman/listinfo/glang-users)
+  * [Users mailing list (Japanese)](http://lists.sourceforge.jp/mailman/listinfo/glang-users)
   * [[http://lists.sourceforge.jp/mailman/listinfo/glang-devel|Developers mailing list (Japanese)]]
 
 # Development Web Site 
