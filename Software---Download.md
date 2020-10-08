@@ -27,7 +27,7 @@ To download everything,
 
 `    wget -R http://www.g-language.org/data/g-language/`
 
-===== for MacOS X 10.5 (Leopard) Intel =====
+##  for MacOS X 10.5 (Leopard) Intel 
 
   * [[http://www.g-language.org/data/G-languageGAE-1.8.4-MacOSX-Leopard-Intel.dmg|v.1.8.4 binary package (.dmg)]]
 
@@ -41,7 +41,7 @@ This is a standard MacOS X Installer package, so download, double click on the i
 > export PATH="/usr/local/g-language/bin:$PATH" 
 
 
-===== Live CD Linux (Windows users) =====
+##  Live CD Linux (Windows users) 
 
   * Download the CD/DVD image from the KNOPPIX for Bio Project website ([[http://knob.sourceforge.jp/en/|English]], [[http://knob.sourceforge.jp/ja|Japanese]])
 
@@ -53,20 +53,20 @@ KNOB can also be run with virtualization software such as VMWare, Parallels, Qem
 
 > By default KNOB runs in Japanese environment. To use KNOB in English environment, type the following when booting.
 >>     knoppix lang=en
-===== Older Versions =====
+##  Older Versions 
   * [[http://sourceforge.jp/projects/glang/releases/?package_id=6163|older versions > v.1.6.9 are available here.]]
   * [[http://bioinformatics.org/project/filelist.php?group_id=133|older versions < v.1.6.9 are available here.]]
   * [[http://www.g-language.org/data/G-languageGAE-1.6.10-MacOSX-Tiger-Intel.dmg|v.1.6.10 binary package (.dmg) for MacOS X Tiger]]
 
 
-====== Mailing Lists ======
+# Mailing Lists 
 
 > English mailing list is currently not available. We set them up soon.
 
   * [[http://lists.sourceforge.jp/mailman/listinfo/glang-users|Users mailing list (Japanese)]]
   * [[http://lists.sourceforge.jp/mailman/listinfo/glang-devel|Developers mailing list (Japanese)]]
 
-====== Development Web Site ======
+# Development Web Site 
 
 > We do not have open CVS/SVN, and we do not have plans to open them.
 
