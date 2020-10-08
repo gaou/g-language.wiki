@@ -126,11 +126,10 @@ amino_counter`
 
   * deleted the following methods:
 
-<code>
-codon_amino_counter
+`  codon_amino_counter
 _codon_amino_printer
-_codon_usage_printer
-</code>
+_codon_usage_printer`
+
 
 ## v.1.8.9    2009.08.16  
   * changed set_operon() to support DOOR database instead of ODB.
