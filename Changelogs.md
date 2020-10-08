@@ -169,13 +169,13 @@ _codon_usage_printer`
   * implemented togoWS(), interface to togoWS.
 
 ## v.1.8.6    2009.03.11  
-  *fixed a bug in $gb->before_startcodon, after_startcodon, before_stopcodon, after_stopcodon, where the functions returned wrong sequence when the requested length was not available at sequence ends.
-  *fixed a bug for	handling -type option in G::Seq::PatSearch and find_dif()
-  *added G::Tools::Statistics::cumulative()
-  *fixed a bug in $gb->stopcodon() which was not working properly, probably since 1.8.4
-  *modified $gb->pos2gene() and $gb->pos2feature() to accept two positions to obtain features existing within these positions.
-  *updated gcsi() to version 2
-  *added UNIX piping for G-language Shell. For example, now you can do the following:
+  * fixed a bug in $gb->before_startcodon, after_startcodon, before_stopcodon, after_stopcodon, where the functions returned wrong sequence when the requested length was not available at sequence ends.
+  * fixed a bug for	handling -type option in G::Seq::PatSearch and find_dif()
+  * added G::Tools::Statistics::cumulative()
+  * fixed a bug in $gb->stopcodon() which was not working properly, probably since 1.8.4
+  * modified $gb->pos2gene() and $gb->pos2feature() to accept two positions to obtain features existing within these positions.
+  * updated gcsi() to version 2
+  * added UNIX piping for G-language Shell. For example, now you can do the following:
 
   $gb->find() |grep replication |head -n 5
 
