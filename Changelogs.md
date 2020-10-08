@@ -138,7 +138,9 @@ _codon_usage_printer`
   * added msg_datafile()
   * added opt_inputType()
   * added URL support for readFile. Now you can do 
-<code perl>print readFile('http://togows.dbcls.jp/entry/pubmed/12538262')</code>
+
+`  print readFile('http://togows.dbcls.jp/entry/pubmed/12538262')`
+
   * bug fix around $gb->output() for format other than GenBank.
   * support for taxonomy annotation for GenBank files (header) (contributed by Haruo Suzuki)
   * added -slide option to gcskew()
