@@ -226,12 +226,12 @@ _codon_usage_printer`
   * help shows documentation when there is only one possible entry
   * G::IO now keeps the pointer to the last instance created by new G(), which can be accessed by lastInstance G() or lastInstance G::IO(). SubOpt::opt_as_gb() now returns this lastInstance when there is no argument specified, so you can now do analysis in G-language Shell without making a variable for the G instance, as follows:
 
-  G > load ecoli
+`  G > load ecoli
   G > gcskew
   [ecoli graph comes up]
   G > load bsub
   G > gcskew
-  [bsub graph comes up]
+  [bsub graph comes up]`
 
 
 ## v.1.8.0    2008.01.09  
