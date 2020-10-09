@@ -33,7 +33,7 @@ Use Safari 4, Firefox 3.5 or above for full functionality.
   * **Freeing the ring**: move the mouse cursor away, press ESCAPE, right click, or pinch-out gesture on iPad/iPhone.
 # Ring contents 
 From the top icon in clockwise order, the icons represent the following:
-  - {{http://www.g-language.org/cube/icons/wikipedia.png?57}} **Wikipedia**: search Wikipedia (English) with the given keyword. (jumps immediately to Wikipedia site)
+  -  **Wikipedia**: search Wikipedia (English) with the given keyword. (jumps immediately to Wikipedia site)
   - {{http://www.g-language.org/cube/icons/eijiro.png?57}} **Eijiro**: search Eijiro (Japanese-English dictionary) with the given keyword. (jumps immediately to Eijiro site)
   - {{http://www.g-language.org/cube/icons/google.png?57}} **Google**: search Google with the given keyword. (jumps immediately to Google site)
   - {{http://www.g-language.org/cube/icons/pubmed.png?57}} **PubMed**: search PubMed with the given keyword. (jumps immediately to PubMed site)
