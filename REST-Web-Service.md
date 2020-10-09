@@ -8,7 +8,7 @@ The web service API is already utilized in several software tools, including [a 
 
 #### Base URL 
    * [http://rest.g-language.org/](http://rest.g-language.org/)
-   * [http://useG.jp/  (this URL forwards to the above)]
+   * [http://useG.jp/ (this URL forwards to the above)](http://useG.jp/)
 
 #### List of available methods 
    * http://rest.g-language.org/method_list/ (analysis methods)
