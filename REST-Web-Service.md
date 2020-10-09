@@ -10,71 +10,71 @@ The web service API is already utilized in several software tools, including [[h
    * http://rest.g-language.org/
    * http://useG.jp/  (this URL forwards to the above)
 
-== List of available methods ==
+#### List of available methods 
    * http://rest.g-language.org/method_list/ (analysis methods)
    * **__List of functions as well as available options can be viewed in the [[http://ws.g-language.org/gdoc/|AJAX Document Center]], which is much more informative for humans.__** Double click on the rows to view detailed documentation.
    * Documentation can be alternatively viewed using the REST service as well. For example, documentation for **gcskew** function can be viewed at http://rest.g-language.org/help/gcskew
 
-== Publication ==
+#### Publication 
   * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([[http://www.ncbi.nlm.nih.gov/pubmed/20439313|PubMed]]).
 
 
 ## genome flatfile access 
-== list of available genomes ==
+#### list of available genomes 
    * http://rest.g-language.org/organism_list/
-=== Syntax ===
+### Syntax 
 <code>
 http://rest.g-language.org/[genome]/[gene]/[feature]
 </code>
-== Genomes (nucleotide composition) ==
+#### Genomes (nucleotide composition) 
 <code>
 http://rest.g-language.org/[genome]
 </code>
-== examples ==
+#### examples 
   * http://rest.g-language.org/ecoli (G-language preset genome)
   * http://rest.g-language.org/NC_000908 (NCBI RefSeq accession)
   * http://rest.g-language.org/B619CD (G-language REST temporary reference id)
-== Genes ==
+#### Genes 
 <code>
 http://rest.g-language.org/[genome]/[gene]
 </code>
-== examples ==
+#### examples 
   * http://rest.g-language.org/ecoli/recA (common gene name)
   * http://rest.g-language.org/ecoli/b2699 (canonical gene name / locus tag)
   * http://rest.g-language.org/ecoli/FEATURE5804 (G-language feature id)
   * http://rest.g-language.org/ecoli/CDS2646 (G-language CDS id)
-== features ==
+#### features 
 <code>
 http://rest.g-language.org/[genome]/[gene]/[feature]
 </code>
-== examples ==
+#### examples 
   * http://rest.g-language.org/mgen/metX/gene (gene name)
   * http://rest.g-language.org/mgen/metX/translation (amino acid sequence)
   * [[http://rest.g-language.org/mgen/*/translation]] (amino acid sequence of all genes)
   * http://rest.g-language.org/mgen/product=glucose/product (show function of genes containing "glucose" in the product feature tag)
 
-===== file upload =====
-== Base URL ==
+## file upload 
+#### Base URL 
   * http://rest.g-language.org/upload/
-== Syntax ==
+#### Syntax 
   * POST a file to fileform=file
   * File types are automatically interpreted by the system. Supported formats are: ABI, ACE, ALF, BSML, CTF, EMBL, Entrez Gene, Exp, FastA, FastQ, GCG, GenBank, Phd, PIR, PLN, raw, SCF, SWISS.
-== Return ==
+#### Return 
   * Returns a unique reference ID for the uploaded file. You can use this ID for the rest of the analysis so that the large file is not transferred over the network.
   * for example, if you received an ID of "B619CD", 
        * http://rest.g-language.org/B619CD (show nucleotide composition statistics)
        * [[http://rest.g-language.org/B619CD/*/translation]] (show amino acid sequences of all genes)
        * http://rest.g-language.org/B619CD/gcskew (gcskew analysis)
-===== genome analysis methods =====
+## genome analysis methods 
 
-== list of available analysis methods ==
+#### list of available analysis methods 
   * http://rest.g-language.org/method_list/gb (data access methods)
   * http://rest.g-language.org/method_list/ (analysis methods)
-== Syntax ==
+#### Syntax 
 <code>
 http://rest.g-language.org/[genome]/[method]/[required input (if any)]/[option1=value]/[option2=value]...
 </code>
-== Genome data access examples ==
+#### Genome data access examples 
   * http://rest.g-language.org/ecoli/recA/before_startcodon (5' upstream sequence of recA gene, for 100bp)
   * http://rest.g-language.org/ecoli/recA/before_startcodon/200 (same as above, for 200 bp)
   * http://rest.g-language.org/ecoli/before_startcodon/recA (another way for 5' upstream sequence of recA gene)
@@ -84,7 +84,7 @@ http://rest.g-language.org/[genome]/[method]/[required input (if any)]/[option1=
   * [[http://rest.g-language.org/ecoli/*/get_geneseq/]] (nucleotide sequence of all genes)
   * [[http://rest.g-language.org/ecoli/get_geneseq/*]] (another way for nucleotide sequence of all genes)
 
-== Analysis methods examples ==
+#### Analysis methods examples 
   * http://rest.g-language.org/ecoli/codon_usage (shows the codon table - produces an image)
   * http://rest.g-language.org/ecoli/view_cds (composition around start/stop codons - produces a graph)
   * http://rest.g-language.org/ecoli/genomicskew (GC skew analysis - produces a graph)
@@ -94,15 +94,15 @@ http://rest.g-language.org/[genome]/[method]/[required input (if any)]/[option1=
   * http://rest.g-language.org/ecoli/gcsi (GC Skew Index analysis - single double value)
  
 
-===== other methods =====
+## other methods 
 
-== list of available analysis methods ==
+#### list of available analysis methods 
   * http://rest.g-language.org/method_list/
-== Syntax ==
+#### Syntax 
 <code>
 http://rest.g-language.org/[method]/[required input (if any)]/[option1=value]/[option2=value]...
 </code>
-== Examples ==
+#### Examples 
   * http://rest.g-language.org/togoWS/C00001 (use togoWS to retrieve data)
   * http://rest.g-language.org/max/1,2,3,4,5 (maximum of given vector)
   * http://rest.g-language.org/help/gcskew (manual of gcskew analysis method)
