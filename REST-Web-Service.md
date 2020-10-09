@@ -21,7 +21,7 @@ The web service API is already utilized in several software tools, including [a 
 
 ## genome flatfile access 
 #### list of available genomes 
-   * http://rest.g-language.org/organism_list/
+   * [http://rest.g-language.org/organism_list/](http://rest.g-language.org/organism_list/)
 ### Syntax 
 <code>
 http://rest.g-language.org/[genome]/[gene]/[feature]
