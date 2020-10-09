@@ -11,8 +11,8 @@ The web service API is already utilized in several software tools, including [a 
    * [http://useG.jp/ ](http://useG.jp/ )(this URL forwards to the above)
 
 #### List of available methods 
-   * http://rest.g-language.org/method_list/ (analysis methods)
-   * **__List of functions as well as available options can be viewed in the [[http://ws.g-language.org/gdoc/|AJAX Document Center]], which is much more informative for humans.__** Double click on the rows to view detailed documentation.
+   * [http://rest.g-language.org/method_list/ ](http://rest.g-language.org/method_list/ ) (analysis methods)
+   * **__List of functions as well as available options can be viewed in the [AJAX Document Center](http://ws.g-language.org/gdoc/), which is much more informative for humans.__** Double click on the rows to view detailed documentation.
    * Documentation can be alternatively viewed using the REST service as well. For example, documentation for **gcskew** function can be viewed at http://rest.g-language.org/help/gcskew
 
 #### Publication 
