@@ -1,5 +1,7 @@
 # REST Service for G-language System 
 
+![download](https://user-images.githubusercontent.com/1005880/95556261-030f6700-0a4e-11eb-902f-1cdd38415baf.jpg)
+
 G-language Genome Analysis Environment (G-language GAE) is a set of Perl libraries for genome sequence analysis that is compatible with BioPerl, equipped with several software interfaces (interactive Perl/UNIX shell with persistent data, AJAX Web GUI, Perl API). The software package contains more than 100 original analysis programs especially focusing on bacterial genome analysis, including those for the identification of binding sites with information theory, analysis of nucleotide composition bias, analysis of the distribution of characteristic oligonucleotides, analysis of codons and prediction of expression levels, and visualization of genomic information. Taking advantage of the BioHackathon 2009, we have recently developed REST/SOAP web service APIs for this software system, in order to provide higher interoperability with other programming languages and bioinformatics software tools.
 
 REST interface provides RESTful URL-based access to all functions of G-language GAE, which is highly interoperable to be accessed from other online resources. Here all analysis resource can be accessed through HTTP GET/POST request using unique URI. For example, graphical result of the GC skew analysis of //Escherichia coli// K12 genome is given by [http://rest.g-language.org/NC_000913/gcskew](http://rest.g-language.org/NC_000913/gcskew), and cumulative GC skew analysis is given by [http://rest.g-language.org/NC_000913/gcskew/cumulative=1/](http://rest.g-language.org/NC_000913/gcskew/cumulative=1/). Therefore, biological web sites can embed these analyses simply by linking to these URLs. These URLs gives the graphical results very quickly, but the analysis is done on the server on the fly, and the results are dynamics. This speed is a good example of the high performance of G-language System.
@@ -23,26 +25,26 @@ The web service API is already utilized in several software tools, including [a 
 #### list of available genomes 
    * [http://rest.g-language.org/organism_list/](http://rest.g-language.org/organism_list/)
 ### Syntax 
-<code>
-http://rest.g-language.org/[genome]/[gene]/[feature]
-</code>
+
+`  http://rest.g-language.org/[genome]/[gene]/[feature]`
+
 #### Genomes (nucleotide composition) 
-<code>
-http://rest.g-language.org/[genome]
-</code>
+
+`  http://rest.g-language.org/[genome]`
+
 #### examples 
-  * http://rest.g-language.org/ecoli (G-language preset genome)
-  * http://rest.g-language.org/NC_000908 (NCBI RefSeq accession)
-  * http://rest.g-language.org/B619CD (G-language REST temporary reference id)
+  * [http://rest.g-language.org/ecoli ](http://rest.g-language.org/ecoli ) (G-language preset genome)
+  * [http://rest.g-language.org/NC_000908 ](http://rest.g-language.org/NC_000908 ) (NCBI RefSeq accession)
+  * [http://rest.g-language.org/B619CD](http://rest.g-language.org/B619CD) (G-language REST temporary reference id)
 #### Genes 
-<code>
-http://rest.g-language.org/[genome]/[gene]
-</code>
+
+` http://rest.g-language.org/[genome]/[gene]`
+
 #### examples 
-  * http://rest.g-language.org/ecoli/recA (common gene name)
-  * http://rest.g-language.org/ecoli/b2699 (canonical gene name / locus tag)
-  * http://rest.g-language.org/ecoli/FEATURE5804 (G-language feature id)
-  * http://rest.g-language.org/ecoli/CDS2646 (G-language CDS id)
+  * [http://rest.g-language.org/ecoli/recA](http://rest.g-language.org/ecoli/recA) (common gene name)
+  * [http://rest.g-language.org/ecoli/b2699](http://rest.g-language.org/ecoli/b2699) (canonical gene name / locus tag)
+  * [http://rest.g-language.org/ecoli/FEATURE5804](http://rest.g-language.org/ecoli/FEATURE5804) (G-language feature id)
+  * [http://rest.g-language.org/ecoli/CDS2646](http://rest.g-language.org/ecoli/CDS2646) (G-language CDS id)
 #### features 
 <code>
 http://rest.g-language.org/[genome]/[gene]/[feature]
@@ -55,14 +57,14 @@ http://rest.g-language.org/[genome]/[gene]/[feature]
 
 ## file upload 
 #### Base URL 
-  * http://rest.g-language.org/upload/
+  * [http://rest.g-language.org/upload/](http://rest.g-language.org/upload/)
 #### Syntax 
   * POST a file to fileform=file
   * File types are automatically interpreted by the system. Supported formats are: ABI, ACE, ALF, BSML, CTF, EMBL, Entrez Gene, Exp, FastA, FastQ, GCG, GenBank, Phd, PIR, PLN, raw, SCF, SWISS.
 #### Return 
   * Returns a unique reference ID for the uploaded file. You can use this ID for the rest of the analysis so that the large file is not transferred over the network.
   * for example, if you received an ID of "B619CD", 
-       * http://rest.g-language.org/B619CD (show nucleotide composition statistics)
+       * [http://rest.g-language.org/B619CD](http://rest.g-language.org/B619CD)(show nucleotide composition statistics)
        * [[http://rest.g-language.org/B619CD/*/translation]] (show amino acid sequences of all genes)
        * http://rest.g-language.org/B619CD/gcskew (gcskew analysis)
 ## genome analysis methods 
