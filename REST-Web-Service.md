@@ -102,7 +102,9 @@ http://rest.g-language.org/[genome]/[method]/[required input (if any)]/[option1=
 <code>
 http://rest.g-language.org/[method]/[required input (if any)]/[option1=value]/[option2=value]...
 </code>
+
 #### Examples 
+
   * http://rest.g-language.org/togoWS/C00001 (use togoWS to retrieve data)
   * http://rest.g-language.org/max/1,2,3,4,5 (maximum of given vector)
   * http://rest.g-language.org/help/gcskew (manual of gcskew analysis method)
