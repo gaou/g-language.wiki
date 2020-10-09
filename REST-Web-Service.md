@@ -13,7 +13,7 @@ The web service API is already utilized in several software tools, including [a 
 #### List of available methods 
    * [http://rest.g-language.org/method_list/ ](http://rest.g-language.org/method_list/ ) (analysis methods)
    * **__List of functions as well as available options can be viewed in the [AJAX Document Center](http://ws.g-language.org/gdoc/), which is much more informative for humans.__** Double click on the rows to view detailed documentation.
-   * Documentation can be alternatively viewed using the REST service as well. For example, documentation for **gcskew** function can be viewed at http://rest.g-language.org/help/gcskew
+   * Documentation can be alternatively viewed using the REST service as well. For example, documentation for **gcskew** function can be viewed at [http://rest.g-language.org/help/gcskew](http://rest.g-language.org/help/gcskew)
 
 #### Publication 
   * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([[http://www.ncbi.nlm.nih.gov/pubmed/20439313|PubMed]]).
