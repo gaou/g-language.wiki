@@ -16,7 +16,7 @@ The web service API is already utilized in several software tools, including [a 
    * Documentation can be alternatively viewed using the REST service as well. For example, documentation for **gcskew** function can be viewed at [http://rest.g-language.org/help/gcskew](http://rest.g-language.org/help/gcskew)
 
 #### Publication 
-  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 [PubMed](https://pubmed.ncbi.nlm.nih.gov/20439313/).
+  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 [(PubMed)](https://pubmed.ncbi.nlm.nih.gov/20439313/).
 
 
 ## genome flatfile access 
