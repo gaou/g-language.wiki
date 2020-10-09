@@ -87,6 +87,6 @@ You can find these information at the [BioHackathon2010 site](http://hackathon3.
 
 The basic idea of ring menu comes from the "Ring Command" interface of the game ["Secrets of Mana" (聖剣伝説2](https://www.jp.square-enix.com/announce/semobile/) by SQUARE ENIX CO. LTD.
 
-Basic javascript implementation of the Ring Command is adopted from the [[http://nyatla.jp/ws/nr/|NavigationRing]].
+Basic javascript implementation of the Ring Command is adopted from the [NavigationRing](http://nyatla.jp/ws/nr/).
 
-Sound for the Ring Command is taken from [[http://hp.vector.co.jp/authors/VA030448/|SKLaunch]].
+Sound for the Ring Command is taken from [SKLaunch](http://hp.vector.co.jp/authors/VA030448/).
