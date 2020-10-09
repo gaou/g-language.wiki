@@ -43,7 +43,7 @@ From the top icon in clockwise order, the icons represent the following:
   -  **Bio2RDF**: search bio2rdf with the given keyword. It queries with SPARQL in the background, showing you the available predicates in the second-level ring.
   -  **Reflect.ws**: sends the current web page to reflect.ws for the text mining and annotation of biological terms. Reflect.ws highlights the biological terms within a web page, and the highlighted terms are clickable for further information retrieval.
   -  **G-language REST Services**: select an analysis function in the G-language REST Service, first by selecting the analysis category from the second-level ring, and then selecting the analysis function that you would like to execute.
-  -  **EMBOSS REST Services**: select a program in EMBOSS REST Service, first by selecting the analysis category from the second-level ring, and then selecting the program that you would like to execute. This service also includes 40 tools from [[http://www.g-language.org/kbws/|Keio Bioinformatics Web Services]].
+  -  **EMBOSS REST Services**: select a program in EMBOSS REST Service, first by selecting the analysis category from the second-level ring, and then selecting the program that you would like to execute. This service also includes 40 tools from [Keio Bioinformatics Web Services](http://www.g-language.org/kbws/).
   - **BLAST Search**: you can select amino acid or nucleotide sequence to start with, which will automatically run BLAST search against Swissprot database on the first hand.
 
 # Customized Ring Generator 
