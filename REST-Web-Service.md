@@ -7,8 +7,8 @@ REST interface provides RESTful URL-based access to all functions of G-language 
 The web service API is already utilized in several software tools, including [a lightweight version of G-language System available at CPAN](https://metacpan.org/search?q=Glite) that functions as a wrapper around the REST services, with minimal number of external modules for easy installation, and with minimal computational resource requirement. A web service for the generation of [interactive and zoomable Chaos Game Representation images](http://link.g-language.org/wiki/cgr) is also available utilizing the REST service.
 
 #### Base URL 
-   * http://rest.g-language.org/
-   * http://useG.jp/  (this URL forwards to the above)
+   * [http://rest.g-language.org/](http://rest.g-language.org/)
+   * [http://useG.jp/  (this URL forwards to the above)]
 
 #### List of available methods 
    * http://rest.g-language.org/method_list/ (analysis methods)
