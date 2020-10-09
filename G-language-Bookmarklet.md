@@ -85,7 +85,7 @@ You can find these information at the [BioHackathon2010 site](http://hackathon3.
 
 # Acknowledgements 
 
-The basic idea of ring menu comes from the "Ring Command" interface of the game [[http://www.square-enix.co.jp/mobile/seiken/sd2/|"Secrets of Mana" (聖剣伝説2)]] by SQUARE ENIX CO. LTD.
+The basic idea of ring menu comes from the "Ring Command" interface of the game ["Secrets of Mana" (聖剣伝説2](https://www.jp.square-enix.com/announce/semobile/) by SQUARE ENIX CO. LTD.
 
 Basic javascript implementation of the Ring Command is adopted from the [[http://nyatla.jp/ws/nr/|NavigationRing]].
 
