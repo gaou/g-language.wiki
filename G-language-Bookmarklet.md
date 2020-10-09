@@ -81,7 +81,7 @@ G-language Bookmarklet is provided under the MIT License.
 
 # Development Philosophy and To Dos 
 
-You can find these information at the [BioHackathon2010 site](http://hackathon3.dbcls.jp/wiki/G-languageProjec).
+You can find these information at the [BioHackathon2010 site](http://hackathon3.dbcls.jp/wiki/G-languageProject).
 
 # Acknowledgements 
 
