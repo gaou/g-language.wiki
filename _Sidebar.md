@@ -1,5 +1,5 @@
 # Menu
-  * [[home|Home]]
+  * [Home](home)
   * [[Software|Software / Download]]
       * [[changelog|Changelogs]]
       * [[software#mailing_lists|Mailing Lists]]
