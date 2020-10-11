@@ -1,10 +1,10 @@
 # Menu
   * [Home](home)
-  * [[Software|Software / Download]]
-      * [[changelog|Changelogs]]
-      * [[software#mailing_lists|Mailing Lists]]
-      * [[software#development_web_site|Development]]
-      * [[Screenshots]]
+  * [Software / Download](Software)
+      * [Changelogs](changelog)
+      * [Mailing Lists](software#mailing_lists)
+      * [Development](software#development_web_site)
+      * [Screenshots](Screenshots)
   * [[documents|Documentations]]
       * [AJAX Document Center](http://ws.g-language.org/gdoc/)
       * [[cookbook|G-language Cookbook]]
