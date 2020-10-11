@@ -6,7 +6,7 @@
       * [[software#development_web_site|Development]]
       * [[Screenshots]]
   * [[documents|Documentations]]
-      * [[http://ws.g-language.org/gdoc/|AJAX Document Center]]
+      * [AJAX Document Center](http://ws.g-language.org/gdoc/)
       * [[cookbook|G-language Cookbook]]
       * [[http://www.g-language.org/wiki/cgr|Chaos Game Representation]]
   * [[bookmarklet|G-language Bookmarklet]]
