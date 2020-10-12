@@ -17,75 +17,75 @@ The G-language Genome Analysis Environment will save programming time, and will 
 # News
   * 2016/01/04 v.1.9.1 released!  
 This release fixes a serious bug in translate() introduced in 1.9.0 release. See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://ja.osdn.net/projects/glang/releases/)).
-  * 2014/11/14 v.1.9.0 released!
+  * 2014/11/14 v.1.9.0 released!  
 See [[Changelog]] for details. ([Download](https://ja.osdn.net/projects/glang/releases/)).
-  * 2011/04/29 v.1.8.13 released!
+  * 2011/04/29 v.1.8.13 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2010/12/22 G-language Bookmarklet 0.7 released, with custom ring generator.
   * 2010/10/07 G-language Bookmarklet updated to include Reflect.ws support. Documentations page is also updated with many documents. 
-  * 2010/08/27 v.1.8.12 released!
+  * 2010/08/27 v.1.8.12 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 
   * 2010/07/22 Our latest publication for the REST/SOAP services is out in NAR Web Server Issue. "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([PubMed](http://www.ncbi.nlm.nih.gov/pubmed/20439313)).
 
 
-  * 2010/02/05 v.1.8.11 released!
+  * 2010/02/05 v.1.8.11 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2009/12/04 v.1.8.10 released!
+  * 2009/12/04 v.1.8.10 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2009/08/16 v.1.8.9 released!
+  * 2009/08/16 v.1.8.9 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2009/03/26 REST Web Service is released!
 See [[rest|the documentations]] for details.
-  * 2009/03/14 v.1.8.8 released!
+  * 2009/03/14 v.1.8.8 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2009/03/13 v.1.8.7 released!
+  * 2009/03/13 v.1.8.7 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2009/03/11 v.1.8.6 released!
+  * 2009/03/11 v.1.8.6 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2008/11/01 v.1.8.5 released!
+  * 2008/11/01 v.1.8.5 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 **__This version includes very important bug fix.__**
   * 2008/07/07 MacOS X Leopard version 1.8.4 available!
-  * 2008/05/16 v.1.8.4 released!
+  * 2008/05/16 v.1.8.4 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2008/04/21 v.1.8.3 released!
+  * 2008/04/21 v.1.8.3 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2008/03/01 Book about G-language System is published ! (in Japanese)
 [Here is the link to Amazon.co.jp](http://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/|Here is the link to Amazon.co.jp).
 
 {{isbn978-4-501-62260-2.jpg|}}
 
-  * 2008/02/27 v.1.8.2 released!
+  * 2008/02/27 v.1.8.2 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2008/02/14 AJAX Document Center
 New AJAX Document Center is now available [here](http://www.g-language.org/gdoc/!).
-  * 2008/02/14 v.1.8.1 released!
+  * 2008/02/14 v.1.8.1 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2008/01/09 v.1.8.0 released!
+  * 2008/01/09 v.1.8.0 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2007/11/15 v.1.7.8 released!
+  * 2007/11/15 v.1.7.8 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2007/11/05 v.1.7.7 released!
+  * 2007/11/05 v.1.7.7 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/10/30 MacOS X Leopard compatible version available!
-  * 2007/10/23 v.1.7.6 released!
+  * 2007/10/23 v.1.7.6 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/10/22 updated tutorials to reflect latest API.
-  * 2007/09/26 v.1.7.5 released!
+  * 2007/09/26 v.1.7.5 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2007/09/9 v.1.7.4 released!
+  * 2007/09/9 v.1.7.4 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2007/09/8 v.1.7.3 released!
+  * 2007/09/8 v.1.7.3 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2007/08/30 v.1.7.2 released!
+  * 2007/08/30 v.1.7.2 released!  
 See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/08/28 Open-Bio-JP is featured in an article in Nikkei Biotech BTJ Journal.  ([only available in Japanese. PDF](http://biotech.nikkeibp.co.jp/btjjn/pdf/btjjn0708b.pdf|only available in Japanese. PDF))
   * 2007/08/20 Two new tutorials ([Codon Usage](http://www.g-language.org/wiki/tutorialgcskewenglish|GC Skew)) and [Codon Usage](http://www.g-language.org/wiki/tutorialcodonusageenglish|Codon Usage)) are posted.
   * 2007/08/19 Added an [Introductory Tutorial](http://www.g-language.org/wiki/IntroductionToG-languageEnglish|Introductory Tutorial)).
   * 2007/08/16 Web-page renewal.
 
-  * 2007/07/20 v.1.7.1 released!
+  * 2007/07/20 v.1.7.1 released!  
 See [[Changelog]] for details. ([Download](http://bioinformatics.org/project/?group_id=133)).
 
   * 2007/06/11 MacOS X Tiger (Intel) binary released!
