@@ -28,7 +28,7 @@ See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Downlo
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 
   * 2010/12/22 G-language Bookmarklet 0.7 released, with custom ring generator.
-  * 2010/10/07 G-language Bookmarklet updated to include Reflect.ws support. Documentations page is also updated with many documents. 
+  * 2010/10/07 G-language Bookmarklet updated to include Reflect.ws support. Documentations page is also updated with many documents.
   * 2010/08/27 v.1.8.12 released!  
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 
