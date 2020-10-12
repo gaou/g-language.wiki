@@ -18,7 +18,7 @@ The G-language Genome Analysis Environment will save programming time, and will 
   * 2016/01/04 v.1.9.1 released!
 This release fixes a serious bug in translate() introduced in 1.9.0 release. See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://ja.osdn.net/projects/glang/releases/)).
   * 2014/11/14 v.1.9.0 released!
-See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
+See [[Changelog]] for details. [Download](https://ja.osdn.net/projects/glang/releases/).
   * 2011/04/29 v.1.8.13 released!
 See [[Changelog]] for details. ([[https://sourceforge.jp/projects/glang/files/|Download]]).
   * 2010/12/22 G-language Bookmarklet 0.7 released, with custom ring generator.
