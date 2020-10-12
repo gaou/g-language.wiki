@@ -18,8 +18,8 @@ The G-language Genome Analysis Environment will save programming time, and will 
 # News
    -   2016/01/04 v.1.9.1 released!    
 
-This release fixes a serious bug in translate() introduced in 1.9.0 release.   
-See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://ja.osdn.net/projects/glang/releases/)).
+This release fixes a serious bug in translate() introduced in 1.9.0 release.See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://ja.osdn.net/projects/glang/releases/)).  
+
   * 2014/11/14 v.1.9.0 released!  
 
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://ja.osdn.net/projects/glang/releases/)).
