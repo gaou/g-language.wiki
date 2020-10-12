@@ -37,28 +37,39 @@ See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Downlo
 
 
   * 2010/02/05 v.1.8.11 released!  
+
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2009/12/04 v.1.8.10 released!  
+  * 2009/12/04 v.1.8.10 released! 
+ 
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2009/08/16 v.1.8.9 released!  
+
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2009/03/26 REST Web Service is released!  
+
 See [[the documentations]] for details.
   * 2009/03/14 v.1.8.8 released!  
+  
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2009/03/13 v.1.8.7 released!  
+  * 2009/03/13 v.1.8.7 released! 
+ 
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2009/03/11 v.1.8.6 released!  
+
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2008/11/01 v.1.8.5 released!  
+
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 **__This version includes very important bug fix.__**
   * 2008/07/07 MacOS X Leopard version 1.8.4 available!
   * 2008/05/16 v.1.8.4 released!  
+
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2008/04/21 v.1.8.3 released!  
+
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2008/03/01 Book about G-language System is published ! (in Japanese)
+  * 2008/03/01 Book about G-language System is published ! (in Japanese)  
+
 [Here is the link to Amazon.co.jp](http://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/|Here is the link to Amazon.co.jp).
 
 {{isbn978-4-501-62260-2.jpg|}}
