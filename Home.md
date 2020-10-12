@@ -24,6 +24,7 @@ This release fixes a serious bug in translate() introduced in 1.9.0 release.See 
 
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://ja.osdn.net/projects/glang/releases/)).
   * 2011/04/29 v.1.8.13 released!  
+
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 
   * 2010/12/22 G-language Bookmarklet 0.7 released, with custom ring generator.
