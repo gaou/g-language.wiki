@@ -17,7 +17,8 @@ Note that you need to use "load" for genome loading instead of "new G", and $gb-
 
 This is a standard CPAN-style installer. Just do the following:
 
-```  perl Makefile.PL  
+```  
+  perl Makefile.PL  
   make  
   sudo make install
 ```
