@@ -7,7 +7,7 @@
  This is a lightweight API version (i.e. w/o Shell or other interfaces) utilizing G-language REST web service. The source code is less than 100KB, requires very limited amount of RAM/CPU usage. Installation is very simple using cpan:
 
 ```
-  sudo cpan Bio::Glite`
+  sudo cpan Bio::Glite
 ```
 
 Note that you need to use "load" for genome loading instead of "new G", and $gb->seq() for retrieving sequence data instead of "$gb->{SEQ}". 
@@ -17,9 +17,10 @@ Note that you need to use "load" for genome loading instead of "new G", and $gb-
 
 This is a standard CPAN-style installer. Just do the following:
 
-`  perl Makefile.PL
-  make
-  sudo make install`
+```  perl Makefile.PL  
+  make  
+  sudo make install
+```
 
 Cutting-edge development version is available at following URL:
 
