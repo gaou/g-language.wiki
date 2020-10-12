@@ -79,7 +79,8 @@ See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Downlo
   
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 
-  * 2008/02/14 AJAX Document Center  
+  * 2008/02/14 AJAX Document Center 
+ 
 New AJAX Document Center is now available [here](http://www.g-language.org/gdoc/!).
 
   * 2008/02/14 v.1.8.1 released!  
