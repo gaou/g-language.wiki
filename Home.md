@@ -37,8 +37,8 @@ See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Downlo
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2009/08/16 v.1.8.9 released!  
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
-  * 2009/03/26 REST Web Service is released!
-See [[rest|the documentations]] for details.
+  * 2009/03/26 REST Web Service is released!  
+See [[the documentations]] for details.
   * 2009/03/14 v.1.8.8 released!  
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2009/03/13 v.1.8.7 released!  
