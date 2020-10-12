@@ -29,7 +29,9 @@ Cutting-edge development version is available at following URL:
 
 To download everything,
 
-`    wget -R http://www.g-language.org/data/g-language/`
+``` 
+    wget -R http://www.g-language.org/data/g-language/`
+``` 
 
 ##  for MacOS X 10.5 (Leopard) Intel 
 
