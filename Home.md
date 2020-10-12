@@ -70,7 +70,8 @@ See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Downlo
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2008/03/01 Book about G-language System is published ! (in Japanese)  
 
-[Here is the link to Amazon.co.jp](https://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/)
+[Here is the link to Amazon.co.jp](https://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/)  
+
 ![isbn978-4-501-62260-2](https://user-images.githubusercontent.com/1005880/95712838-76101c00-0ca0-11eb-98b2-0b402c1e68a0.jpg)
 
 
