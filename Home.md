@@ -112,7 +112,7 @@ See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Downlo
 
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 
-  * 2007/08/28 Open-Bio-JP is featured in an article in Nikkei Biotech BTJ Journal.  ([only available in Japanese. PDF])(http://biotech.nikkeibp.co.jp/btjjn/pdf/btjjn0708b.pdf)
+  * 2007/08/28 Open-Bio-JP is featured in an article in Nikkei Biotech BTJ Journal.  [only available in Japanese. PDF](http://biotech.nikkeibp.co.jp/btjjn/pdf/btjjn0708b.pdf)
   * 2007/08/20 Two new tutorials ([GC Skew](http://www.g-language.org/wiki/tutorialgcskewenglish) and [[Codon Usage](http://www.g-language.org/wiki/tutorialcodonusageenglish) are posted.
   * 2007/08/19 Added an [Introductory Tutorial](http://www.g-language.org/wiki/IntroductionToG-languageEnglish|Introductory Tutorial)).
   * 2007/08/16 Web-page renewal.
