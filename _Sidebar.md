@@ -6,18 +6,18 @@
       * [Development](software#development_web_site)
       * [Screenshots](Screenshots)
   * [[documents|Documentations]]
-      * [AJAX Document Center](http://ws.g-language.org/gdoc/)
+      * [AJAX Document Center](https://rest.g-language.org/gdoc/)
       * [G-language Cookbook](cookbook)
       * [Chaos Game Representation](cgr)
   * [[bookmarklet|G-language Bookmarklet]]
       * [[http://www.g-language.org/cube/generator/|Custom Bookmarklet Generator]]
   * [[glinks|G-Links annotation aggregator service]]
   * [[rest|REST Web Service]]
-      * [[http://rest.g-language.org/emboss|REST Web Service for EMBOSS]]
-      * [[http://rest.g-language.org/keggapi|REST Web Service for KEGG API]]
-      * [[http://www.g-language.org/wiki/copasi|REST Web Service for COPASI]]
-      * [[http://www.g-language.org/wiki/ecell|REST Web Service for E-Cell]]
-      * [[http://www.g-language.org/wiki/restaurog|REST Web Service for Restauro-G]]
+      * [[https://rest.g-language.org/emboss|REST Web Service for EMBOSS]]
+      * [[https://rest.g-language.org/keggapi|REST Web Service for KEGG API]]
+      * [[https://www.g-language.org/wiki/copasi|REST Web Service for COPASI]]
+      * [[https://www.g-language.org/wiki/ecell|REST Web Service for E-Cell]]
+      * [[https://www.g-language.org/wiki/restaurog|REST Web Service for Restauro-G]]
 
   * [[soap|SOAP Web Service]]
   * G-language Maps
