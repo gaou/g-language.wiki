@@ -85,39 +85,39 @@ New AJAX Document Center is now available [here](http://www.g-language.org/gdoc/
 
   * 2008/02/14 v.1.8.1 released!  
 
-See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2008/01/09 v.1.8.0 released!  
 
-See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/11/15 v.1.7.8 released!  
-See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/11/05 v.1.7.7 released!  
 
-See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/10/30 MacOS X Leopard compatible version available!
   * 2007/10/23 v.1.7.6 released!  
 
-See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/10/22 updated tutorials to reflect latest API.
   * 2007/09/26 v.1.7.5 released!  
 
-See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/09/9 v.1.7.4 released!  
 
-See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/09/8 v.1.7.3 released! 
  
-See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/08/30 v.1.7.2 released!  
 
-See [[Changelog]] for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/08/28 Open-Bio-JP is featured in an article in Nikkei Biotech BTJ Journal.  ([only available in Japanese. PDF](http://biotech.nikkeibp.co.jp/btjjn/pdf/btjjn0708b.pdf|only available in Japanese. PDF))
   * 2007/08/20 Two new tutorials ([Codon Usage](http://www.g-language.org/wiki/tutorialgcskewenglish|GC Skew)) and [Codon Usage](http://www.g-language.org/wiki/tutorialcodonusageenglish|Codon Usage)) are posted.
   * 2007/08/19 Added an [Introductory Tutorial](http://www.g-language.org/wiki/IntroductionToG-languageEnglish|Introductory Tutorial)).
   * 2007/08/16 Web-page renewal.
 
   * 2007/07/20 v.1.7.1 released!  
-See [[Changelog]] for details. ([Download](http://bioinformatics.org/project/?group_id=133)).
+See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](http://bioinformatics.org/project/?group_id=133)).
 
   * 2007/06/11 MacOS X Tiger (Intel) binary released!
 Binary is available at the following URL. ([Download](http://www.g-language.org/data/G-languageGAE-1.6.10-MacOSX-Tiger-Intel.dmg)).
