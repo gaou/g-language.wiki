@@ -30,6 +30,7 @@ See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Downlo
   * 2010/12/22 G-language Bookmarklet 0.7 released, with custom ring generator.
   * 2010/10/07 G-language Bookmarklet updated to include Reflect.ws support. Documentations page is also updated with many documents.
   * 2010/08/27 v.1.8.12 released!  
+
 See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 
   * 2010/07/22 Our latest publication for the REST/SOAP services is out in NAR Web Server Issue. "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([PubMed](http://www.ncbi.nlm.nih.gov/pubmed/20439313)).
