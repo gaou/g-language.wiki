@@ -7,23 +7,23 @@ Double click on an entry to see its documentation.
 # Tutorials 
  Introduction to G-language GAE      | [English](http://link.g-language.org/wiki/introductiontog-languageenglish)  | [Japanese](http://link.g-language.org/wiki/introductiontog-languagejapanese) |
 |:-----------------------------------|---------:|:--------:|
-^ GCskew Basics	  | [[TutorialGCskewEnglish|English]]	  | [[TutorialGCskewJapanese|Japanese]]  |
-^ GCskew Advanced	  | [[GCskewAnalysisEnglish|English]]	  | [[GCskewAnalysisJapanese|Japanese]]  |
-^ GCskew Developer's Guide	  | [[GCskewOdysseyEnglish|English]]	  | [[GCskewOdysseyJapanese|Japanese]]  |
-^ Codon usage	  | [[TutorialCodonUsageEnglish|English]]	  | [[TutorialCodonUsageJapanese|Japanese]] |
-^ Bacteria analysis system	  | [[BacteriaAnalysisSystemEnglish|English]]	  | [[BacteriaAnalysisSystemJapanese|Japanese]] |
-^ Learning Perl for genome analysis | [[LerningPerl|English]] | [[http://web.sfc.keio.ac.jp/%7Egaou/wiki/wiki.cgi?page=%B8%A6%B5%E6%B4%D8%CF%A2%BB%F1%CE%C1|Japanese]]|
-^ Using BioMOBY with G-language GAE | [[BioMOBYEnglish|English]] | [[BioMOBYJapanese|Japanese]] |
-^ Various Perl scripts	  | [[VariousPerlScriptsEnglish|English]]	  | [[VariousPerlScriptsJapanese|Japanese]] |
-^ REST Web Service for Genome Analysis | [[RESTGenomeAnalysisEnglish|English]]	  | [[RESTGenomeAnalysisJapanese|Japanese]] |
+GCskew Basics	  | [English](http://link.g-language.org/wiki/tutorialgcskewenglish)	  | [Japanese](http://link.g-language.org/wiki/tutorialgcskewjapanese)  |
+GCskew Advanced	  | [[GCskewAnalysisEnglish|English]]	  | [[GCskewAnalysisJapanese|Japanese]]  |
+GCskew Developer's Guide	  | [[GCskewOdysseyEnglish|English]]	  | [[GCskewOdysseyJapanese|Japanese]]  |
+Codon usage	  | [[TutorialCodonUsageEnglish|English]]	  | [[TutorialCodonUsageJapanese|Japanese]] |
+Bacteria analysis system	  | [[BacteriaAnalysisSystemEnglish|English]]	  | [[BacteriaAnalysisSystemJapanese|Japanese]] |
+Learning Perl for genome analysis | [[LerningPerl|English]] | [[http://web.sfc.keio.ac.jp/%7Egaou/wiki/wiki.cgi?page=%B8%A6%B5%E6%B4%D8%CF%A2%BB%F1%CE%C1|Japanese]]|
+Using BioMOBY with G-language GAE | [[BioMOBYEnglish|English]] | [[BioMOBYJapanese|Japanese]] |
+Various Perl scripts	  | [[VariousPerlScriptsEnglish|English]]	  | [[VariousPerlScriptsJapanese|Japanese]] |
+REST Web Service for Genome Analysis | [[RESTGenomeAnalysisEnglish|English]]	  | [[RESTGenomeAnalysisJapanese|Japanese]] |
 # Manual 
-^Main API	| [[http://www.g-language.org/documentation/1.7.2/G.html#SYNOPSIS|English]]	|
-^SubOpt API  | [[http://www.g-language.org/documentation/1.7.2/SubOpt.html#SYNOPSIS|English]]	|
-^Rcmd API   | [[http://www.g-language.org/documentation/1.7.2/Rcmd.html#SYNOPSIS|English]]	|
-^Messenger API	| [[http://www.g-language.org/documentation/1.7.2/G/Messenger.html#SYNOPSIS|English]]	|
-^Analysis Methods API	| [[http://www.g-language.org/data/gaou/doc/asimo/odyssey.pdf|English]]	|
-^GUI	| [[http://www.g-language.org/documentation/BAS.pdf|English (PDF)]]	 |
-^GenomeProjector API| [[http://www.g-language.org/GenomeProjector/wiki/Documents#development_api|English]]      |
+Main API	| [[http://www.g-language.org/documentation/1.7.2/G.html#SYNOPSIS|English]]	|
+SubOpt API  | [[http://www.g-language.org/documentation/1.7.2/SubOpt.html#SYNOPSIS|English]]	|
+Rcmd API   | [[http://www.g-language.org/documentation/1.7.2/Rcmd.html#SYNOPSIS|English]]	|
+Messenger API	| [[http://www.g-language.org/documentation/1.7.2/G/Messenger.html#SYNOPSIS|English]]	|
+Analysis Methods API	| [[http://www.g-language.org/data/gaou/doc/asimo/odyssey.pdf|English]]	|
+GUI	| [[http://www.g-language.org/documentation/BAS.pdf|English (PDF)]]	 |
+GenomeProjector API| [[http://www.g-language.org/GenomeProjector/wiki/Documents#development_api|English]]      |
 # Complete API 
 ^ Complete API (Pdoc)^
 | [[http://www.g-language.org/documentation/1.9.1/|Modules of G-language Genome Analysis Environment 1.9.1]] |
