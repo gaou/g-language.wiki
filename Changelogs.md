@@ -260,7 +260,9 @@
 ## v.1.7.8    2007.11.15  
   * introduced "load()" method, which is equivalent to "new G()", so something like the following is now preferred.
 
+```
                 $gb = load "ecoli"
+```
 
   * removed G::Tools::Graph::_UniUniGrapher
   * deprecated G::Tools::Graph::_UniMultiGrapher. Use G::Tools::Graph::grapher instead.
