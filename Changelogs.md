@@ -90,7 +90,7 @@
   * opt_as_gb() now accepts filenames and accession numbers. For example, the following now works:
 
 ``` 
- gcskew(<font color="Red">'NC_000913'</font>);
+ gcskew('NC_000913');
  gcskew('somewhere/hoge.gbk');
  gcskew('embl:U00096');
 ```
