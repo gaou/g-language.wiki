@@ -8,7 +8,7 @@ Double click on an entry to see its documentation.
  
  Introduction to G-language GAE      | [English](http://link.g-language.org/wiki/introductiontog-languageenglish)  | [Japanese](http://link.g-language.org/wiki/introductiontog-languagejapanese) |
 |:--------------------------------------|---------:|:--------:| 
-GCskew Basics	  | [English](http://link.g-language.org/wiki/tutorialgcskewenglish)	  | [Japanese](http://link.g-language.org/wiki/tutorialgcskewjapanese)  |
+GCskew Basics	  | [English](http://link.g-language.org/wiki/tutorialgcskewenglish) | [Japanese](http://link.g-language.org/wiki/tutorialgcskewjapanese)  |
 GCskew Advanced	  | [English](http://link.g-language.org/wiki/gcskewanalysisenglish)	  | [Japanese](http://link.g-language.org/wiki/gcskewanalysisjapanese)  |
 GCskew Developer's Guide	  | [English](http://link.g-language.org/wiki/gcskewodysseyenglish)	  | [Japanese](http://link.g-language.org/wiki/gcskewodysseyjapanese)  |
 Codon usage	  | [English](http://link.g-language.org/wiki/tutorialcodonusageenglish)	  | [Japanese](http://link.g-language.org/wiki/tutorialcodonusagejapanese) |
