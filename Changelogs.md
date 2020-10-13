@@ -239,11 +239,11 @@
 
 ```
   G > load ecoli
-   G > gcskew
-   [ecoli graph comes up]
-   G > load bsub
-   G > gcskew
-   [bsub graph comes up]
+  G > gcskew
+  [ecoli graph comes up]
+  G > load bsub
+  G > gcskew
+  [bsub graph comes up]
 ```
 
 ## v.1.8.0    2008.01.09  
