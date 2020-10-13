@@ -20,12 +20,12 @@ REST Web Service for Genome Analysis | [English](http://link.g-language.org/wiki
 # Manual 
 Main API	| [English](http://www.g-language.org/documentation/1.7.2/G.html#SYNOPSIS)	|
 |:---------------------|-------------------------------:|
-SubOpt API  | [[http://www.g-language.org/documentation/1.7.2/SubOpt.html#SYNOPSIS|English]]	|
+SubOpt API  | [English](http://www.g-language.org/documentation/1.7.2/SubOpt.html#SYNOPSIS)	|
 Rcmd API   | [[http://www.g-language.org/documentation/1.7.2/Rcmd.html#SYNOPSIS|English]]	|
-Messenger API	| [[http://www.g-language.org/documentation/1.7.2/G/Messenger.html#SYNOPSIS|English]]	|
-Analysis Methods API	| [[http://www.g-language.org/data/gaou/doc/asimo/odyssey.pdf|English]]	|
-GUI	| [[http://www.g-language.org/documentation/BAS.pdf|English (PDF)]]	 |
-GenomeProjector API| [[http://www.g-language.org/GenomeProjector/wiki/Documents#development_api|English]]      |
+Messenger API	| [English](http://www.g-language.org/documentation/1.7.2/G/Messenger.html#SYNOPSIS)	|
+Analysis Methods API	| [English](http://www.g-language.org/data/gaou/doc/asimo/odyssey.pdf)	|
+GUI	| [English (PDF)](http://www.g-language.org/documentation/BAS.pdf)	 |
+GenomeProjector API| [English](http://www.g-language.org/GenomeProjector/wiki/Documents#development_api)     |
 # Complete API 
 ^ Complete API (Pdoc)^
 | [[http://www.g-language.org/documentation/1.9.1/|Modules of G-language Genome Analysis Environment 1.9.1]] |
