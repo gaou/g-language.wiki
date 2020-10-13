@@ -132,9 +132,9 @@
   * deleted the following methods:
 
 ```
-   codon_amino_counter
-  _codon_amino_printer
-  _codon_usage_printer
+ codon_amino_counter
+ _codon_amino_printer
+ _codon_usage_printer
 ```
 
 
@@ -147,7 +147,7 @@
   * added URL support for readFile. Now you can do 
 
  ```
-  print readFile('http://togows.dbcls.jp/entry/pubmed/12538262')
+ print readFile('http://togows.dbcls.jp/entry/pubmed/12538262')
  ```
 
   * bug fix around $gb->output() for format other than GenBank.
@@ -187,7 +187,7 @@
   * added UNIX piping for G-language Shell. For example, now you can do the following:
 
 ```
-   $gb->find() |grep replication |head -n 5
+ $gb->find() |grep replication |head -n 5
 ```
 
 ## v.1.8.5    2008.11.01  
@@ -238,12 +238,12 @@
   * G::IO now keeps the pointer to the last instance created by new G(), which can be accessed by lastInstance G() or lastInstance G::IO(). SubOpt::opt_as_gb() now returns this lastInstance when there is no argument specified, so you can now do analysis in G-language Shell without making a variable for the G instance, as follows:
 
 ```
-  G > load ecoli
-  G > gcskew
-  [ecoli graph comes up]
-  G > load bsub
-  G > gcskew
-  [bsub graph comes up]
+ G > load ecoli
+ G > gcskew
+ [ecoli graph comes up]
+ G > load bsub
+ G > gcskew
+ [bsub graph comes up]
 ```
 
 ## v.1.8.0    2008.01.09  
@@ -293,7 +293,7 @@
   * removed G::Seq::Eliminate::eliminate_pat(). try the following instead:
 
  ```
-  foreach $cds ($gb->cds()){
+ foreach $cds ($gb->cds()){
       next if ($gb->around_startcodon($cds, 50, 50) =~ /pattern/);
   }`
 
@@ -367,19 +367,19 @@ most work just like sdb in G::DB::SDB.
   * using the above, $gb->{locus_tag name} and $gb->{gene name} now works! For example, in E.coli, all of the following can access the same data.
 
 ```
-  $gb->{FEATURE4}->{translation}
-   $gb->{CDS2}->{translation}
-   $gb->{thrA}->{translation}
-   $gb->{b0002}->{translation}
+ $gb->{FEATURE4}->{translation}
+ $gb->{CDS2}->{translation}
+ $gb->{thrA}->{translation}
+ $gb->{b0002}->{translation}
 ```
 
   * fixes in G::Prelude to take advantage of the above. For example, the following now works:
 
 ```
-   $gb->next_feature("thrA");
-   $gb->get_geneseq("thrA");
-   $gb->startcodon("thrA");
-   $gb->before_startcodon("thrA");
+ $gb->next_feature("thrA");
+ $gb->get_geneseq("thrA");
+ $gb->startcodon("thrA");
+ $gb->before_startcodon("thrA");
 ```
 
   * added $gb->find(). This method allows to search within the genome database instance $gb. See help for details.
