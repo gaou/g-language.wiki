@@ -9,7 +9,7 @@ Double click on an entry to see its documentation.
  Introduction to G-language GAE      | [English](http://link.g-language.org/wiki/introductiontog-languageenglish)  | [Japanese](http://link.g-language.org/wiki/introductiontog-languagejapanese) |
 |:-----------------------------------|---------:|:--------:| 
 GCskew Basics	  | [English](http://link.g-language.org/wiki/tutorialgcskewenglish)	  | [Japanese](http://link.g-language.org/wiki/tutorialgcskewjapanese)  |
-GCskew Advanced	  | [[GCskewAnalysisEnglish|English]]	  | [[GCskewAnalysisJapanese|Japanese]]  |
+GCskew Advanced	  | [English](http://link.g-language.org/wiki/gcskewanalysisenglish)	  | [Japanese](http://link.g-language.org/wiki/gcskewanalysisjapanese)  |
 GCskew Developer's Guide	  | [[GCskewOdysseyEnglish|English]]	  | [[GCskewOdysseyJapanese|Japanese]]  |
 Codon usage	  | [[TutorialCodonUsageEnglish|English]]	  | [[TutorialCodonUsageJapanese|Japanese]] |
 Bacteria analysis system	  | [[BacteriaAnalysisSystemEnglish|English]]	  | [[BacteriaAnalysisSystemJapanese|Japanese]] |
