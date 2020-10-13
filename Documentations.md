@@ -48,7 +48,8 @@ Complete API (Pdoc)
 
 # Benchmark comparison with Bioperl 
 
-^Benchmark | [[benchmark|English]] |
+Benchmark | [English](http://link.g-language.org/wiki/benchmark) |
+|:--------|-------------------------------:|
 
 # Architecture and Design 
 
