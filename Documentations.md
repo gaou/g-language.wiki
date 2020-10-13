@@ -16,7 +16,7 @@ Bacteria analysis system	  | [English](http://link.g-language.org/wiki/bacteriaa
 Learning Perl for genome analysis | [English](http://link.g-language.org/wiki/lerningperl)| [Japanese](http://web.sfc.keio.ac.jp/~gaou/wiki/wiki.cgi?page=%B8%A6%B5%E6%B4%D8%CF%A2%BB%F1%CE%C1)|
 Using BioMOBY with G-language GAE | [English](http://link.g-language.org/wiki/biomobyenglish) | [Japanese](http://link.g-language.org/wiki/biomobyjapanese)|
 Various Perl scripts	  | [English](http://link.g-language.org/wiki/variousperlscriptsenglish)	  | [Japanese](http://link.g-language.org/wiki/variousperlscriptsjapanese) |
-REST Web Service for Genome Analysis | [English](http://link.g-language.org/wiki/restgenomeanalysisenglish)	  | [Japanese](http://link.g-language.org/wiki/restgenomeanalysisjapanese)[[RESTGenomeAnalysisJapanese|Japanese]] |
+REST Web Service for Genome Analysis | [English](http://link.g-language.org/wiki/restgenomeanalysisenglish)	  | [Japanese](http://link.g-language.org/wiki/restgenomeanalysisjapanese) |
 # Manual 
 Main API	| [[http://www.g-language.org/documentation/1.7.2/G.html#SYNOPSIS|English]]	|
 SubOpt API  | [[http://www.g-language.org/documentation/1.7.2/SubOpt.html#SYNOPSIS|English]]	|
