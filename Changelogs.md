@@ -25,7 +25,8 @@
   * added pca, hclust, som, kmeans (subset of Rcmd but exported by default through G) for statistical analysis
   * added G::Tools::EMBOSS::emboss(), which can run both EMBOSS and KBWS applications. seqret() is now deprecated.
   * added an option to insert desired number of 'N's between contigs in new G() and load() with 'multiple locus' option.
-  * switched file conversion process from BioPerl to EMBOSS REST Service. Now the output formats supported are dependent on EMBOSS 
+  * switched file conversion process from BioPerl to EMBOSS REST Service. Now the output formats supported are dependent on EMBOSS  
+ 
     [http://emboss.sourceforge.net/docs/themes/SequenceFormats.html#out](http://emboss.sourceforge.net/docs/themes/SequenceFormats.html#out), but we now have support for GFF, GFF2, GFF3 output from $gb->output()
   * load() can now handle name of the species, its abbreviations, and NCBI taxonomy IDs for bacteria. For example, all of the following examples load E.coli K12 genome (NC_000913).
     * $gb = load("Escherichia coli");
