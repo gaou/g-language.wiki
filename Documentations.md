@@ -18,7 +18,8 @@ Using BioMOBY with G-language GAE | [English](http://link.g-language.org/wiki/bi
 Various Perl scripts	  | [English](http://link.g-language.org/wiki/variousperlscriptsenglish)	  | [Japanese](http://link.g-language.org/wiki/variousperlscriptsjapanese) |
 REST Web Service for Genome Analysis | [English](http://link.g-language.org/wiki/restgenomeanalysisenglish)	  | [Japanese](http://link.g-language.org/wiki/restgenomeanalysisjapanese) |
 # Manual 
-Main API	| [[http://www.g-language.org/documentation/1.7.2/G.html#SYNOPSIS|English]]	|
+Main API	| [English](http://www.g-language.org/documentation/1.7.2/G.html#SYNOPSIS)	|
+|:---------------------|-------------------------------:|
 SubOpt API  | [[http://www.g-language.org/documentation/1.7.2/SubOpt.html#SYNOPSIS|English]]	|
 Rcmd API   | [[http://www.g-language.org/documentation/1.7.2/Rcmd.html#SYNOPSIS|English]]	|
 Messenger API	| [[http://www.g-language.org/documentation/1.7.2/G/Messenger.html#SYNOPSIS|English]]	|
