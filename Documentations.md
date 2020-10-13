@@ -27,7 +27,8 @@ Analysis Methods API	| [English](http://www.g-language.org/data/gaou/doc/asimo/o
 GUI	| [English (PDF)](http://www.g-language.org/documentation/BAS.pdf)	 |
 GenomeProjector API| [English](http://www.g-language.org/GenomeProjector/wiki/Documents#development_api)     |
 # Complete API 
-^ Complete API (Pdoc)^
+Complete API (Pdoc)
+|:---------------------|
 | [[http://www.g-language.org/documentation/1.9.1/|Modules of G-language Genome Analysis Environment 1.9.1]] |
 | [[http://www.g-language.org/documentation/1.9.0/|Modules of G-language Genome Analysis Environment 1.9.0]] |
 | [[http://www.g-language.org/documentation/1.8.13/|Modules of G-language Genome Analysis Environment 1.8.13]] |
