@@ -1,12 +1,12 @@
 # Document Center 
 
 | AJAX Document Center | [http://ws.g-language.org/gdoc/](http://ws.g-language.org/gdoc/) |
-|:---------------------|-------------------------------:|
+|:---------------------|--------------------------------:|
 
 Double click on an entry to see its documentation.
 # Tutorials 
  
- Introduction to G-language GAE      | [English](http://link.g-language.org/wiki/introductiontog-languageenglish)  | [Japanese](http://link.g-language.org/wiki/introductiontog-languagejapanese) |
+Introduction to G-language GAE      | [English](http://link.g-language.org/wiki/introductiontog-languageenglish)  | [Japanese](http://link.g-language.org/wiki/introductiontog-languagejapanese) |
 |:--------------------------------------|---------:|:--------:| 
 GCskew Basics	  | [English](http://link.g-language.org/wiki/tutorialgcskewenglish) | [Japanese](http://link.g-language.org/wiki/tutorialgcskewjapanese)  |
 GCskew Advanced	  | [English](http://link.g-language.org/wiki/gcskewanalysisenglish) | [Japanese](http://link.g-language.org/wiki/gcskewanalysisjapanese)  |
@@ -54,9 +54,9 @@ Benchmark | [English](http://link.g-language.org/wiki/benchmark) |
 # Architecture and Design 
 
 The Development and Design of a Generic Genome Analysis Environment: The G-language system  
-|:--------------------------------------------------|-----------------------------------:|
+|:--------------------------------------------------|------------------------------------:|
 | [English](http://www.g-language.org/old/paper/gl.htm)	| [Japanese](http://www.g-language.org/old/paper/gl1.pdf)|
-\\
+
 ^Inspire	| [[Inspire|Japanese]]	|
 ^Bluebird  | [[Bluebird|Japanese]]	|
 ^Skyline   | [[Skyline|Japanese]]	|
