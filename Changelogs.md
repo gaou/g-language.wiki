@@ -124,14 +124,18 @@
   * fixed a bug that adds blank line when encountering very long feature entry in G::IO::GenBankO
   * deprecated the following methods:
 
-`  codon_counter
-amino_counter`
+```  
+ codon_counter
+ amino_counter
+```
 
   * deleted the following methods:
 
- `  codon_amino_counter
- _codon_amino_printer
- _codon_usage_printer`
+```
+   codon_amino_counter
+  _codon_amino_printer
+  _codon_usage_printer
+```
 
 
 ## v.1.8.9    2009.08.16  
@@ -142,7 +146,9 @@ amino_counter`
   * added opt_inputType()
   * added URL support for readFile. Now you can do 
 
- `  print readFile('http://togows.dbcls.jp/entry/pubmed/12538262')`
+ ```
+  print readFile('http://togows.dbcls.jp/entry/pubmed/12538262')
+ ```
 
   * bug fix around $gb->output() for format other than GenBank.
   * support for taxonomy annotation for GenBank files (header) (contributed by Haruo Suzuki)
@@ -180,7 +186,9 @@ amino_counter`
   * updated gcsi() to version 2
   * added UNIX piping for G-language Shell. For example, now you can do the following:
 
- `   $gb->find() |grep replication |head -n 5`
+```
+   $gb->find() |grep replication |head -n 5
+```
 
 ## v.1.8.5    2008.11.01  
   * fixed a bug of seqinfo() in handling capitalized sequence data.
@@ -229,13 +237,14 @@ amino_counter`
   * help shows documentation when there is only one possible entry
   * G::IO now keeps the pointer to the last instance created by new G(), which can be accessed by lastInstance G() or lastInstance G::IO(). SubOpt::opt_as_gb() now returns this lastInstance when there is no argument specified, so you can now do analysis in G-language Shell without making a variable for the G instance, as follows:
 
- `  G > load ecoli
+```
+  G > load ecoli
    G > gcskew
    [ecoli graph comes up]
    G > load bsub
    G > gcskew
-   [bsub graph comes up]`
-
+   [bsub graph comes up]
+```
 
 ## v.1.8.0    2008.01.09  
 
@@ -283,7 +292,8 @@ amino_counter`
   * added $gb->around_startcodon() and $gb->around_stopcodon()
   * removed G::Seq::Eliminate::eliminate_pat(). try the following instead:
 
- `  foreach $cds ($gb->cds()){
+ ```
+  foreach $cds ($gb->cds()){
       next if ($gb->around_startcodon($cds, 50, 50) =~ /pattern/);
   }`
 
@@ -292,7 +302,8 @@ amino_counter`
 `   foreach $cds ($gb->cds()){
       my $genelength = length($gb->get_geneseq($cds))
       next if ($genelength > 10000 || $genelength < 20);
-  }`
+  }
+```
 
   * moved G::Seq::Eliminate::eliminate_atg to G::Seq::Util::filter_cds_by_atg. G::Seq::Eliminate is deprecated.
   * removed maskseq, pasteseq, cds_echo, print_gene_function_list, atgcon from G::Seq::Util
@@ -318,14 +329,16 @@ amino_counter`
    * made $gb->cds() depend on $gb->feature()
    * G::DB::BDB (codename: Bluebird and Orochi) implemented. Something like following works now:)
 
-`  $db = db_load("gene",  
+```
+  $db = db_load("gene",  
                          -driver=>"mysql", 
                          -database=>"mus_musculus_core_46_36g", 
                          -host=>"ensembldb.ensembl.org", 
                          -port=>3306,  
                          -primarykey=>"gene_id" 
                         ); 
-  say $db->{239967}->{status};` 
+  say $db->{239967}->{status};
+``` 
        
 exported methods are:
 
@@ -353,17 +366,21 @@ most work just like sdb in G::DB::SDB.
   * $gb->{CDS$n} is no longer separate: it is now an alias (reference or pointer) to corresponding $gb->{FEATURE$i}.
   * using the above, $gb->{locus_tag name} and $gb->{gene name} now works! For example, in E.coli, all of the following can access the same data.
 
-`  $gb->{FEATURE4}->{translation}
+```
+  $gb->{FEATURE4}->{translation}
    $gb->{CDS2}->{translation}
    $gb->{thrA}->{translation}
-   $gb->{b0002}->{translation}`
+   $gb->{b0002}->{translation}
+```
 
   * fixes in G::Prelude to take advantage of the above. For example, the following now works:
 
-`  $gb->next_feature("thrA");
+```
+   $gb->next_feature("thrA");
    $gb->get_geneseq("thrA");
    $gb->startcodon("thrA");
-   $gb->before_startcodon("thrA");`
+   $gb->before_startcodon("thrA");
+```
 
   * added $gb->find(). This method allows to search within the genome database instance $gb. See help for details.
 
@@ -395,10 +412,12 @@ most work just like sdb in G::DB::SDB.
   * Math::FFT is now required.
   * removed the following deprecated modules
 
-`        G::SystemsBiology::Serizawa
+```
+         G::SystemsBiology::Serizawa
          G::SystemsBiology::EcellReader
          G::SystemsBiology::Pathway
-         G::Tools::RCluster (this is moved to Rcmd::Clustering`
+         G::Tools::RCluster (this is moved to Rcmd::Clustering
+```
 
   * fixed line length bug in Rcmd.pm
   * added G::Tools::GMap for generating Google Map View
@@ -425,7 +444,7 @@ most work just like sdb in G::DB::SDB.
 
   * added G::Tools::Statistics. exported methods are:
 
-　             ` mean
+```              mean
                  sum
                  variance
                  standard_deviation
@@ -436,7 +455,8 @@ most work just like sdb in G::DB::SDB.
                  median
                  least_squares_fit
                  cor
-                 ttest`
+                 ttest
+```
 
 where cor include options for Spearman's, Pearson's, and Kendall's methods, and ttest supports both independent and paired Student's t-test.
 
@@ -481,10 +501,11 @@ where cor include options for Spearman's, Pearson's, and Kendall's methods, and 
   * use "no cache" option to use no caching, "force cache" option to rebuild cache in new G() when necessary.
   * added the following methods
 
-`  	query_arm
+```  	query_arm
 	dist_in_cc
 	set_strand
-	genes_from_ori`
+	genes_from_ori
+```
 
 ## v.1.6.3    2007.01.12 
 
@@ -516,13 +537,15 @@ G::Skyline inherits G::IO::GenBankO, which inherits G::IO::GenBankI, which inher
 
 The following is the explanation of [new|altered] modules:
 
-` G.pm              Inherits G::Skyline. Now only responsible for 'new G()' options and output options
+```
+  G.pm              Inherits G::Skyline. Now only responsible for 'new G()' options and output options
   G::Prelude        Core of core. Base class with manipulation methods only.
   G::IO::GenBankI   Inherits G::Prelude. Embedded with GenBank parsers.
   G::IO::GenBankO   Inherits G::GenBankI. Responsible for GenBank flatfile output.     
   G::IO::Bioperl    Responsible for the conversion of Bio::Seq::RichSeq to G::Skyline
   G::IO::Annotation Embedded with annotation functions
-  G::Skyline        Dummy class that multiply inherit the above classes`
+  G::Skyline        Dummy class that multiply inherit the above classes
+```
 
 complement() and translate() are moved to G::Seq::Primitive so that they can be 'use'-ed internally from odyssey modules.
 
@@ -531,21 +554,27 @@ As stated above, with stronger object oriented form, it is easier to expand the 
   * enhanced bioperl porting
 Conversion of Bio::Seq::RichSeq object to G::Skyline object is further enhanced, now almost perfectly mirroring including the header and the 'join' field.
         
-` G::IO::Bioperl::convert(struct Bio::Seq::RichSeq, struct G::Skyline);`
+```
+ G::IO::Bioperl::convert(struct Bio::Seq::RichSeq, struct G::Skyline);
+```
 
 easily converts the bioperl object.
 
 SubOpt protocol is also enhanced so that now it can take bioperl object as well as G object. Therefore, all odyssey functions can be directly accessed from bioperl as follows:
 
-`         $in = new Bio::SeqIO('-file'=>"hoge.embl");
+```
+         $in = new Bio::SeqIO('-file'=>"hoge.embl");
           $bioperl = $in->next_seq();
-          gcskew($bioperl, -window=>1000, -output=>"show");`
+          gcskew($bioperl, -window=>1000, -output=>"show");
+```
 
   * new interpreter for loading options
 
 Multiple options can now be used. For example, 
 
-`   $gb = new G("hoge.embl", "EMBL", "no msg", "without annotation", "longest ORF annotation", "multiple locus");`
+```
+   $gb = new G("hoge.embl", "EMBL", "no msg", "without annotation", "longest ORF annotation", "multiple locus");
+```
 
 is now possible. Order can be random.
 
