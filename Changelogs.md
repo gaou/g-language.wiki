@@ -334,14 +334,14 @@
    * G::DB::BDB (codename: Bluebird and Orochi) implemented. Something like following works now:)
 
 ```
-  $db = db_load("gene",  
-                         -driver=>"mysql", 
-                         -database=>"mus_musculus_core_46_36g", 
-                         -host=>"ensembldb.ensembl.org", 
-                         -port=>3306,  
-                         -primarykey=>"gene_id" 
-                        ); 
-  say $db->{239967}->{status};
+ $db = db_load("gene",  
+                     -driver=>"mysql", 
+                     -database=>"mus_musculus_core_46_36g", 
+                     -host=>"ensembldb.ensembl.org", 
+                     -port=>3306,  
+                     -primarykey=>"gene_id" 
+                     ); 
+ say $db->{239967}->{status};
 ``` 
        
 exported methods are:
