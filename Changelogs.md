@@ -568,8 +568,8 @@ SubOpt protocol is also enhanced so that now it can take bioperl object as well 
 
 ```
          $in = new Bio::SeqIO('-file'=>"hoge.embl");
-          $bioperl = $in->next_seq();
-          gcskew($bioperl, -window=>1000, -output=>"show");
+         $bioperl = $in->next_seq();
+         gcskew($bioperl, -window=>1000, -output=>"show");
 ```
 
   * new interpreter for loading options
