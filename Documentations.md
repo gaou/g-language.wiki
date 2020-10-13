@@ -21,7 +21,7 @@ REST Web Service for Genome Analysis | [English](http://link.g-language.org/wiki
 Main API	| [English](http://www.g-language.org/documentation/1.7.2/G.html#SYNOPSIS)	|
 |:---------------------|-------------------------------:|
 SubOpt API  | [English](http://www.g-language.org/documentation/1.7.2/SubOpt.html#SYNOPSIS)	|
-Rcmd API   | [[http://www.g-language.org/documentation/1.7.2/Rcmd.html#SYNOPSIS|English]]	|
+Rcmd API   | [English](http://www.g-language.org/documentation/1.7.2/SubOpt.html#SYNOPSIS)	|
 Messenger API	| [English](http://www.g-language.org/documentation/1.7.2/G/Messenger.html#SYNOPSIS)	|
 Analysis Methods API	| [English](http://www.g-language.org/data/gaou/doc/asimo/odyssey.pdf)	|
 GUI	| [English (PDF)](http://www.g-language.org/documentation/BAS.pdf)	 |
