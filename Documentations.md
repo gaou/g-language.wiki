@@ -9,14 +9,14 @@ Double click on an entry to see its documentation.
  Introduction to G-language GAE      | [English](http://link.g-language.org/wiki/introductiontog-languageenglish)  | [Japanese](http://link.g-language.org/wiki/introductiontog-languagejapanese) |
 |:--------------------------------------|---------:|:--------:| 
 GCskew Basics	  | [English](http://link.g-language.org/wiki/tutorialgcskewenglish) | [Japanese](http://link.g-language.org/wiki/tutorialgcskewjapanese)  |
-GCskew Advanced	  | [English](http://link.g-language.org/wiki/gcskewanalysisenglish)	  | [Japanese](http://link.g-language.org/wiki/gcskewanalysisjapanese)  |
-GCskew Developer's Guide	  | [English](http://link.g-language.org/wiki/gcskewodysseyenglish)	  | [Japanese](http://link.g-language.org/wiki/gcskewodysseyjapanese)  |
-Codon usage	  | [English](http://link.g-language.org/wiki/tutorialcodonusageenglish)	  | [Japanese](http://link.g-language.org/wiki/tutorialcodonusagejapanese) |
-Bacteria analysis system	  | [English](http://link.g-language.org/wiki/bacteriaanalysissystemenglish)	  | [Japanese](http://link.g-language.org/wiki/bacteriaanalysissystemjapanese) |
+GCskew Advanced	  | [English](http://link.g-language.org/wiki/gcskewanalysisenglish) | [Japanese](http://link.g-language.org/wiki/gcskewanalysisjapanese)  |
+GCskew Developer's Guide	  | [English](http://link.g-language.org/wiki/gcskewodysseyenglish) | [Japanese](http://link.g-language.org/wiki/gcskewodysseyjapanese)  |
+Codon usage	  | [English](http://link.g-language.org/wiki/tutorialcodonusageenglish) | [Japanese](http://link.g-language.org/wiki/tutorialcodonusagejapanese) |
+Bacteria analysis system	  | [English](http://link.g-language.org/wiki/bacteriaanalysissystemenglish) | [Japanese](http://link.g-language.org/wiki/bacteriaanalysissystemjapanese) |
 Learning Perl for genome analysis | [English](http://link.g-language.org/wiki/lerningperl)| [Japanese](http://web.sfc.keio.ac.jp/~gaou/wiki/wiki.cgi?page=%B8%A6%B5%E6%B4%D8%CF%A2%BB%F1%CE%C1)|
 Using BioMOBY with G-language GAE | [English](http://link.g-language.org/wiki/biomobyenglish) | [Japanese](http://link.g-language.org/wiki/biomobyjapanese)|
-Various Perl scripts	  | [English](http://link.g-language.org/wiki/variousperlscriptsenglish)	  | [Japanese](http://link.g-language.org/wiki/variousperlscriptsjapanese) |
-REST Web Service for Genome Analysis | [English](http://link.g-language.org/wiki/restgenomeanalysisenglish)	  | [Japanese](http://link.g-language.org/wiki/restgenomeanalysisjapanese) |
+Various Perl scripts	  | [English](http://link.g-language.org/wiki/variousperlscriptsenglish)  | [Japanese](http://link.g-language.org/wiki/variousperlscriptsjapanese) |
+REST Web Service for Genome Analysis | [English](http://link.g-language.org/wiki/restgenomeanalysisenglish) | [Japanese](http://link.g-language.org/wiki/restgenomeanalysisjapanese) |
 # Manual 
 Main API	| [English](http://www.g-language.org/documentation/1.7.2/G.html#SYNOPSIS)	|
 |:---------------------|-------------------------------:|
