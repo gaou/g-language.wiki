@@ -89,8 +89,8 @@
   * changed sequence retrieval from BioPerl to togoWS (about x5~x10 faster)
   * opt_as_gb() now accepts filenames and accession numbers. For example, the following now works:
 
-``` ruby
- gcskew('NC_000913');
+``` 
+ gcskew(<font color="Red">'NC_000913'</font>);
  gcskew('somewhere/hoge.gbk');
  gcskew('embl:U00096');
 ```
