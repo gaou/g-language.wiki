@@ -1,4 +1,4 @@
- G-Links 
+# G-Links 
 
 G-Links is a rapid data "broker" service that collects and adds related information to a given gene (or gene set).
 
@@ -9,7 +9,7 @@ With the availability of numerous curated databases, researchers are nowadays ab
 ##### Base URL 
    * http://link.g-language.org/
 
-# Quick Start 
+## Quick Start 
 <html>
    <form action="http://link.g-language.org/" method="post" enctype='multipart/form-data'>
       <p>
