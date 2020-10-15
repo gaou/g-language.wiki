@@ -57,7 +57,7 @@ Benchmark | [English](http://link.g-language.org/wiki/benchmark) |
 |[English](http://www.g-language.org/old/paper/gl.htm)	| [Japanese](http://www.g-language.org/old/paper/gl1.pdf)|
 |:------------------------------|-------------------------------:| 
 
-^Inspire	| [Japanese](http://link.g-language.org/wiki/inspire) |
+Inspire	| [Japanese](http://link.g-language.org/wiki/inspire) |
 |:------------------------------|-------------------------------:| 
 Bluebird  | [Japanese](http://link.g-language.org/wiki/bluebird) |
 Skyline   | [Japanese](http://link.g-language.org/wiki/skyline)	|
