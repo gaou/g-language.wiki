@@ -53,8 +53,7 @@ Benchmark | [English](http://link.g-language.org/wiki/benchmark) |
 
 # Architecture and Design 
 
-|/2.The Development and Design of a Generic Genome Analysis Environment: The G-language system |
-| [English](http://www.g-language.org/old/paper/gl.htm)	| [Japanese](http://www.g-language.org/old/paper/gl1.pdf)|
+|/2.The Development and Design of a Generic Genome Analysis Environment: The G-language system |[English](http://www.g-language.org/old/paper/gl.htm)	| [Japanese](http://www.g-language.org/old/paper/gl1.pdf)|
 |:------------------------------|-------------------------------:| 
 
 ^Inspire	| [Japanese](http://link.g-language.org/wiki/inspire) |
