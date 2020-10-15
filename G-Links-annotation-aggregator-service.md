@@ -39,7 +39,7 @@ With the availability of numerous curated databases, researchers are nowadays ab
 **This section describes the G-Links URI syntax conventions: for usage examples, scroll below.** G-Link is provided by REST interface. Database cross-references information related as given gene ID or sequence (nucleotide or amino acid) can be accessed through HTTP GET/POST request using unique URI.
 
 
-# REST URI conventions 
+## REST URI conventions 
 URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be queried by altering the URL.
 
 ![figure1](https://user-images.githubusercontent.com/1005880/96087438-cedcf000-0efe-11eb-8b37-d3ee7c576d5d.png)
