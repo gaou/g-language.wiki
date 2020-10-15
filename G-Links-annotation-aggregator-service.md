@@ -50,7 +50,7 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
 ![figure2](https://user-images.githubusercontent.com/1005880/96087802-68a49d00-0eff-11eb-8093-3a3314586439.png)
 
 
-# Qualifiers 
+## Qualifiers 
 ##### Standard qualifiers 
    * GENE
     * Sequence (nucleotide or amino acid)
