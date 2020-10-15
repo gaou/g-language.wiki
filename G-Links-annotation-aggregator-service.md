@@ -44,13 +44,14 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
 
 ![figure1](https://user-images.githubusercontent.com/1005880/96087438-cedcf000-0efe-11eb-8b37-d3ee7c576d5d.png)
 
-===== HTML output =====
+# HTML output 
  HTML output example of BRCA1_HUMAN (UniProt ID of BRCA1 gene in humans). By default, access to G-Links with web browsers display the results in interactive HTML, with related image gallery implemented with CoverFlow (http://imageflow.finnrudolph.de/) on the top, followed by a large table of annotations and cross-references. 
 
-{{::figure2.png?600|}}
+![figure2](https://user-images.githubusercontent.com/1005880/96087802-68a49d00-0eff-11eb-8093-3a3314586439.png)
 
-===== Qualifiers =====
-== Standard qualifiers ==
+
+# Qualifiers 
+##### Standard qualifiers 
    * GENE
     * Sequence (nucleotide or amino acid)
     * Gene ID (Available ID list is [[http://link.g-language.org/input_list|here]])
@@ -58,7 +59,7 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
     * NCBI tax ID (i.e. [[http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9606|9606]])
     * RefSeq Genome ID (i.e. NC_000913)
 
-== Optional qualifiers ==
+##### Optional qualifiers 
   * /format=[FORMAT]
     * tsv <default> (Tabular)
     * nt (Notation3)
@@ -90,15 +91,15 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
   * /direct=0
     * if "/direct=1", this service shows related information about top-hit Uniprot ID (feeling lucky)
 
-===== List of available databases (IDs) =====
+# List of available databases (IDs) 
 Overview of supported databases and web services in G-Links:
 {{:table1.png?600|}}
 
 Detailed list is as follows:
   * INPUT  : http://link.g-language.org/input_list
   * OUTPUT : http://link.g-language.org/output_list
-===== Usage Examples =====
-==== Query URLs ====
+# Usage Examples 
+## Query URLs 
   * <html><a href="http://link.g-language.org/GeneID:947170">http://link.g-language.org/GeneID:947170</a></html>
     * Related information to GeneID:947170 as tabular format.
   * <html><a href="http://link.g-language.org/eco:b2699/format=nt/extract=GOslim">http://link.g-language.org/eco:b2699/format=nt/extract=GOslim</a></html>
@@ -107,7 +108,7 @@ Detailed list is as follows:
     * Information table about UniProt IDs which is reported by BLAT search about given AminoSeq against Swiss-Prot.
   * <html><a href="http://link.g-language.org/9606/format=text/filter=:cancer|KEGG_Disease/extract=DISEASE|KEGG_Disease">http://link.g-language.org/9606/format=text/filter=:cancer|KEGG_Disease/extract=DISEASE|KEGG_Disease</a></html>
     * DISEASE information which is gene sets related to cancer
-==== Sample Scripts ====
+## Sample Scripts 
   * http://gist.github.com/cory-ko/4753253
     * Perl script to get related information to top-hit UniProt ID by BLAT search against Swiss-Prot.
 
@@ -401,12 +402,12 @@ G-Links database is updated once every six month. Next update is Feb 2016.
   * BIOGRID : 3.4.129
   * Gene Ontology : 2015-09-24
 
-===== License =====
+# License 
   * Data and images from UniProt: [[http://www.uniprot.org/help/license|Creative Commons Attribution-NoDerivs]]
   * Data and images from Coxpresdb: [[http://coxpresdb.jp/license.shtml|Creative Commons Attribution 2.1]]
   * Data and images from PDB: [[http://www.rcsb.org/pdb/static.do?p=general_information/about_pdb/policies_references.html|Free of all copyright restrictions]]
   * Data and images from STRING API: [[http://string-db.org/help/index.jsp?topic=/org.string-db.docs/api.html|N.A. for individual items]]
   * Data and images from KEGG: [[http://www.kegg.jp/kegg/legal.html|Commercial users should obtain a license]]
 
-===== Reference =====
+# Reference 
   * [[http://www.g-language.org/data/cory/glinks_poster.pdf|Poster (BMB2012)]]
