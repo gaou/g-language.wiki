@@ -93,8 +93,3 @@ v2roadmap	| [Japanese](http://link.g-language.org/wiki/v2roadmap) |
 
 
 
-\\
-
-\\
-
-\\
