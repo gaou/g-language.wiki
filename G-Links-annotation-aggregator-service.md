@@ -91,15 +91,15 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
   * /direct=0
     * if "/direct=1", this service shows related information about top-hit Uniprot ID (feeling lucky)
 
-# List of available databases (IDs) 
+## List of available databases (IDs) 
 Overview of supported databases and web services in G-Links:
 {{:table1.png?600|}}
 
 Detailed list is as follows:
   * INPUT  : http://link.g-language.org/input_list
   * OUTPUT : http://link.g-language.org/output_list
-# Usage Examples 
-## Query URLs 
+## Usage Examples 
+### Query URLs 
   * <html><a href="http://link.g-language.org/GeneID:947170">http://link.g-language.org/GeneID:947170</a></html>
     * Related information to GeneID:947170 as tabular format.
   * <html><a href="http://link.g-language.org/eco:b2699/format=nt/extract=GOslim">http://link.g-language.org/eco:b2699/format=nt/extract=GOslim</a></html>
@@ -121,7 +121,7 @@ Detailed list is as follows:
   * https://gist.github.com/cory-ko/4755115
     * Java script to get related information about hsa:128 and RECA_ECOLI in TSV format.
  
-==== Example of programatic access ====
+## Example of programatic access 
 
 One of the strength of G-Links is its programmatic access. For example, GO slim classification of all genes of E.coli for GO:Process ontology can be retrieved from the following URL:
   * http://link.g-language.org/NC_000913/extract=GOslim_process 
