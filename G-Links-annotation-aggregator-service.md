@@ -52,9 +52,8 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
 
 ## Qualifiers 
 ##### Standard qualifiers 
-   * GENE
+   * GENE  
     * Sequence (nucleotide or amino acid)  
-
     * Gene ID (Available ID list is [here](http://link.g-language.org/input_list))
        * Note: NCBI Entrez Gene ID needs to be specified as "GeneID:¥d", since G-Links considers IDs in numbers-only as taxonomy ID. 
     * NCBI tax ID (i.e. [9606](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9606)
