@@ -5,21 +5,21 @@
       * [Mailing Lists](software#mailing_lists)
       * [Development](software#development_web_site)
       * [Screenshots](Screenshots)
-  * [[documents|Documentations]]
+  * [[Documents|Documentations]]
       * [AJAX Document Center](https://rest.g-language.org/gdoc/)
       * [G-language Cookbook](cookbook)
       * [Chaos Game Representation](http://www.g-language.org/wiki/cgr)
-  * [[bookmarklet|G-language Bookmarklet]]
+  * [[Bookmarklet|G-language Bookmarklet]]
       * [Custom Bookmarklet Generator](http://www.g-language.org/cube/generator/)
-  * [[glinks|G-Links annotation aggregator service]]
-  * [[rest|REST Web Service]]
+  * [[Glinks|G-Links annotation aggregator service]]
+  * [[Rest|REST Web Service]]
       * [[https://rest.g-language.org/emboss|REST Web Service for EMBOSS]]
       * [[https://rest.g-language.org/keggapi|REST Web Service for KEGG API]]
       * [[https://www.g-language.org/wiki/copasi|REST Web Service for COPASI]]
       * [[https://www.g-language.org/wiki/ecell|REST Web Service for E-Cell]]
       * [[https://www.g-language.org/wiki/restaurog|REST Web Service for Restauro-G]]
 
-  * [[soap|SOAP Web Service]]
+  * [[Soap|SOAP Web Service]]
   * G-language Maps
       * [[http://www.g-language.org/GenomeProjector/|GenomeProjector]]
       * [[http://www.g-language.org/PathwayProjector/|PathwayProjector]]
