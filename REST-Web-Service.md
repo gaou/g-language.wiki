@@ -27,11 +27,15 @@ The web service API is already utilized in several software tools, including [a 
    * [https://rest.g-language.org/organism_list/](https://rest.g-language.org/organism_list/)
 ### Syntax 
 
-```  https://rest.g-language.org/[genome]/[gene]/[feature]```
+``` 
+ https://rest.g-language.org/[genome]/[gene]/[feature]
+```
 
 #### Genomes (nucleotide composition) 
 
-```  https://rest.g-language.org/[genome]```
+```  
+https://rest.g-language.org/[genome]
+```
 
 #### examples 
   * [https://rest.g-language.org/ecoli ](https://rest.g-language.org/ecoli ) (G-language preset genome)
@@ -39,7 +43,9 @@ The web service API is already utilized in several software tools, including [a 
   * [https://rest.g-language.org/B619CD](https://rest.g-language.org/B619CD) (G-language REST temporary reference id)
 #### Genes 
 
-``` https://rest.g-language.org/[genome]/[gene]```
+```
+ https://rest.g-language.org/[genome]/[gene]
+```
 
 #### examples 
   * [https://rest.g-language.org/ecoli/recA](https://rest.g-language.org/ecoli/recA) (common gene name)
@@ -48,7 +54,9 @@ The web service API is already utilized in several software tools, including [a 
   * [https://rest.g-language.org/ecoli/CDS2646](https://rest.g-language.org/ecoli/CDS2646) (G-language CDS id)
 #### features 
 
-``https://rest.g-language.org/[genome]/[gene]/[feature]``
+```
+https://rest.g-language.org/[genome]/[gene]/[feature]
+```
 
 #### examples 
   * https://rest.g-language.org/mgen/metX/gene (gene name)
@@ -102,9 +110,9 @@ https://rest.g-language.org/[genome]/[method]/[required input (if any)]/[option1
 #### list of available analysis methods 
   * https://rest.g-language.org/method_list/
 #### Syntax 
-<code>
+```
 https://rest.g-language.org/[method]/[required input (if any)]/[option1=value]/[option2=value]...
-</code>
+```
 
 #### Examples 
 
