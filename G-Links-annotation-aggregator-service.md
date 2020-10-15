@@ -93,6 +93,7 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
 
 ## List of available databases (IDs) 
 Overview of supported databases and web services in G-Links:
+
 {{:table1.png?600|}}
 
 Detailed list is as follows:
