@@ -42,7 +42,7 @@ With the availability of numerous curated databases, researchers are nowadays ab
 # REST URI conventions 
 URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be queried by altering the URL.
 
-{{::figure1.png?600|}}
+![Uploading figure1.png…]()
 
 ===== HTML output =====
  HTML output example of BRCA1_HUMAN (UniProt ID of BRCA1 gene in humans). By default, access to G-Links with web browsers display the results in interactive HTML, with related image gallery implemented with CoverFlow (http://imageflow.finnrudolph.de/) on the top, followed by a large table of annotations and cross-references. 
