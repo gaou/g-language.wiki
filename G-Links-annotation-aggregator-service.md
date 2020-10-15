@@ -101,6 +101,7 @@ Detailed list is as follows:
   * OUTPUT : http://link.g-language.org/output_list
 ## Usage Examples 
 ### Query URLs 
+
   * <html><a href="http://link.g-language.org/GeneID:947170">http://link.g-language.org/GeneID:947170</a></html>    
      * Related information to GeneID:947170 as tabular format.
 
