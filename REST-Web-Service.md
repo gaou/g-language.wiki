@@ -28,7 +28,7 @@ The web service API is already utilized in several software tools, including [a 
 ### Syntax 
 
 ``` 
- https://rest.g-language.org/[genome]/[gene]/[feature]
+https://rest.g-language.org/[genome]/[gene]/[feature]
 ```
 
 #### Genomes (nucleotide composition) 
