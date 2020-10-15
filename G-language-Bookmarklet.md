@@ -22,7 +22,6 @@ Use Safari 4, Firefox 3.5 or above for full functionality.
 
 <html>
 <!--{{:cube.png?400|}}-->
-</html>
 <html>
 <object width="600" height="481"><param name="movie" value="http://www.youtube.com/v/gCwrURKGbz8?fs=1&amp;hl=en&hd=1&cc_load_policy=1"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/gCwrURKGbz8?fs=1&amp;hl=en&hd=1&cc_load_policy=1" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="600" height="481"></embed></object>
 </html>
