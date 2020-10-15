@@ -16,7 +16,7 @@ Since it is more easily to see an actual example, click on the following link. T
 
 <html>
 <a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube-newwindow.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">or this one (open new window)</a>
-</html>  
+</html>   
 
  
 Use Safari 4, Firefox 3.5 or above for full functionality.
