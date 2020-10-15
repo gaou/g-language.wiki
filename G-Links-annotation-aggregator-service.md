@@ -411,11 +411,11 @@ G-Links database is updated once every six month. Next update is Feb 2016.
   * Gene Ontology : 2015-09-24
 
 # License 
-  * Data and images from UniProt: [[http://www.uniprot.org/help/license|Creative Commons Attribution-NoDerivs]]
-  * Data and images from Coxpresdb: [[http://coxpresdb.jp/license.shtml|Creative Commons Attribution 2.1]]
-  * Data and images from PDB: [[http://www.rcsb.org/pdb/static.do?p=general_information/about_pdb/policies_references.html|Free of all copyright restrictions]]
-  * Data and images from STRING API: [[http://string-db.org/help/index.jsp?topic=/org.string-db.docs/api.html|N.A. for individual items]]
-  * Data and images from KEGG: [[http://www.kegg.jp/kegg/legal.html|Commercial users should obtain a license]]
+  * Data and images from UniProt: [Creative Commons Attribution-NoDerivs](https://www.uniprot.org/help/license)
+  * Data and images from Coxpresdb: [Creative Commons Attribution 2.1](http://coxpresdb.jp/license.shtml)
+  * Data and images from PDB: [Free of all copyright restrictions](https://www.rcsb.org/pages/policies)
+  * Data and images from STRING API: [N.A. for individual items](http://string-db.org/help/index.jsp?topic=/org.string-db.docs/api.html)
+  * Data and images from KEGG: [Commercial users should obtain a license](https://www.kegg.jp/kegg/legal.html)
 
 # Reference 
-  * [[http://www.g-language.org/data/cory/glinks_poster.pdf|Poster (BMB2012)]]
+  * [Poster (BMB2012)](http://www.g-language.org/data/cory/glinks_poster.pdf)
