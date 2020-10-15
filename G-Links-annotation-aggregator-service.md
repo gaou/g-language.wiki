@@ -102,13 +102,18 @@ Detailed list is as follows:
 ## Usage Examples 
 ### Query URLs 
 
-  * <html><a href="http://link.g-language.org/GeneID:947170">http://link.g-language.org/GeneID:947170</a></html>    
+  * <html><a href="http://link.g-language.org/GeneID:947170">http://link.g-language.org/GeneID:947170</a></html>   
+   
     * Related information to GeneID:947170 as tabular format.
-  * <html><a href="http://link.g-language.org/eco:b2699/format=nt/extract=GOslim">http://link.g-language.org/eco:b2699/format=nt/extract=GOslim</a></html>  
+  * <html><a href="http://link.g-language.org/eco:b2699/format=nt/extract=GOslim">http://link.g-language.org/eco:b2699/format=nt/extract=GOslim</a></html>
+  
     * GO slim about eco:b2699 (KEGG Gene) as N-Triple format.
   * <html><a href="http://link.g-language.org/MMQESATETISNSSMNQNGMSTLSSQLDAGSRDGRSSGDTSSEVSTVELLHLQQQQALQAARQLLLQQQTSGLKSPKSSDKQRPLQVPVSVAMMTPQVITPQQMQQILQQQVLSPQQLQALLQQQQAVMLQQQQLQEFYKKQQEQLHLQLLQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQHPGKQAKEQQQQQQQQQQLAAQQLVFQQQLLQMQQLQQQQHLLSLQ">http://link.g-language.org/MMQESATETISNSSMNQNGMSTLSSQLDAGSRDGRSSG...</a></html>  
-    * Information table about UniProt IDs which is reported by BLAT search about given AminoSeq against Swiss-Prot.    
+  
+    * Information table about UniProt IDs which is reported by BLAT search about given AminoSeq against Swiss-Prot.
+    
   * <html><a href="http://link.g-language.org/9606/format=text/filter=:cancer|KEGG_Disease/extract=DISEASE|KEGG_Disease">http://link.g-language.org/9606/format=text/filter=:cancer|KEGG_Disease/extract=DISEASE|KEGG_Disease</a></html>  
+  
      * DISEASE information which is gene sets related to cancer  
 
 ## Sample Scripts 
