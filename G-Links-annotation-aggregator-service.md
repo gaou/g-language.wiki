@@ -135,15 +135,15 @@ One of the strength of G-Links is its programmatic access. For example, GO slim 
   * http://link.g-language.org/NC_000913/extract=GOslim_process 
 This result is shown as a formatted HTML page when viewed in a browser, but when it is accessed from the command line or from programs, the result is automatically returned as TSV file. Using this, simple combination of UNIX commands can produce a classification summary of all genes in E.coli with GOslim:Process terms. Here is an example:
 
-<code>
+```
 $ curl -v http://link.g-language.org/NC_000913/extract=GOslim_process  |grep \# |cut -f 2,3 |grep GO: |sort |uniq -c |sort -rn
-</code>
+```
 
 Here, G-Links is accessed from the command line, producing the result to standard output via "curl -v", and the sections containing GO terms and its descriptions are extracted ("|grep \# |cut -f 2,3 |grep GO:). Then, the terms are sorted and counted ("|sort |uniq -c"), and printed in a descending order ("|sort -rn").
 
 Following is the output of the above line of commands:
 
-<code>
+```
 1056 GO:0009058	biosynthetic process
 1032 GO:0008150	biological_process
  860 GO:0034641	cellular nitrogen compound metabolic process
@@ -197,17 +197,17 @@ Following is the output of the above line of commands:
    1 GO:0015979	photosynthesis
    1 GO:0007267	cell-cell signaling
    1 GO:0007010	cytoskeleton organization
-</code>
+```
 
 If you have a specific set of genes, such as RECA_ECOLI,RUVB_ECOLI,LEXA_ECOLI,UMUD_ECOLI, that may be over represented in a microarray experiment, running the same routine with this list of genes can produce the Gene Ontology classification of these genes of interest.
 
-<code>
+```
 $ curl -v http://link.g-language.org/RECA_ECOLI,RUVB_ECOLI,LEXA_ECOLI,UMUD_ECOLI/extract=GOslim_process  |grep \# |cut -f 2,3 |grep GO: |sort |uniq -c |sort -rn
-</code>
+```
 
 This will produce:
 
-<code>
+```
    4 GO:0006950	response to stress
    4 GO:0006259	DNA metabolic process
    3 GO:0008150	biological_process
@@ -215,19 +215,19 @@ This will produce:
    1 GO:0051276	chromosome organization
    1 GO:0048870	cell motility
    1 GO:0034641	cellular nitrogen compound metabolic process
-</code>
+```
 
 Now these values are readily used to test its enrichment by Fisher's exact test, for example, to calculate Gene Ontology enrichment scores.
 
 If alternative classification is desirable, simply change the extracting term from GOslim_process to, for example, KEGG BRITE hierarchy.
 
-<code>
+```
 $ curl -v http://link.g-language.org/NC_000913/extract=KEGG_Brite  |grep \# |cut -f 2,3 |grep ko |sort |uniq -c |sort -rn
-</code>
+```
 
 This will produce: 
 
-<code>
+```
 1452 ko00001	KEGG Orthology (KO)
 1017 ko01000	 Enzymes
  838 ko00002	 KEGG pathway modules
@@ -394,9 +394,9 @@ This will produce:
    1 ko02000	 M00267  PTS system, N-acetylglucosamine-specific II component
    1 ko02000	 M00190  Iron(III) transport system
    1 ko00194	Photosynthesis proteins
-</code>
+```
  
-===== Versions =====
+## Versions 
 G-Links database is updated once every six month. Next update is Feb 2016.
 
   * UniProt : 2015_10
