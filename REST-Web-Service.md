@@ -82,9 +82,9 @@ https://rest.g-language.org/[genome]/[gene]/[feature]
   * https://rest.g-language.org/method_list/gb (data access methods)
   * https://rest.g-language.org/method_list/ (analysis methods)
 #### Syntax 
-<code>
+```
 https://rest.g-language.org/[genome]/[method]/[required input (if any)]/[option1=value]/[option2=value]...
-</code>
+```
 #### Genome data access examples 
   * https://rest.g-language.org/ecoli/recA/before_startcodon (5' upstream sequence of recA gene, for 100bp)
   * https://rest.g-language.org/ecoli/recA/before_startcodon/200 (same as above, for 200 bp)
