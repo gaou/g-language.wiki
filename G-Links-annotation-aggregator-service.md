@@ -32,13 +32,13 @@ With the availability of numerous curated databases, researchers are nowadays ab
     </form>
 </html>
 
-====== Documentations ======
+# Documentations 
 <html>
 <!--  * Japanese document is available from [[restauro_ja|here]]. -->
 </html>
-  * __**[[http://www.g-language.org/data/cory/glinks_tutorial_en.pdf|Tutorial document (English) is available from here]]. (PDF, 10 pages)**__
-  * Tutorial document (Japanese) is available from [[http://www.g-language.org/data/cory/glinks_tutorial_ja.pdf|here]]. (PDF, 12 pages)
-====== Usage (Syntax) ======
+  * [Tutorial document (English) is available from here](http://www.g-language.org/data/cory/glinks_tutorial_en.pdf). (PDF, 10 pages)
+  * Tutorial document (Japanese) is available from [here](http://www.g-language.org/data/cory/glinks_tutorial_ja.pdf). (PDF, 12 pages)
+# Usage (Syntax) 
 **This section describes the G-Links URI syntax conventions: for usage examples, scroll below.** G-Link is provided by REST interface. Database cross-references information related as given gene ID or sequence (nucleotide or amino acid) can be accessed through HTTP GET/POST request using unique URI.
 
 
