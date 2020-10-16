@@ -60,7 +60,7 @@
 
 ### Codons: 
 
-  * "Codon Adaptation of Plastid Genes", Suzuki H and Morton BR, *PLoS One*, 2016, 11(5):e0154306. ([PubMed]https://pubmed.ncbi.nlm.nih.gov/27196606/))
+  * "Codon Adaptation of Plastid Genes", Suzuki H and Morton BR, *PLoS One*, 2016, 11(5):e0154306. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/27196606/))
 
   * "Analysis of amino acid and codon usage in Paramecium burs aria", Dohra H, Fujishima M, Suzuki H, *FEBS Lett.*, 2015, 589(20 Pt B):3113-3118. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/26341535/))
 
