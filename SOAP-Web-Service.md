@@ -65,4 +65,4 @@ print serv.gcskew('ecoli',param)
 
 SOAP Services can be easily used from graphical user interfaces using workflow management software such as [[http://taverna.sourceforge.net/|Taverna Workbench]]. Example workflows (currently 9 available) can be found at the [[http://www.myexperiment.org/search?query=g-language&type=all|the myExperiment site]].
 
-{{:pict5.gif?600|Example Workflow in Taverna workbench}}
+![pict5](https://user-images.githubusercontent.com/1005880/96217099-e37fbd80-0fbc-11eb-87a3-9c2d25603222.gif)
