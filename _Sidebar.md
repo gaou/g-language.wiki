@@ -14,10 +14,10 @@
   * [[Glinks|G-Links annotation aggregator service]]
   * [[Rest|REST Web Service]]
       * [REST Web Service for EMBOSS](http://rest.g-language.org/emboss)
-      * [[https://rest.g-language.org/keggapi|REST Web Service for KEGG API]]
-      * [[https://www.g-language.org/wiki/copasi|REST Web Service for COPASI]]
-      * [[https://www.g-language.org/wiki/ecell|REST Web Service for E-Cell]]
-      * [[https://www.g-language.org/wiki/restaurog|REST Web Service for Restauro-G]]
+      * [REST Web Service for KEGG API](http://rest.g-language.org/keggapi)
+      * [REST Web Service for COPASI](http://www.g-language.org/wiki/copasi)
+      * [REST Web Service for E-Cell](http://www.g-language.org/wiki/ecell)
+      * [REST Web Service for Restauro-G](http://www.g-language.org/wiki/restaurog)
 
   * [[Soap|SOAP Web Service]]
   * G-language Maps
