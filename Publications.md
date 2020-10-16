@@ -116,17 +116,17 @@
   * "Multiple High-Throughput Analyses Monitor the Response of E. coli to Perturbations", Ishii N, Nakahigashi K, Baba T, Robert M, Soga T, Kanai A, Hirasawa T, Naba M, Hirai K, Hoque A, Ho PY, Kakazu Y, Sugawara K, Igarashi A, Harada A, Masuda T, Sugiyama N, Togashi T, Hasegawa M, Takai Y, Yugi K, Arakawa K, Iwata N, Toya Y, Nakayama Y, Nishioka T, Shimizu K, Mori H, Tomita M, //Science//, 2007, 316(5824): 593-597. ([[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=pubmed&cmd=Retrieve&dopt=AbstractPlus&list_uids=17379776&query_hl=1&itool=pubmed_docsum|PubMed]])
 # Software developed with G-language System 
 
-  * "Pathway Projector: Web-based Zoomable Pathway Browser using KEGG Atlas and Google Maps API", Kono N, Arakawa K, Ogawa R, Kido N, Oshita K, Ikegami K, Tamaki S, Tomita M, PLoS One, 2009, 4(11):e7710. ([[http://www.ncbi.nlm.nih.gov/pubmed/19907644|PubMed]])
+  * "Pathway Projector: Web-based Zoomable Pathway Browser using KEGG Atlas and Google Maps API", Kono N, Arakawa K, Ogawa R, Kido N, Oshita K, Ikegami K, Tamaki S, Tomita M, PLoS One, 2009, 4(11):e7710. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/19907644/))
 
-  * "Genome Projector: zoomable genome map with multiple views", Arakawa K, Tamaki S, Kono N, Kido N, Ikegami K, Ogawa R and Tomita M, //BMC Bioinformatics//, 2009, 10:31. ([[http://www.ncbi.nlm.nih.gov/pubmed/19166610|PubMed]])
+  * "Genome Projector: zoomable genome map with multiple views", Arakawa K, Tamaki S, Kono N, Kido N, Ikegami K, Ogawa R and Tomita M, *BMC Bioinformatics*, 2009, 10:31. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/19166610/))
 
-  * "Restauro-G: A Rapid Genome Re-Annotation System for Comparative Genomics", Tamaki S, Arakawa K, Kono N, Tomita M, //Genomics Proteomics Bioinformatics//, 2007, 5(1): 53-58. ([[http://www.ncbi.nlm.nih.gov/sites/entrez?Db=pubmed&Cmd=ShowDetailView&TermToSearch=17572364|PubMed]])
+  * "Restauro-G: A Rapid Genome Re-Annotation System for Comparative Genomics", Tamaki S, Arakawa K, Kono N, Tomita M, *Genomics Proteomics Bioinformatics*, 2007, 5(1): 53-58. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=17518769))
 
-  * "MEGU: Pathway mapping web-service based on KEGG and SVG", Kono N, Arakawa K, Tomita M, //In Silico Biology//, 2006, 6(6):621-655. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=17518769))
+  * "MEGU: Pathway mapping web-service based on KEGG and SVG", Kono N, Arakawa K, Tomita M, *In Silico Biology*, 2006, 6(6):621-655. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=17518769))
 
-  * "GEM System: Automatic prototyping of cell-wide metabolic pathway models from genomes", Arakawa K, Yamada Y, Shinoda K, Nakayama Y, Tomita M, //BMC Bioinformatics//, 2006, 7:168 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/16553966/))
+  * "GEM System: Automatic prototyping of cell-wide metabolic pathway models from genomes", Arakawa K, Yamada Y, Shinoda K, Nakayama Y, Tomita M, *BMC Bioinformatics*, 2006, 7:168 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/16553966/))
 
-  * "Comprehensive software suite for bioinformatics analysis of cDNAs", Arakawa K, Suzuki H, Fujishima K, Fujimoto K, Ueda S, Matsui M, Tomita M, //Genomics Proteomics Bioinformatics//, 2005, 3(3):179-188 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/16487083/))
+  * "Comprehensive software suite for bioinformatics analysis of cDNAs", Arakawa K, Suzuki H, Fujishima K, Fujimoto K, Ueda S, Matsui M, Tomita M, *Genomics Proteomics Bioinformatics*, 2005, 3(3):179-188 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/16487083/))
 
   * "KEGG-based pathway visualization tool for complex omics data", Arakawa K, Kono N, Yamada Y, Mori H, and Tomita M, *In Silico Biology*, 2005, 5:0039 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/16268787/))
 
