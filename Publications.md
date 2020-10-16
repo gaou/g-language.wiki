@@ -1,43 +1,43 @@
 # Book about G-language System 
   * "Learning Bioinformatics with Open Source Software", (in Japanese), Japan Open Bioinformatics Research Group, *Tokyo Denki University Press*, 2008, (ISBN4501622601) [Amazon.co.jp](https://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/)).
 # Publication about G-language System 
-  * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, //Bioinformatics//, 2003, 19(2):305-306 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/12538262/)).
+  * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, *Bioinformatics*, 2003, 19(2):305-306 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/12538262/)).
 
 > This is the main article. Please cite this paper when you publish your research work using G-language System.
 
-  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, //Journal of Pesticide Science//, 2006, 31(3):282-288([PDF](https://www.jstage.jst.go.jp/article/jpestics/31/3/31_3_282/_pdf)).
+  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, *Journal of Pesticide Science*, 2006, 31(3):282-288([PDF](https://www.jstage.jst.go.jp/article/jpestics/31/3/31_3_282/_pdf)).
 
 > This is a review describing G-language System and related software packages. Please also cite this article.
 
-  * "Computational Genome Analysis Using The G-language System", Arakawa K, Suzuki H, Tomita M, //Genes, Genomes and Genomics//, 2008, 2(1): 1-13 ([PDF](http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)).
+  * "Computational Genome Analysis Using The G-language System", Arakawa K, Suzuki H, Tomita M, *Genes, Genomes and Genomics*, 2008, 2(1): 1-13 ([PDF](http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)).
 
 > This review describes the algorithms implemented in G-language System, especially focusing on the identification of binding sites, analysis of genomic compositional skews, and codons. 
 
-  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/20439313/)).
+  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, *Nucleic Acids Res.*, 2010, 38 Suppl:W700-705 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/20439313/)).
 
 > This paper describes the REST/SOAP Web services of the G-language System.
 
-  * "GEMBASSY: an EMBOSS associated software package for comprehensive genome analyses", Itaya H, Oshita K, Arakawa K, Tomita M, //Source Code Biol Med//, 2013, 8(1):17. doi: 10.1186/1751-0473-8-17. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/23987304/)).
+  * "GEMBASSY: an EMBOSS associated software package for comprehensive genome analyses", Itaya H, Oshita K, Arakawa K, Tomita M, *Source Code Biol Med*, 2013, 8(1):17. doi: 10.1186/1751-0473-8-17. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/23987304/)).
 
 > This paper describes the EMBOSS interface package for the G-language System.
 
 ===== Review papers related to G-language Project =====
-  * "Visualizing Complex Omics Information - Scientific Visualization for Genomics and Systems Biology", Arakawa K, Yachie N, Tomita M, //BIOforum Europe//, 2008, 6:27-29 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-2008.pdf)).
+  * "Visualizing Complex Omics Information - Scientific Visualization for Genomics and Systems Biology", Arakawa K, Yachie N, Tomita M, *BIOforum Europe*, 2008, 6:27-29 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-2008.pdf)).
 
-  * "Large-scale Modeling for Systems Biology", Arakawa K, Tomita M, //BIOforum Europe//, 2006, 10:54-55 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-54-55.pdf)).
+  * "Large-scale Modeling for Systems Biology", Arakawa K, Tomita M, *BIOforum Europe*, 2006, 10:54-55 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-54-55.pdf)).
 ===== Researches using G-language System =====
 
 === Genomic Compositional Skews: ===
 
-  * "Undesigned selection for replication termination of bacterial chromosomes", Kono N, Arakawa K, Sato M, Yoshikawa H, Tomita M, Itaya M, //J Mol Biol//, 2014, 12;426(16):2918-27. doi: 10.1016/j.jmb.2014.06.005. ([[http://www.ncbi.nlm.nih.gov/pubmed/24946150|PubMed]])
+  * "Undesigned selection for replication termination of bacterial chromosomes", Kono N, Arakawa K, Sato M, Yoshikawa H, Tomita M, Itaya M, *J Mol Biol*, 2014, 12;426(16):2918-27. doi: 10.1016/j.jmb.2014.06.005. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/24946150/))
 
-  * "Quantitative analysis of replication-related mutation and selection pressures in bacterial chromosomes and plasmids using generalised GC skew index", Arakawa K, Suzuki H, Tomita M, //BMC Genomics//, 2009, 10:640. ([[http://www.ncbi.nlm.nih.gov/pubmed/20042086|PubMed]])
+  * "Quantitative analysis of replication-related mutation and selection pressures in bacterial chromosomes and plasmids using generalised GC skew index", Arakawa K, Suzuki H, Tomita M, *BMC Genomics*, 2009, 10:640. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/20042086/))
 
-  * "In silico prediction of the origin of replication among bacteria: a case study of bacteroides thetaiotaomicron.", Pallejà A, Guzman E, Garcia-Vallvé S, Romeu A, //OMICS//, 2008, 12(3):201-210. ([[http://www.ncbi.nlm.nih.gov/pubmed/18582175|PubMed]])
+  * "In silico prediction of the origin of replication among bacteria: a case study of bacteroides thetaiotaomicron.", Pallejà A, Guzman E, Garcia-Vallvé S, Romeu A, *OMICS*, 2008, 12(3):201-210. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/18582175/))
 
-  * "Selection effects on the positioning of genes and gene structures from the interplay of replication and transcription in bacterial genomes", Arakawa K, Tomita M, //Evolutionary Bioinformatics//, 2007, 3:279-286. ([[http://la-press.com/journals.php?pa=abstract&content_id=393|Publisher]])
+  * "Selection effects on the positioning of genes and gene structures from the interplay of replication and transcription in bacterial genomes", Arakawa K, Tomita M, *Evolutionary Bioinformatics*, 2007, 3:279-286. ([Publisher](https://us.sagepub.com/en-us/nam/insights-journals?pa=abstract&content_id=393))
 
-  * "The GC skew index: a measure of genomic compositional asymmetry and the degree of replicational selection", Arakawa K, Tomita M, //Evolutionary Bioinformatics//, 2007, 3:145-154. ([[http://la-press.com/journals.php?pa=abstract&content_id=349|Publisher]])
+  * "The GC skew index: a measure of genomic compositional asymmetry and the degree of replicational selection", Arakawa K, Tomita M, *Evolutionary Bioinformatics*, 2007, 3:145-154. ([Publisher](https://us.sagepub.com/en-us/nam/insights-journals?pa=abstract&content_id=349))
 
   * "Noise-reduction filtering for accurate detection of replication termini in bacterial genomes", Arakawa K, Saito R, Tomita M, //FEBS Letters//, 2007, 581(2):253-258. ([[http://www.ncbi.nlm.nih.gov/pubmed/17188685|PubMed]])
 
