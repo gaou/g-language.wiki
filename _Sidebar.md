@@ -13,7 +13,7 @@
       * [Custom Bookmarklet Generator](http://www.g-language.org/cube/generator/)
   * [[Glinks|G-Links annotation aggregator service]]
   * [[Rest|REST Web Service]]
-      * [[https://rest.g-language.org/emboss|REST Web Service for EMBOSS]]
+      * [REST Web Service for EMBOSS](http://rest.g-language.org/emboss)
       * [[https://rest.g-language.org/keggapi|REST Web Service for KEGG API]]
       * [[https://www.g-language.org/wiki/copasi|REST Web Service for COPASI]]
       * [[https://www.g-language.org/wiki/ecell|REST Web Service for E-Cell]]
