@@ -24,7 +24,7 @@ SOAP interface provides language-independent access to more than 100 analysis pr
 
 ##### Perl 
 
-<code perl>
+```
 use SOAP::Lite;
 use strict;
 
@@ -35,7 +35,7 @@ my %param = (-cumulative=>1);
 my $inputParams = SOAP::Data->name('params')->type(map=>¥%param);
 
 print $soap->gcskew($in0, $inputParams);
-</code>
+```
 
 == Ruby ==
 
