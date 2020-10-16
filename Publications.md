@@ -1,30 +1,30 @@
 # Book about G-language System 
-  * "Learning Bioinformatics with Open Source Software", (in Japanese), Japan Open Bioinformatics Research Group, //Tokyo Denki University Press//, 2008, (ISBN4501622601) [[http://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/|Amazon.co.jp]].
+  * "Learning Bioinformatics with Open Source Software", (in Japanese), Japan Open Bioinformatics Research Group, //Tokyo Denki University Press//, 2008, (ISBN4501622601) [Amazon.co.jp](https://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/).
 # Publication about G-language System 
-  * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, //Bioinformatics//, 2003, 19(2):305-306 ([[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=12538262&query_hl=1&itool=pubmed_docsum|PubMed]]).
+  * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, //Bioinformatics//, 2003, 19(2):305-306 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/12538262/).
 
 > This is the main article. Please cite this paper when you publish your research work using G-language System.
 
-  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, //Journal of Pesticide Science//, 2006, 31(3):282-288([[https://www.jstage.jst.go.jp/article/jpestics/31/3/31_3_282/_pdf|PDF]]).
+  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, //Journal of Pesticide Science//, 2006, 31(3):282-288([PDF](https://www.jstage.jst.go.jp/article/jpestics/31/3/31_3_282/_pdf).
 
 > This is a review describing G-language System and related software packages. Please also cite this article.
 
-  * "Computational Genome Analysis Using The G-language System", Arakawa K, Suzuki H, Tomita M, //Genes, Genomes and Genomics//, 2008, 2(1): 1-13 ([[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|PDF]]).
+  * "Computational Genome Analysis Using The G-language System", Arakawa K, Suzuki H, Tomita M, //Genes, Genomes and Genomics//, 2008, 2(1): 1-13 ([PDF](http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)).
 
 > This review describes the algorithms implemented in G-language System, especially focusing on the identification of binding sites, analysis of genomic compositional skews, and codons. 
 
-  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([[http://www.ncbi.nlm.nih.gov/pubmed/20439313|PubMed]]).
+  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/20439313/)).
 
 > This paper describes the REST/SOAP Web services of the G-language System.
 
-  * "GEMBASSY: an EMBOSS associated software package for comprehensive genome analyses", Itaya H, Oshita K, Arakawa K, Tomita M, //Source Code Biol Med//, 2013, 8(1):17. doi: 10.1186/1751-0473-8-17. ([[http://www.ncbi.nlm.nih.gov/pubmed/23987304|PubMed]]).
+  * "GEMBASSY: an EMBOSS associated software package for comprehensive genome analyses", Itaya H, Oshita K, Arakawa K, Tomita M, //Source Code Biol Med//, 2013, 8(1):17. doi: 10.1186/1751-0473-8-17. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/23987304/)).
 
 > This paper describes the EMBOSS interface package for the G-language System.
 
 ===== Review papers related to G-language Project =====
-  * "Visualizing Complex Omics Information - Scientific Visualization for Genomics and Systems Biology", Arakawa K, Yachie N, Tomita M, //BIOforum Europe//, 2008, 6:27-29 ([[http://www.g-language.org/data/gaou/doc/BIOforumEurope-2008.pdf|PDF]]).
+  * "Visualizing Complex Omics Information - Scientific Visualization for Genomics and Systems Biology", Arakawa K, Yachie N, Tomita M, //BIOforum Europe//, 2008, 6:27-29 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-2008.pdf)).
 
-  * "Large-scale Modeling for Systems Biology", Arakawa K, Tomita M, //BIOforum Europe//, 2006, 10:54-55 ([[http://www.g-language.org/data/gaou/doc/BIOforumEurope-54-55.pdf|PDF]]).
+  * "Large-scale Modeling for Systems Biology", Arakawa K, Tomita M, //BIOforum Europe//, 2006, 10:54-55 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-54-55.pdf)).
 ===== Researches using G-language System =====
 
 === Genomic Compositional Skews: ===
