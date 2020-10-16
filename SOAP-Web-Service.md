@@ -39,7 +39,7 @@ print $soap->gcskew($in0, $inputParams);
 
 ##### Ruby 
 
-<code ruby>
+```
 require 'soap/wsdlDriver'
 
 wsdl = "http://soap.g-language.org/g-language.wsdl"
@@ -48,7 +48,7 @@ serv.generate_explicit_type = true
 
 hash = {"-cumulative" => 1}
 print serv.gcskew("ecoli",hash)
-</code>
+```
 
 ##### Python 
 
