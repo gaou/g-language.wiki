@@ -1,28 +1,28 @@
-====== SOAP Service for G-language System ======
+# SOAP Service for G-language System 
 
 G-language Genome Analysis Environment (G-language GAE) is a set of Perl libraries for genome sequence analysis that is compatible with BioPerl [4], equipped with several software interfaces (interactive Perl/UNIX shell with persistent data, AJAX Web GUI, Perl API). The software package contains more than 100 original analysis programs especially focusing on bacterial genome analysis, including those for the identification of binding sites with information theory, analysis of nucleotide composition bias, analysis of the distribution of characteristic oligonucleotides, analysis of codons and prediction of expression levels, and visualization of genomic information. Taking advantage of the BioHackathon 2009, we have recently developed REST/SOAP web service APIs for this software system, in order to provide higher interoperability with other programming languages and bioinformatics software tools.
 
 SOAP interface provides language-independent access to more than 100 analysis programs. The WSDL file contains descriptions for all available programs in a single file, and can be readily loaded in Taverna 2 workbench to integrate with other services to construct workflows. Example workflows are available at the myExperiment website.
 
-== Base URL ==
+##### Base URL 
    * http://soap.g-language.org/g-language.wsdl
 
-== List of available processes == 
+##### List of available processes 
    * [[http://www.biocatalogue.org/services/2623-glangsoapservice_651637#overview|BioCatalogue web site]]
    * List of functions as well as available options can be viewed in the [[http://ws.g-language.org/gdoc/|AJAX Document Center]]
 
-== Overview of parameters ==
+##### Overview of parameters 
    * All processes basically take two sets of arguments: **in0** corresponding to sequence file (format is automatically interpreted, can be FASTA, FASTQ, GenBank, EMBL, SWISS, and etc.)
    * Second argument **param** is a list of optional parameters.
 
 
-== Publication ==
+##### Publication 
   * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([[http://www.ncbi.nlm.nih.gov/pubmed/20439313|PubMed]]).
 
 
-===== Usage examples in different programming languages =====
+## Usage examples in different programming languages 
 
-== Perl ==
+##### Perl 
 
 <code perl>
 use SOAP::Lite;
