@@ -21,9 +21,9 @@
 
   * [[Soap|SOAP Web Service]]
   * G-language Maps
-      * [[http://www.g-language.org/GenomeProjector/|GenomeProjector]]
-      * [[http://www.g-language.org/PathwayProjector/|PathwayProjector]]
-  * [[http://www.g-language.org/g2s/|Converting genome to games]]
+      * [GenomeProjector](http://www.g-language.org/GenomeProjector/)
+      * [PathwayProjector](http://www.g-language.org/PathwayProjector/)
+  * [Converting genome to games](http://www.g-language.org/g2s/)
   * [[Publications]]
   * [[http://web.sfc.keio.ac.jp/%7Egaou/Leaflets/Posters.html|Posters]]
   * [[http://www.g-language.org/gallery/|Gallery]]
