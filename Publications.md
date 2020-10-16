@@ -83,37 +83,37 @@
 
 ### Genomics: 
 
-  * "Draft Genome Sequence of Caedibacter varicaedens, a Kappa Killer Endosymbiont Bacterium of the Ciliate Paramecium biaurelia", Suzuki H, Dapper AL, Jackson CE, Lee H, Pejaver V, Doak TG, Lynch M, Preer JR Jr., //Genome Announc.//, 2015, 3(6). pii: e01310-15. doi: 10.1128/genomeA.01310-15.([[http://www.ncbi.nlm.nih.gov/pubmed/26543129|PubMed]])
+  * "Draft Genome Sequence of Caedibacter varicaedens, a Kappa Killer Endosymbiont Bacterium of the Ciliate Paramecium biaurelia", Suzuki H, Dapper AL, Jackson CE, Lee H, Pejaver V, Doak TG, Lynch M, Preer JR Jr., *Genome Announc.*, 2015, 3(6). pii: e01310-15. doi: 10.1128/genomeA.01310-15.([PubMed](https://pubmed.ncbi.nlm.nih.gov/26543129/))
 
-  * "Comparative genomic and phenomic analysis of Clostridium difficile and Clostridium sordellii, two related pathogens with differing host tissue preference", Scaria J, Suzuki H, Ptak CP, Chen JW, Zhu YZ, Guo XK, Chang YF, //BMC Genomics//, 2015, 16:448. doi:10.1186/s12864-015-1663-5. ([[http://www.ncbi.nlm.nih.gov/pubmed/26059449|PubMed]])
+  * "Comparative genomic and phenomic analysis of Clostridium difficile and Clostridium sordellii, two related pathogens with differing host tissue preference", Scaria J, Suzuki H, Ptak CP, Chen JW, Zhu YZ, Guo XK, Chang YF, *BMC Genomics*, 2015, 16:448. doi:10.1186/s12864-015-1663-5. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/26059449/))
  
-  * "Inflammation-associated Adherent-invasive Escherichia coli Are Enriched in Pathways for Use of Propanediol and Iron and M-cell Translocation", Dogan B, Suzuki H, Herlekar D, Sartor RB, Campbell BJ, Roberts CL, Stewart K, Scherl EJ, Araz Y, Bitar PP, Lefébure T, Chandler B, Schukken YH, Stanhope MJ, Simpson KW, //Inflamm Bowel Dis.//, 2014, 20(11):1919-32. doi: 10.1097/MIB.0000000000000183. ([[http://www.ncbi.nlm.nih.gov/pubmed/25230163|PubMed]])
+  * "Inflammation-associated Adherent-invasive Escherichia coli Are Enriched in Pathways for Use of Propanediol and Iron and M-cell Translocation", Dogan B, Suzuki H, Herlekar D, Sartor RB, Campbell BJ, Roberts CL, Stewart K, Scherl EJ, Araz Y, Bitar PP, Lefébure T, Chandler B, Schukken YH, Stanhope MJ, Simpson KW, *Inflamm Bowel Dis.*, 2014, 20(11):1919-32. doi: 10.1097/MIB.0000000000000183. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/25230163/))
 
-  * "Draft genome sequences of three Holospora species (Holospora obtusa, Holospora undulata, and Holospora elegans), endonuclear symbiotic bacteria of the ciliate Paramecium caudatum", Dohra H, Tanaka K, Suzuki T, Fujishima M, Suzuki H, //FEMS Microbiol Lett.//, 2014, doi: 10.1111/1574-6968.12577. ([[http://www.ncbi.nlm.nih.gov/pubmed/25115770|PubMed]])
+  * "Draft genome sequences of three Holospora species (Holospora obtusa, Holospora undulata, and Holospora elegans), endonuclear symbiotic bacteria of the ciliate Paramecium caudatum", Dohra H, Tanaka K, Suzuki T, Fujishima M, Suzuki H, *FEMS Microbiol Lett.*, 2014, doi: 10.1111/1574-6968.12577. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/25115770/))
 
-  * "Comparative functional genomics of Lactobacillus spp. reveals possible mechanisms for specialization of vaginal lactobacilli to their environment", Mendes-Soares H, Suzuki H, Hickey RJ, Forney LJ, //J Bacteriol.//, 2014, 196(7):1458-70. ([[http://www.ncbi.nlm.nih.gov/pubmed/24488312|PubMed]])
+  * "Comparative functional genomics of Lactobacillus spp. reveals possible mechanisms for specialization of vaginal lactobacilli to their environment", Mendes-Soares H, Suzuki H, Hickey RJ, Forney LJ, *J Bacteriol.*, 2014, 196(7):1458-70. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/24488312/))
 
-  * "Functional bias of positively selected genes in Streptococcus genomes", Suzuki H, Stanhope MJ, //Infect Genet Evol.//, 2012, 12(2):274-7. ([[http://www.ncbi.nlm.nih.gov/pubmed/22155358|PubMed]])
+  * "Functional bias of positively selected genes in Streptococcus genomes", Suzuki H, Stanhope MJ, *Infect Genet Evol.*, 2012, 12(2):274-7. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/22155358/))
 
-  * "Comparative genomic analysis of the genus Staphylococcus including Staphylococcus aureus and its newly described sister species Staphylococcus simiae", Suzuki H, Lefebure T, Pavinski Bitar P, Stanhope MJ, //BMC Genomics//, 2012, 13(1):38. ([[http://www.ncbi.nlm.nih.gov/pubmed/22272658|PubMed]])
+  * "Comparative genomic analysis of the genus Staphylococcus including Staphylococcus aureus and its newly described sister species Staphylococcus simiae", Suzuki H, Lefebure T, Pavinski Bitar P, Stanhope MJ, *BMC Genomics*, 2012, 13(1):38. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/22272658/))
 
-  * "Comparative genomic analysis of the Streptococcus dysgalactiae species group: gene content, molecular adaptation, and promoter evolution", Suzuki H, Lefebure T, Hubisz MJ, Bitar PP, Lang P, Siepel A and Stanhope MJ, //Genome Biology and Evolution//, 2011, 3:168-85. ([[http://www.ncbi.nlm.nih.gov/pubmed/21282711|PubMed]])
+  * "Comparative genomic analysis of the Streptococcus dysgalactiae species group: gene content, molecular adaptation, and promoter evolution", Suzuki H, Lefebure T, Hubisz MJ, Bitar PP, Lang P, Siepel A and Stanhope MJ, *Genome Biology and Evolution*, 2011, 3:168-85. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/21282711/))
 
-  * "GPAC: Benchmarking the sensitivity of genome informatics analysis to genome annotation completeness", Arakawa K, Nakayama Y, Tomita M, //In Silico Biology//, 2006, 6:0006 ([[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&list_uids=16789913|PubMed]])
+  * "GPAC: Benchmarking the sensitivity of genome informatics analysis to genome annotation completeness", Arakawa K, Nakayama Y, Tomita M, *In Silico Biology*, 2006, 6:0006 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/16789913/))
 
-  * "Sequencing and analysis of the large virulence plasmid pLVPK of Klebsiella pneumoniae CG43.", Chen YT, Chang HY, Lai YC, Pan CC, Tsai SF, Peng HL, //Gene//, 2004, 337:189-98. ([[http://www.ncbi.nlm.nih.gov/sites/entrez?Db=pubmed&Cmd=ShowDetailView&TermToSearch=15276215|PubMed]])
+  * "Sequencing and analysis of the large virulence plasmid pLVPK of Klebsiella pneumoniae CG43.", Chen YT, Chang HY, Lai YC, Pan CC, Tsai SF, Peng HL, *Gene*, 2004, 337:189-98. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=15276215))
 
-  * "The Applications of Systematic In-Frame, Single-Gene Knockout Mutant Collection of Escherichia coli K-12.", Baba T, Huan HC, Datsenko K, Wanner BL, Mori H, //Methods Mol Biol//, 2008, 416:183-194 ([[http://www.ncbi.nlm.nih.gov/pubmed/18392968|PubMed]])
+  * "The Applications of Systematic In-Frame, Single-Gene Knockout Mutant Collection of Escherichia coli K-12.", Baba T, Huan HC, Datsenko K, Wanner BL, Mori H, *Methods Mol Biol*, 2008, 416:183-194 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/18392968/))
 
 ### RNA: 
 
-  * "Evolution of ribonuclease H genes in prokaryotes to avoid inheritance of redundant genes.", Kochiwa H, Tomita M, Kanai A, //BMC Evol Biol.//, 2007, 7:128. ([[http://www.ncbi.nlm.nih.gov/sites/entrez?Db=pubmed&Cmd=ShowDetailView&TermToSearch=17663799&ordinalpos=1&itool=EntrezSystem2.PEntrez.Pubmed.Pubmed_ResultsPanel.Pubmed_RVDocSum|PubMed]])
-  * "In Silico Screening of Archaeal tRNA-encoding Genes Having Multiple Introns with Bulge-Helix-Bulge Splicing Motifs", Sugahara J, Yachie N, Arakawa K*, Tomita M, //RNA//, 2007, 13(5): 671-681. ([[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=pubmed&cmd=Retrieve&dopt=AbstractPlus&list_uids=17369313&query_hl=1&itool=pubmed_docsum|PubMed]])
-  * "Prediction of non-coding and antisense RNA genes in Escherichia coli with Gapped Markov Model.", Yachie N, Numata K, Saito R, Kanai A, Tomita M, //Gene//, 2006, 372:171-181. ([[http://www.ncbi.nlm.nih.gov/sites/entrez?Db=pubmed&Cmd=ShowDetailView&TermToSearch=16564143|PubMed]])
+  * "Evolution of ribonuclease H genes in prokaryotes to avoid inheritance of redundant genes.", Kochiwa H, Tomita M, Kanai A, *BMC Evol Biol.*, 2007, 7:128. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=17663799&ordinalpos=1&itool=EntrezSystem2.PEntrez.Pubmed.Pubmed_ResultsPanel.Pubmed_RVDocSum))
+  * "In Silico Screening of Archaeal tRNA-encoding Genes Having Multiple Introns with Bulge-Helix-Bulge Splicing Motifs", Sugahara J, Yachie N, Arakawa K*, Tomita M, *RNA*, 2007, 13(5): 671-681. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17369313/))
+  * "Prediction of non-coding and antisense RNA genes in Escherichia coli with Gapped Markov Model.", Yachie N, Numata K, Saito R, Kanai A, Tomita M, *Gene*, 2006, 372:171-181. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=16564143))
 
 ### Systems Biology: 
 
-  * "Multiple High-Throughput Analyses Monitor the Response of E. coli to Perturbations", Ishii N, Nakahigashi K, Baba T, Robert M, Soga T, Kanai A, Hirasawa T, Naba M, Hirai K, Hoque A, Ho PY, Kakazu Y, Sugawara K, Igarashi A, Harada A, Masuda T, Sugiyama N, Togashi T, Hasegawa M, Takai Y, Yugi K, Arakawa K, Iwata N, Toya Y, Nakayama Y, Nishioka T, Shimizu K, Mori H, Tomita M, //Science//, 2007, 316(5824): 593-597. ([[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=pubmed&cmd=Retrieve&dopt=AbstractPlus&list_uids=17379776&query_hl=1&itool=pubmed_docsum|PubMed]])
+  * "Multiple High-Throughput Analyses Monitor the Response of E. coli to Perturbations", Ishii N, Nakahigashi K, Baba T, Robert M, Soga T, Kanai A, Hirasawa T, Naba M, Hirai K, Hoque A, Ho PY, Kakazu Y, Sugawara K, Igarashi A, Harada A, Masuda T, Sugiyama N, Togashi T, Hasegawa M, Takai Y, Yugi K, Arakawa K, Iwata N, Toya Y, Nakayama Y, Nishioka T, Shimizu K, Mori H, Tomita M, *Science*, 2007, 316(5824): 593-597. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17379776/))
 # Software developed with G-language System 
 
   * "Pathway Projector: Web-based Zoomable Pathway Browser using KEGG Atlas and Google Maps API", Kono N, Arakawa K, Ogawa R, Kido N, Oshita K, Ikegami K, Tamaki S, Tomita M, PLoS One, 2009, 4(11):e7710. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/19907644/))
