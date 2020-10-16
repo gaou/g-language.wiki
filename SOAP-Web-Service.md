@@ -37,7 +37,7 @@ my $inputParams = SOAP::Data->name('params')->type(map=>¥%param);
 print $soap->gcskew($in0, $inputParams);
 ```
 
-== Ruby ==
+##### Ruby 
 
 <code ruby>
 require 'soap/wsdlDriver'
@@ -50,9 +50,9 @@ hash = {"-cumulative" => 1}
 print serv.gcskew("ecoli",hash)
 </code>
 
-== Python ==
+##### Python 
 
-<code python>
+```
 from SOAPpy import WSDL
 
 wsdl = 'http://soap.g-language.org/g-language.wsdl'
@@ -60,8 +60,8 @@ serv = WSDL.Proxy(wsdl)
 
 param = {"cumulative" : 1}
 print serv.gcskew('ecoli',param)
-</code>
-===== myExperiment and Taverna =====
+```
+## myExperiment and Taverna 
 
 SOAP Services can be easily used from graphical user interfaces using workflow management software such as [[http://taverna.sourceforge.net/|Taverna Workbench]]. Example workflows (currently 9 available) can be found at the [[http://www.myexperiment.org/search?query=g-language&type=all|the myExperiment site]].
 
