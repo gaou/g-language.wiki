@@ -39,47 +39,47 @@
 
   * "The GC skew index: a measure of genomic compositional asymmetry and the degree of replicational selection", Arakawa K, Tomita M, *Evolutionary Bioinformatics*, 2007, 3:145-154. ([Publisher](https://us.sagepub.com/en-us/nam/insights-journals?pa=abstract&content_id=349))
 
-  * "Noise-reduction filtering for accurate detection of replication termini in bacterial genomes", Arakawa K, Saito R, Tomita M, //FEBS Letters//, 2007, 581(2):253-258. ([[http://www.ncbi.nlm.nih.gov/pubmed/17188685|PubMed]])
+  * "Noise-reduction filtering for accurate detection of replication termini in bacterial genomes", Arakawa K, Saito R, Tomita M, *FEBS Letters*, 2007, 581(2):253-258. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17188685/))
 
 ### Genomics Compositions: 
-  * "Plasmids are vectors for redundant chromosomal genes in the Bacillus cereus group", Zheng J, Guan Z, Cao S, Peng D, Ruan L, Jiang D, Sun M, //BMC Genomics//, 2015, 16(1):6. ([[http://www.ncbi.nlm.nih.gov/pubmed/25608745|PubMed]])
+  * "Plasmids are vectors for redundant chromosomal genes in the Bacillus cereus group", Zheng J, Guan Z, Cao S, Peng D, Ruan L, Jiang D, Sun M, *BMC Genomics*, 2015, 16(1):6. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/25608745/))
 
 ### Oligonucleotides: 
 
-  * "Predicting Plasmid Promiscuity Based on Genomic Signature", Suzuki H, Yano H, Brown CJ, Top EM, //Journal of Bacteriology//, 2010, 192(22):6045-6055. ([[http://pubmed.org/20851899|PubMed]])
+  * "Predicting Plasmid Promiscuity Based on Genomic Signature", Suzuki H, Yano H, Brown CJ, Top EM, *Journal of Bacteriology*, 2010, 192(22):6045-6055. ([PubMed](http://pubmed.org/20851899))
 
-  * "A web server for interactive and zoomable Chaos Game Representation images", Arakawa K, Oshita K, Tomita M, //Source Code for Biology and Medicine//, 2009, 4:6. ([[http://www.ncbi.nlm.nih.gov/pubmed/19761591|PubMed]])
+  * "A web server for interactive and zoomable Chaos Game Representation images", Arakawa K, Oshita K, Tomita M, *Source Code for Biology and Medicine*, 2009, 4:6. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/19761591/))
 
-  * "Using Mahalanobis distance to compare genomic signatures between bacterial plasmids and chromosomes.", Suzuki H, Sota M, Brown CJ, Top EM, //Nucleic Acids Res//, 2008, doi:10.1093/nar/gkn753. ([[http://www.ncbi.nlm.nih.gov/pubmed/18953039|PubMed]])
+  * "Using Mahalanobis distance to compare genomic signatures between bacterial plasmids and chromosomes.", Suzuki H, Sota M, Brown CJ, Top EM, *Nucleic Acids Res*, 2008, doi:10.1093/nar/gkn753. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/18953039/))
 
-  * "Significance of the genomic properties of Chi sites validated from the distribution of all octamers in Escherichia coli", Arakawa K, Uno R, Nakayama Y, Tomita M, //Gene//, 2007, 392(1-2):239-246. ([[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=pubmed&cmd=Retrieve&dopt=AbstractPlus&list_uids=17270364&query_hl=1&itool=pubmed_docsum|PubMed]])
+  * "Significance of the genomic properties of Chi sites validated from the distribution of all octamers in Escherichia coli", Arakawa K, Uno R, Nakayama Y, Tomita M, *Gene*, 2007, 392(1-2):239-246. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17270364/))
 
-  * "Over-representation of Chi sequences caused by di-codon increase in Escherichia coli K-12", Uno R, Nakayama Y, Tomita M, //GENE//, 2006, 380(1): 30-37. ([[http://www.ncbi.nlm.nih.gov/sites/entrez?Db=pubmed&Cmd=ShowDetailView&TermToSearch=16854534|PubMed]])
+  * "Over-representation of Chi sequences caused by di-codon increase in Escherichia coli K-12", Uno R, Nakayama Y, Tomita M, *GENE*, 2006, 380(1): 30-37. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=16854534))
 
-  *  "The orientation bias of Chi sequences is a general tendency of G-rich oligomers", Uno R, Nakayama Y, Arakawa K, Tomita M, //Gene//, 2000, 259(1-2):207-215 ([[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=11163978&query_hl=1&itool=pubmed_docsum|PubMed]])
+  *  "The orientation bias of Chi sequences is a general tendency of G-rich oligomers", Uno R, Nakayama Y, Arakawa K, Tomita M, *Gene*, 2000, 259(1-2):207-215 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/11163978/))
 
 ### Codons: 
 
-  * "Codon Adaptation of Plastid Genes", Suzuki H and Morton BR, //PLoS One//, 2016, 11(5):e0154306. ([[http://www.ncbi.nlm.nih.gov/pubmed/27196606|PubMed]])
+  * "Codon Adaptation of Plastid Genes", Suzuki H and Morton BR, *PLoS One*, 2016, 11(5):e0154306. ([PubMed]https://pubmed.ncbi.nlm.nih.gov/27196606/))
 
-  * "Analysis of amino acid and codon usage in Paramecium burs aria", Dohra H, Fujishima M, Suzuki H, //FEBS Lett.//, 2015, 589(20 Pt B):3113-3118. ([[http://www.ncbi.nlm.nih.gov/pubmed/26341535|PubMed]])
+  * "Analysis of amino acid and codon usage in Paramecium burs aria", Dohra H, Fujishima M, Suzuki H, *FEBS Lett.*, 2015, 589(20 Pt B):3113-3118. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/26341535/))
 
-  * "Effect of codon adaptation on codon-level and gene-level translation efficiency in vivo", Nakahigashi K, Takai  Y, Shiwa Y, Wada M, Honma M, Yoshikawa H, Tomita M, Kanai A, Mori H, //BMC Genomics//, 2014, 15:1115. ([[http://www.ncbi.nlm.nih.gov/pubmed/25512115|PubMed]])
+  * "Effect of codon adaptation on codon-level and gene-level translation efficiency in vivo", Nakahigashi K, Takai  Y, Shiwa Y, Wada M, Honma M, Yoshikawa H, Tomita M, Kanai A, Mori H, *BMC Genomics*, 2014, 15:1115. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/25512115/))
 
-  * "Measure of synonymous codon usage diversity among genes in bacteria", Suzuki H, Saito R, Tomita M, //BMC Bioinformatics//, 2009, 10:167. ([[http://www.ncbi.nlm.nih.gov/pubmed/19480720|PubMed]])
+  * "Measure of synonymous codon usage diversity among genes in bacteria", Suzuki H, Saito R, Tomita M, *BMC Bioinformatics*, 2009, 10:167. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/19480720/))
 
-  * "Comparison of Correspondence Analysis Methods for Synonymous Codon Usage in Bacteria.", Suzuki H, Brown CJ, Forney LJ, Top EM, //DNA Res//, 2008, doi:10.1093/dnares/dsn028. ([[http://www.ncbi.nlm.nih.gov/pubmed/18940873|PubMed]])
+  * "Comparison of Correspondence Analysis Methods for Synonymous Codon Usage in Bacteria.", Suzuki H, Brown CJ, Forney LJ, Top EM, *DNA Res*, 2008, doi:10.1093/dnares/dsn028. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/18940873/))
 
-  * "Variation in the Correlation of G + C Composition with Synonymous Codon Usage Bias among Bacteria.", Suzuki H, Saito R, Tomita M, //EURASIP J Bioinform Syst Biol//, 2007, 61374. ([[http://www.ncbi.nlm.nih.gov/pubmed/18350114|PubMed]])
+  * "Variation in the Correlation of G + C Composition with Synonymous Codon Usage Bias among Bacteria.", Suzuki H, Saito R, Tomita M, *EURASIP J Bioinform Syst Biol*, 2007, 61374. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/18350114/))
 
-  * "A problem in multivariate analysis of codon usage data and a possible solution.", Suzuki H, Saito R, Tomita M, //FEBS Lett//, 2005, 579(28):6499-6504. ([[http://www.ncbi.nlm.nih.gov/sites/entrez?Db=pubmed&Cmd=ShowDetailView&TermToSearch=16289058|PubMed]])
+  * "A problem in multivariate analysis of codon usage data and a possible solution.", Suzuki H, Saito R, Tomita M, *FEBS Lett*, 2005, 579(28):6499-6504. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=16289058))
 
-  * "The 'weighted sum of relative entropy': a new index for synonymous codon usage bias.", Suzuki H, Saito R, Tomita M, //Gene//, 2004, 335:19-23. ([[http://www.ncbi.nlm.nih.gov/sites/entrez?Db=pubmed&Cmd=ShowDetailView&TermToSearch=15194186|PubMed]])
+  * "The 'weighted sum of relative entropy': a new index for synonymous codon usage bias.", Suzuki H, Saito R, Tomita M, //Gene//, 2004, 335:19-23. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=15194186))
 
 ### Gene structures: 
 
-  * "On the Interplay of Gene Positioning and the Role of Rho- Independent Terminators in Escherichia coli", Yachie N, Arakawa K, Tomita M, //FEBS Letters//, 2006, 580(30):6909-6914.([[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=pubmed&cmd=Retrieve&dopt=AbstractPlus&list_uids=17156778&query_hl=1&itool=pubmed_docsum|PubMed]])
-  * "On dynamics of overlapping genes in bacterial genomes.", Fukuda Y, Nakayama Y, Tomita M, //Gene//, 2003, 323:181-187. ([[http://www.ncbi.nlm.nih.gov/sites/entrez?Db=pubmed&Cmd=ShowDetailView&TermToSearch=14659892|PubMed]])
+  * "On the Interplay of Gene Positioning and the Role of Rho- Independent Terminators in Escherichia coli", Yachie N, Arakawa K, Tomita M, //FEBS Letters//, 2006, 580(30):6909-6914.([PubMed](https://pubmed.ncbi.nlm.nih.gov/17156778/))
+  * "On dynamics of overlapping genes in bacterial genomes.", Fukuda Y, Nakayama Y, Tomita M, //Gene//, 2003, 323:181-187. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=14659892))
 
 ### Genomics: 
 
