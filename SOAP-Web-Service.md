@@ -8,8 +8,8 @@ SOAP interface provides language-independent access to more than 100 analysis pr
    * http://soap.g-language.org/g-language.wsdl
 
 ##### List of available processes 
-   * [[http://www.biocatalogue.org/services/2623-glangsoapservice_651637#overview|BioCatalogue web site]]
-   * List of functions as well as available options can be viewed in the [[http://ws.g-language.org/gdoc/|AJAX Document Center]]
+   * [BioCatalogue web site](https://www.biocatalogue.org/services/2623-glangsoapservice_651637#overview)
+   * List of functions as well as available options can be viewed in the [AJAX Document Center](http://ws.g-language.org/gdoc/)
 
 ##### Overview of parameters 
    * All processes basically take two sets of arguments: **in0** corresponding to sequence file (format is automatically interpreted, can be FASTA, FASTQ, GenBank, EMBL, SWISS, and etc.)
@@ -17,7 +17,7 @@ SOAP interface provides language-independent access to more than 100 analysis pr
 
 
 ##### Publication 
-  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([[http://www.ncbi.nlm.nih.gov/pubmed/20439313|PubMed]]).
+  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/20439313/)).
 
 
 ## Usage examples in different programming languages 
@@ -63,6 +63,6 @@ print serv.gcskew('ecoli',param)
 ```
 ## myExperiment and Taverna 
 
-SOAP Services can be easily used from graphical user interfaces using workflow management software such as [[http://taverna.sourceforge.net/|Taverna Workbench]]. Example workflows (currently 9 available) can be found at the [[http://www.myexperiment.org/search?query=g-language&type=all|the myExperiment site]].
+SOAP Services can be easily used from graphical user interfaces using workflow management software such as [Taverna Workbench](https://taverna.incubator.apache.org/). Example workflows (currently 9 available) can be found at the [the myExperiment site]](http://www.myexperiment.org/search?query=g-language&type=all).
 
 ![pict5](https://user-images.githubusercontent.com/1005880/96217099-e37fbd80-0fbc-11eb-87a3-9c2d25603222.gif)
