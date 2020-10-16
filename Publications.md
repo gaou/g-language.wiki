@@ -1,11 +1,11 @@
 # Book about G-language System 
-  * "Learning Bioinformatics with Open Source Software", (in Japanese), Japan Open Bioinformatics Research Group, //Tokyo Denki University Press//, 2008, (ISBN4501622601) [Amazon.co.jp](https://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/).
+  * "Learning Bioinformatics with Open Source Software", (in Japanese), Japan Open Bioinformatics Research Group, //Tokyo Denki University Press//, 2008, (ISBN4501622601) [Amazon.co.jp](https://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/)).
 # Publication about G-language System 
-  * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, //Bioinformatics//, 2003, 19(2):305-306 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/12538262/).
+  * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, //Bioinformatics//, 2003, 19(2):305-306 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/12538262/)).
 
 > This is the main article. Please cite this paper when you publish your research work using G-language System.
 
-  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, //Journal of Pesticide Science//, 2006, 31(3):282-288([PDF](https://www.jstage.jst.go.jp/article/jpestics/31/3/31_3_282/_pdf).
+  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, //Journal of Pesticide Science//, 2006, 31(3):282-288([PDF](https://www.jstage.jst.go.jp/article/jpestics/31/3/31_3_282/_pdf)).
 
 > This is a review describing G-language System and related software packages. Please also cite this article.
 
