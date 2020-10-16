@@ -1,5 +1,5 @@
 # Book about G-language System 
-  * "Learning Bioinformatics with Open Source Software", (in Japanese), Japan Open Bioinformatics Research Group, //Tokyo Denki University Press//, 2008, (ISBN4501622601) [Amazon.co.jp](https://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/)).
+  * "Learning Bioinformatics with Open Source Software", (in Japanese), Japan Open Bioinformatics Research Group, *Tokyo Denki University Press*, 2008, (ISBN4501622601) [Amazon.co.jp](https://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/)).
 # Publication about G-language System 
   * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, //Bioinformatics//, 2003, 19(2):305-306 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/12538262/)).
 
