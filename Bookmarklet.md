@@ -19,7 +19,7 @@ Since it is more easily to see an actual example, click on the following link. T
  
 Use Safari 4, Firefox 3.5 or above for full functionality.
 
-[![IMAGE ALT TEXT HERE](https://youtu.be/gCwrURKGbz8_ID_HERE/0.jpg)](https://youtu.be/gCwrURKGbz8_ID_HERE)
+[![Youtube](https://user-images.githubusercontent.com/1005880/96412465-2e9c0980-1225-11eb-81fe-adf7c114d4ab.png)](https://youtu.be/gCwrURKGbz8_ID_HERE)
 
 <html>
 <!--{{:cube.png?400|}}-->
