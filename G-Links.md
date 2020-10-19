@@ -26,7 +26,7 @@ With the availability of numerous curated databases, researchers are nowadays ab
         <br />
         E-value : <input type="text" name="evalue" value="1e-70" /> <br />
         Identity : <input type="text" name="identity" value="0.98" /> <br />
-        Feeling lucky : - [ ]<input type="checkbox" name="direct" value="1" /> <br />
+        Feeling lucky : <input type="checkbox" name="direct" value="1" /> <br />
       </p>
       <input type="submit" />
     </form>
