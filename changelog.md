@@ -494,7 +494,7 @@ where cor include options for Spearman's, Pearson's, and Kendall's methods, and 
 
   * Added help command to G-language Shell
   * Added G::Shell::Help to do the above purpose
-  * help also searches for Bioperl functions :smail:
+  * help also searches for Bioperl functions:smiley:
 
 ## v.1.6.4    2007.05.29 
 
