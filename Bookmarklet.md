@@ -4,9 +4,7 @@ G-language Bookmarklet is a visual gateway to numerous biological resources, imp
 
 Since it is more easily to see an actual example, click on the following link. Then bookmark the following link to open it up on any web page.
 
-<html>
-<a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">Bookmark this</a>
-</html>
+[Bookmark this](javascript:(function(){var%20url='http://rest.g-language.org/cube/cube.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();)
 
 <html>
 <a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube-noaudio.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">or this one (without audio)</a>
