@@ -448,7 +448,8 @@ most work just like sdb in G::DB::SDB.
 
   * added G::Tools::Statistics. exported methods are:
 
-```              mean
+``` 
+                 mean
                  sum
                  variance
                  standard_deviation
@@ -505,7 +506,8 @@ where cor include options for Spearman's, Pearson's, and Kendall's methods, and 
   * use "no cache" option to use no caching, "force cache" option to rebuild cache in new G() when necessary.
   * added the following methods
 
-```  	query_arm
+```  
+ 	query_arm
 	dist_in_cc
 	set_strand
 	genes_from_ori
