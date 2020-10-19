@@ -49,9 +49,9 @@
 \\
 
 # Contact
-Kazuharu Arakawa, Ph.D. \\
+Kazuharu Arakawa, Ph.D. 
 
-G-language Project Leader\\
+G-language Project Leader
 Assistant Professor\\
 
 Institute for Advanced Biosciences\\
