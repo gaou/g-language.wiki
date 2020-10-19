@@ -1,9 +1,9 @@
 # Welcome!
 The G-language Genome Analysis Environment is a generic genome analysis environment aiming to:  
 
-     1.Construct an integrated environment for the development of analysis software.  
-     2.Systematically accumulate existing analysis software methodologies for analysis and their results.  
-     3.Construct generic analysis packages that allow users to avoid redundancy in the process of analysis.
+  1.Construct an integrated environment for the development of analysis software.  
+  2.Systematically accumulate existing analysis software methodologies for analysis and their results.  
+  3.Construct generic analysis packages that allow users to avoid redundancy in the process of analysis.
 
 ![asimo640](https://user-images.githubusercontent.com/1005880/94415787-ffabee00-01b8-11eb-8eee-f405e61dcbde.jpg)
 
