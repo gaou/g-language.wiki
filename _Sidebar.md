@@ -25,8 +25,8 @@
       * [PathwayProjector](http://www.g-language.org/PathwayProjector/)
   * [Converting genome to games](http://www.g-language.org/g2s/)
   * [[Publications]]
-  * [[http://web.sfc.keio.ac.jp/%7Egaou/Leaflets/Posters.html|Posters]]
-  * [[http://www.g-language.org/gallery/|Gallery]]
+  * [Posters](http://web.sfc.keio.ac.jp/~gaou/Leaflets/Posters.html)
+  * [Gallery](http://www.g-language.org/gallery/)
 
 \\
 
