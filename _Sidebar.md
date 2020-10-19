@@ -5,7 +5,7 @@
       * [Mailing Lists](software#mailing_lists)
       * [Development](software#development_web_site)
       * [Screenshots](Screenshots)
-  * [[Documents|Documentations]]
+  * [[Documentations](Documents)
       * [AJAX Document Center](https://rest.g-language.org/gdoc/)
       * [G-language Cookbook](cookbook)
       * [Chaos Game Representation](http://www.g-language.org/wiki/cgr)
