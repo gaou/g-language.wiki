@@ -9,28 +9,7 @@ With the availability of numerous curated databases, researchers are nowadays ab
 ##### Base URL 
    * http://link.g-language.org/
 
-## Quick Start 
-<html>
-   <form action="http://link.g-language.org/" method="post" enctype='multipart/form-data'>
-      <p>
-        Input sequence (Amino acid or Nucleotide) or Gene ID <br />
-        <textarea name="query" cols="80" rows="5"></textarea><br />
-        <br />
-        Output Format :
-        <select name="format">
-          <option value="html"> HTML (default) </option>
-          <option value="out"> Tabular </option>
-          <option value="n3">  Notation3         </option>
-          <option value="rdf"> RDF               </option>
-        </select>
-        <br />
-        E-value : <input type="text" name="evalue" value="1e-70" /> <br />
-        Identity : <input type="text" name="identity" value="0.98" /> <br />
-        Feeling lucky : <input type="checkbox" name="direct" value="1" /> <br />
-      </p>
-      <input type="submit" />
-    </form>
-</html>
+
 
 # Documentations 
    * [Tutorial document (English) is available from here](http://www.g-language.org/data/cory/glinks_tutorial_en.pdf). (PDF, 10 pages)
