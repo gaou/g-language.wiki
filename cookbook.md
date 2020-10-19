@@ -1,6 +1,6 @@
 # How can I translate a nucleotide sequence into an amino acid sequence? 
 
-```cperl
+```Perl
 $nucleotideSeq = "atgcatgcatgcatgc";
 $aminoacidSeq = translate($nucleotideSeq);
 ```
