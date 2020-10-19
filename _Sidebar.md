@@ -36,11 +36,11 @@
   * [GenomeProjector](http://www.g-language.org/GenomeProjector)
   * [PathwayProjector](http://www.g-language.org/PathwayProjector/)
   * [Microarray Visualization System](http://www.g-language.org/data/marray/)
-  * [[http://megu.iab.keio.ac.jp/|MEGU:Pathway Visualization System]]
-  * [[http://restauro-g.iab.keio.ac.jp/|Restauro-G:Reannotation System]]
-  * [[http://www.g-language.org/data/cdna/|cDNA Analysis Package]]
-  * [[http://splits.iab.keio.ac.jp/|SPLITS:tRNA search for Archaea]]
-  * [[http://www.e-cell.org/|E-Cell Simulation Environment]]
+  * [MEGU:Pathway Visualization System](http://megu.iab.keio.ac.jp)
+  * [Restauro-G:Reannotation System](http://restauro-g.iab.keio.ac.jp)
+  * [cDNA Analysis Package](http://www.g-language.org/data/cdna/)
+  * [SPLITS:tRNA search for Archaea](http://splits.iab.keio.ac.jp)
+  * [E-Cell 3D](https://www.e-cell.org/)
   * [E-Cell 3D](http://ecell3d.iab.keio.ac.jp/)
   * [Bio::ECell (CPAN)](https://metacpan.org/release/GAOU/Bio-ECell-0.02)
   * [E.coli multi-omics database](http://ecoli.iab.keio.ac.jp/)
@@ -52,13 +52,13 @@
 Kazuharu Arakawa, Ph.D. 
 
 G-language Project Leader
-Assistant Professor\\
+Assistant Professor
 
-Institute for Advanced Biosciences\\
-Keio University\\
+Institute for Advanced Biosciences
+Keio University
 
-252-8520 Japan\\
-Tel/Fax: +81-466-47-5099 \\
+252-8520 Japan
+Tel/Fax: +81-466-47-5099 
 <gaou@sfc.keio.ac.jp>
 
 
