@@ -9,17 +9,17 @@
       * [AJAX Document Center](https://rest.g-language.org/gdoc/)
       * [G-language Cookbook](cookbook)
       * [Chaos Game Representation](http://www.g-language.org/wiki/cgr)
-  * [[Bookmarklet|G-language Bookmarklet]]
+  * [G-language Bookmarklet(Bookmarklet)
       * [Custom Bookmarklet Generator](http://www.g-language.org/cube/generator/)
-  * [[Glinks|G-Links annotation aggregator service]]
-  * [[Rest|REST Web Service]]
+  * [G-Links annotation aggregator service](G-Links)
+  * [REST Web Service](Rest)
       * [REST Web Service for EMBOSS](http://rest.g-language.org/emboss)
       * [REST Web Service for KEGG API](http://rest.g-language.org/keggapi)
       * [REST Web Service for COPASI](http://www.g-language.org/wiki/copasi)
       * [REST Web Service for E-Cell](http://www.g-language.org/wiki/ecell)
       * [REST Web Service for Restauro-G](http://www.g-language.org/wiki/restaurog)
 
-  * [[Soap|SOAP Web Service]]
+  * [SOAP Web Service](Soap)
   * G-language Maps
       * [GenomeProjector](http://www.g-language.org/GenomeProjector/)
       * [PathwayProjector](http://www.g-language.org/PathwayProjector/)
