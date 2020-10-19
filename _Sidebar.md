@@ -32,10 +32,10 @@
 
 # Related Projects
   * [Institute for Advanced Biosciences](http://www.iab.keio.ac.jp/en/)
-  * [[http://www.g-language.org/gem/models/static.cgi|GEM System]]
-  * [[http://www.g-language.org/GenomeProjector|GenomeProjector]]
-  * [[http://www.g-language.org/PathwayProjector/|PathwayProjector]]
-  * [[http://www.g-language.org/data/marray/|Microarray Visualization System]]
+  * [GEM System](http://www.g-language.org/gem/models/static.cgi)
+  * [GenomeProjector](http://www.g-language.org/GenomeProjector)
+  * [PathwayProjector](http://www.g-language.org/PathwayProjector/)
+  * [Microarray Visualization System](http://www.g-language.org/data/marray/)
   * [[http://megu.iab.keio.ac.jp/|MEGU:Pathway Visualization System]]
   * [[http://restauro-g.iab.keio.ac.jp/|Restauro-G:Reannotation System]]
   * [[http://www.g-language.org/data/cdna/|cDNA Analysis Package]]
