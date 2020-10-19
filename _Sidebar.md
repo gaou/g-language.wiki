@@ -40,7 +40,7 @@
   * [Restauro-G:Reannotation System](http://restauro-g.iab.keio.ac.jp)
   * [cDNA Analysis Package](http://www.g-language.org/data/cdna/)
   * [SPLITS:tRNA search for Archaea](http://splits.iab.keio.ac.jp)
-  * [E-Cell 3D](https://www.e-cell.org/)
+  * [E-Cell Simulation Environment](https://www.e-cell.org/)
   * [E-Cell 3D](http://ecell3d.iab.keio.ac.jp/)
   * [Bio::ECell (CPAN)](https://metacpan.org/release/GAOU/Bio-ECell-0.02)
   * [E.coli multi-omics database](http://ecoli.iab.keio.ac.jp/)
