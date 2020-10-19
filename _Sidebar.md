@@ -41,10 +41,10 @@
   * [[http://www.g-language.org/data/cdna/|cDNA Analysis Package]]
   * [[http://splits.iab.keio.ac.jp/|SPLITS:tRNA search for Archaea]]
   * [[http://www.e-cell.org/|E-Cell Simulation Environment]]
-  * [[http://ecell3d.iab.keio.ac.jp/|E-Cell 3D]]
-  * [[http://search.cpan.org/~gaou/Bio-ECell-0.02/|Bio::ECell (CPAN)]]
-  * [[http://ecoli.iab.keio.ac.jp/|E.coli multi-omics database]]
-  * [[http://www.g-language.org/data/oriter/|Genomic compositional skews]]
+  * [E-Cell 3D](http://ecell3d.iab.keio.ac.jp/)
+  * [Bio::ECell (CPAN)](https://metacpan.org/release/GAOU/Bio-ECell-0.02)
+  * [E.coli multi-omics database](http://ecoli.iab.keio.ac.jp/)
+  * [Genomic compositional skews](http://www.g-language.org/data/oriter/)
 
 \\
 
