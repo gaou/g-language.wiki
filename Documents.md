@@ -70,15 +70,15 @@ v2roadmap	| [Japanese](http://link.g-language.org/wiki/v2roadmap) |
 
 > This is the main article. Please cite this paper when you publish your research work using G-language System.
 
-  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, //Journal of Pesticide Science//, 2006, 31(3):282-288([PDF](http://www.jstage.jst.go.jp/article/jpestics/31/3/282/_pdf)).
+  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, *Journal of Pesticide Science*, 2006, 31(3):282-288([PDF](http://www.jstage.jst.go.jp/article/jpestics/31/3/282/_pdf)).
 
 > This is a review describing G-language System and related software packages. Please also cite this article.
 
-  * "Computational Genome Analysis Using The G-language System", Arakawa K, Suzuki H, Tomita M, //Genes, Genomes and Genomics//, 2008, 2(1): 1-13 ([PDF](http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)).
+  * "Computational Genome Analysis Using The G-language System", Arakawa K, Suzuki H, Tomita M, *Genes, Genomes and Genomics*, 2008, 2(1): 1-13 ([PDF](http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)).
 
 > This review describes the algorithms implemented in G-language System, especially focusing on the identification of binding sites, analysis of genomic compositional skews, and codons. 
 
-  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, //Nucleic Acids Res.//, 2010, 38 Suppl:W700-705 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/20439313/)).
+  * "G-language genome analysis environment with REST and SOAP web service interfaces", Arakawa K, Kido N, Oshita K, Tomita M, *Nucleic Acids Res.*, 2010, 38 Suppl:W700-705 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/20439313/)).
 
 > This paper describes the REST/SOAP Web services of the G-language System.
 
