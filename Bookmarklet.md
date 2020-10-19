@@ -6,27 +6,22 @@ Since it is more easily to see an actual example, click on the following link. T
 
 Bookmark this:
 ```
-(javascript:(function(){var%20url='http://rest.g-language.org/cube/cube.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();)
+javascript:(function(){var%20url='http://rest.g-language.org/cube/cube.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();
 ```
 
-<html>
-<a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube-noaudio.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">or this one (without audio)</a>
-</html>  
+Or this (without audio):
+```javascript:(function(){var%20url='http://rest.g-language.org/cube/cube-noaudio.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();
+```
 
-
-<html>
-<a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube-newwindow.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">or this one (open new window)</a>
-</html>  
+Or this (open new window):
+```
+javascript:(function(){var%20url='http://rest.g-language.org/cube/cube-newwindow.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();
+```
  
 Use Safari 4, Firefox 3.5 or above for full functionality.
 
 [![Youtube](https://user-images.githubusercontent.com/1005880/96412465-2e9c0980-1225-11eb-81fe-adf7c114d4ab.png)](https://youtu.be/gCwrURKGbz8_ID_HERE)
 
-<html>
-<!--{{:cube.png?400|}}-->
-<html>
-<object width="600" height="481"><param name="movie" value="http://www.youtube.com/v/gCwrURKGbz8?fs=1&amp;hl=en&hd=1&cc_load_policy=1"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/gCwrURKGbz8?fs=1&amp;hl=en&hd=1&cc_load_policy=1" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="600" height="481"></embed></object>
-</html>
 
 # Controls 
   * **Invoking the ring**: click on the bookmarklet from your browser. Highlight a text within the web page before invoking the ring to use the word for querying. Otherwise a prompt window comes up, where you can type in the query keyword.
