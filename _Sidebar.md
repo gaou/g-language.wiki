@@ -5,7 +5,7 @@
       * [Mailing Lists](software#mailing_lists)
       * [Development](software#development_web_site)
       * [Screenshots](Screenshots)
-  * [[Documentations](Documents)
+  * [Documentations](Documents)
       * [AJAX Document Center](https://rest.g-language.org/gdoc/)
       * [G-language Cookbook](cookbook)
       * [Chaos Game Representation](http://www.g-language.org/wiki/cgr)
@@ -28,7 +28,7 @@
   * [Posters](http://web.sfc.keio.ac.jp/~gaou/Leaflets/Posters.html)
   * [Gallery](http://www.g-language.org/gallery/)
 
-\\
+
 
 # Related Projects
   * [Institute for Advanced Biosciences](http://www.iab.keio.ac.jp/en/)
@@ -46,7 +46,7 @@
   * [E.coli multi-omics database](http://ecoli.iab.keio.ac.jp/)
   * [Genomic compositional skews](http://www.g-language.org/data/oriter/)
 
-\\
+
 
 # Contact
 Kazuharu Arakawa, Ph.D. 
@@ -62,5 +62,3 @@ Tel/Fax: +81-466-47-5099
 <gaou@sfc.keio.ac.jp>
 
 
-\\
-\\
