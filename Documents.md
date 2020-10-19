@@ -53,17 +53,17 @@ Benchmark | [English](http://link.g-language.org/wiki/benchmark) |
 
 # Architecture and Design 
 
-|The Development and Design of a Generic Genome Analysis Environment: The G-language system |
+|**The Development and Design of a Generic Genome Analysis Environment: The G-language system** |
 |[English](http://www.g-language.org/old/paper/gl.htm)	| [Japanese](http://www.g-language.org/old/paper/gl1.pdf)|
 |:------------------------------|-------------------------------:| 
 
-Inspire	| [Japanese](http://link.g-language.org/wiki/inspire) |
+**Inspire**	| [Japanese](http://link.g-language.org/wiki/inspire) |
 |:------------------------------|-------------------------------:| 
-Bluebird  | [Japanese](http://link.g-language.org/wiki/bluebird) |
-Skyline   | [Japanese](http://link.g-language.org/wiki/skyline)	|
-Version2 Nismo	| [Japanese](http://link.g-language.org/wiki/nismo) |
-v2roadmap	| [Japanese](http://link.g-language.org/wiki/v2roadmap) |
-マシンへの負荷を考慮したプログラミング法	| [Japanese](http://link.g-language.org/wiki/%E3%83%9E%E3%82%B7%E3%83%B3%E3%81%B8%E3%81%AE%E8%B2%A0%E8%8D%B7%E3%82%92%E8%80%83%E6%85%AE%E3%81%97%E3%81%9F%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E6%B3%95)	 |
+**Bluebird**  | [Japanese](http://link.g-language.org/wiki/bluebird) |
+**Skyline**   | [Japanese](http://link.g-language.org/wiki/skyline)	|
+**Version2 Nismo**	| [Japanese](http://link.g-language.org/wiki/nismo) |
+**v2roadmap**	| [Japanese](http://link.g-language.org/wiki/v2roadmap) |
+**マシンへの負荷を考慮したプログラミング法**	| [Japanese](http://link.g-language.org/wiki/%E3%83%9E%E3%82%B7%E3%83%B3%E3%81%B8%E3%81%AE%E8%B2%A0%E8%8D%B7%E3%82%92%E8%80%83%E6%85%AE%E3%81%97%E3%81%9F%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E6%B3%95)	 |
 
 ## Academic Publications about G-language System 
   * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, *Bioinformatics*, 2003, 19(2):305-306 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/12538262/)).
