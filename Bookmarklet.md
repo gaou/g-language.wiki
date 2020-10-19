@@ -10,7 +10,8 @@ javascript:(function(){var%20url='http://rest.g-language.org/cube/cube.js';if(!u
 ```
 
 Or this (without audio):
-```javascript:(function(){var%20url='http://rest.g-language.org/cube/cube-noaudio.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();
+```
+javascript:(function(){var%20url='http://rest.g-language.org/cube/cube-noaudio.js';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();
 ```
 
 Or this (open new window):
