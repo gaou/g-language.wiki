@@ -323,7 +323,9 @@ By typing as the above, 5 new windows will show up each with a graph. GC skew fu
 
 In colon bacillus and bacillus subtillis, it can be seen that regions with relatively large amount of Gs and relatively C rich region are divided beautifully. In contrast this tendency is not observed in Cyanobacteria and Pyrococcus. Mean while the number of data point in the mycoplasma is fewer than the others. It seems that 10,000bp window was to long for mycoplasma 580,000bp(other genomes had 2.5Mbp~4.6Mbp). Lets retry to graph shortening the widow size to 1,000bp in the option.
 
+```
   G > gcskew($mgen, -window=>1000) 
+```
 
 ![mgen-1000-gcskew](https://user-images.githubusercontent.com/1005880/96676599-a5addb00-13a8-11eb-9a07-77040b67d2d6.png)
 
