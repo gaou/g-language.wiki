@@ -60,7 +60,7 @@ G-language GAE has in total more than 200 analysis programs but the ones used he
 
 
 
-=== G-language Manager ===
+### G-language Manager 
 
 {{controlpanel.png|}}
 
