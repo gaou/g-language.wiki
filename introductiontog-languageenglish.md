@@ -319,13 +319,13 @@ Now, let’s see the GC skew of these genomes. The function that calculates GC s
 
 By typing as the above, 5 new windows will show up each with a graph. GC skew function divides the genome every 10,000bp calculates the (C-G)/(C+G) of those regions and plots it. Thus every region with more Cs than Gs has a positive value and negative values happen in the opposite. 
 
-{{gcskews-bacteria.png?600|}}
+![gcskews-bacteria](https://user-images.githubusercontent.com/1005880/96676557-8f078400-13a8-11eb-8362-102a85152473.png)
 
 In colon bacillus and bacillus subtillis, it can be seen that regions with relatively large amount of Gs and relatively C rich region are divided beautifully. In contrast this tendency is not observed in Cyanobacteria and Pyrococcus. Mean while the number of data point in the mycoplasma is fewer than the others. It seems that 10,000bp window was to long for mycoplasma 580,000bp(other genomes had 2.5Mbp~4.6Mbp). Lets retry to graph shortening the widow size to 1,000bp in the option.
 
   G > gcskew($mgen, -window=>1000) 
 
-{{mgen-1000-gcskew.png?300|}}
+![mgen-1000-gcskew](https://user-images.githubusercontent.com/1005880/96676599-a5addb00-13a8-11eb-9a07-77040b67d2d6.png)
 
 With this it has been drawn with almost the same detail as the other graphs. However as with Cyanobacteria and Pyrococcus mycoplasma GC skew does not have any clear shift point. Should it be that in these organisms GC skew does not exist? It is known that accumulation plot is effective for seeing switching in number from positive to negative such as GC skew. This is done not by plotting each value per window, rather by adding values consecutively. The function, which calculates GC skew accumulation, is cum_gcskew($gb). As the anterior let’s see the GC skew accumulation with this function (changing window length to 1,000bp for mycoplasma). 
 
@@ -337,7 +337,7 @@ With this it has been drawn with almost the same detail as the other graphs. How
   G >cum_gcskew($pyro) 
 ```
 
-{{cumgcskews-bacteria.png?600|}}
+![cumgcskews-bacteria](https://user-images.githubusercontent.com/1005880/96676630-bbbb9b80-13a8-11eb-9b21-95b4ba76a1db.png)
 
 Shift point of Colon bacillus and Bacillus subtillis, which showed clear GC skew is emphasized by plotting the accumulation. Also for mycoplasma and Cyanobacteria that had too strong noise to observe GC skew can now be observed that it has a GC skew shift point and thus understand that it has a weak GC skew. However Pyrococcus does not show any clear shift point even with the accumulation plot. 
 
