@@ -50,7 +50,7 @@ G-language GAE has a user interface (GUI) to highly analyze with generally only 
 
 then, three window: G-language Manager which is the main window to execute such as analysis, Console which shows system messages and Configurator which configures analysis in detail, will start up. In start up mode, G-language GAE already has a software called bacteria analysis, which is setup with mycoplasma bacteria genome as analysis subject and parameters for doing analysis. For now lets press the Execute button of G-language Manager and analyze with the initial settings.
 
-{{g-analyses.png?600|}}
+![g-analyses](https://user-images.githubusercontent.com/1005880/96674467-d93a3680-13a3-11eb-9c8d-e12858a0370a.png)
 
 Results come as soon as execution is done. Result as letter sequence will be outputted in the Text Output window and the others will be shown in different windows. G-language GAE converts and outputs the results in to graphs as possible as it can so that it can be understood in a glimpse. This enables researchers to continue their observation and research, minimizing the time it takes to accommodate data as possible. 
 
