@@ -55,7 +55,7 @@ Benchmark | [English](http://link.g-language.org/wiki/benchmark) |
 
 **The Development and Design of a Generic Genome Analysis Environment: The G-language system** |[English](http://www.g-language.org/old/paper/gl.htm) or [Japanese](http://www.g-language.org/old/paper/gl1.pdf)|
 |:------------------------------|-------------------------------:| 
-**Inspire**	| [Japanese](http://link.g-language.org/wiki/inspire) |
+**Inspire**	| [Japanese](https://github.com/gaou/g-language/wiki/inspire) |
 **Bluebird**  | [Japanese](http://link.g-language.org/wiki/bluebird) |
 **Skyline**   | [Japanese](https://github.com/gaou/g-language/wiki/Skyline)	|
 **Version2 Nismo**	| [Japanese](https://github.com/gaou/g-language/wiki/nismo) |
