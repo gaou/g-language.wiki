@@ -367,7 +367,8 @@ Next, let’s find out the mutation regions that corresponds to the GC skew phen
   G >genomicskew($bsub)
 ```
 
-{{genomicskews.png?600|}}
+![genomicskews](https://user-images.githubusercontent.com/1005880/96677429-89ab3900-13aa-11eb-80db-e1b330635b58.png)
+
 
 Because the region between genes and the third base of the codon is much shorter than the code region and the entire genome, their swing lengths are wider. However, all of these sections demonstrate that GC skew exists. Thus, it could be suggested that mutation responsible for GC skew occurs almost equally in the leading strand and not specifically in a particular section of the genome.
 
@@ -724,7 +725,6 @@ To display the graph, type in command “display”.
 Then a graph as below will be shown.
 
 ![caiskew](https://user-images.githubusercontent.com/1005880/96677422-86b04880-13aa-11eb-8ed5-fd79833c5cad.png)
-![genomicskews](https://user-images.githubusercontent.com/1005880/96677429-89ab3900-13aa-11eb-80db-e1b330635b58.png)
 
 
 As we have already seen, the replication starting point in Colon Bacillus is near 3,923,500 bp and the ending point is near 1,588,800 bp. First if you see the lagging strand, almost the entire area is negative. This means that genes with CAI values lower then average are numerous in the lagging strand, it is to say gene expression is relatively low in the lagging strand. 
