@@ -14,8 +14,8 @@ G-language Genome Analysis Environment (G-language GAE) is a generic bioinformat
 
 ### References: 
 
-  * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, //Bioinformatics//, 2003, 19(2):305-306 ([[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=pubmed&dopt=Abstract&list_uids=12538262&query_hl=1&itool=pubmed_docsum|PubMed]])
-  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, //Journal of Pesticide Science//, 2006, 31(3):282-288([[http://www.jstage.jst.go.jp/article/jpestics/31/3/282/_pdf|PDF]])
+  * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, *Bioinformatics*, 2003, 19(2):305-306 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/12538262/))
+  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, *Journal of Pesticide Science*, 2006, 31(3):282-288([PDF]([PDF](https://www.jstage.jst.go.jp/article/jpestics/31/3/282))
 
 
 
