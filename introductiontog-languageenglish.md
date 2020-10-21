@@ -208,14 +208,19 @@ Also by typing command “makelog”, after finishing any work in the shell, eve
 
 Although bacteria analysis system used with GUI had analysis functions defined by GCF, to repeatedly do a sequence of work, there are cases where command lines are better suited than GUI. In such cases, it will work by giving the GCF file as a parameter to the G command of the shell.
 
+```
   unix % G /usr/local/g-language/gcf/default.gcf 
+```
 
 Similarly, by giving a Perl script with “.pl” extension as parameter, it is handled as a loaded Perl module inside G-language GAE like perl –MG. 
 
+```
   unix % G test.pl
+```
 
 To use analysis programs independently, write it as a function inside the shell. Generally loaded genome file is given as new G() to the first parameter.
 
+```
   G >$gb = new G("/usr/local/g-language/mgen.gbk"); 
   Accession Number: NC_000908 
     Length of Sequence :    580074 
@@ -227,6 +232,7 @@ To use analysis programs independently, write it as a function inside the shell.
           AT Content :    68.31% 
           GC Content :    31.69% 
   G >gcwin($gb); 
+```
 
 Option setting is done by writing an option name followed by “=>” to specify value. 
   G > gcwin($gb, -window=>1000); 
@@ -266,7 +272,8 @@ The GC skew phenomenon was known since early after the first time the complete g
 
 Now, let’s start GC skew analysis. To compare various genome tendencies this time complete genomes of 5 different species will be used.
 
-^ Name of organism	^ Name of specie	 ^ Accession number	^ Explanation |
+| Name of organism     | Name of specie	 | Accession number	| Explanation |
+|:---------------------|:----------------|:------------------|:------------------|
 | Escherichia coli	| Escherichia coli	| NC_000913	| The most known model organism |
 | Bacillus subtillis	| Bacillus subtillis	| NC_000964	| A relative of bacillus subtillis used for fermentation of natto. It shows an especially strong GC skew. | 
 | Cyanobacteria	| Synechococcus sp.	| NC_005070	 | Bacteria that does photosynthesis. |
@@ -275,6 +282,7 @@ Now, let’s start GC skew analysis. To compare various genome tendencies this t
 
 First start up the G-language shell and download the genome of these 5 from the database and make it in a state that is useable.
 
+```
   unix %  G 
              __/__/__/__/__/__/__/__/__/__/__/__/__/ 
                 
@@ -295,16 +303,19 @@ First start up the G-language shell and download the genome of these 5 from the 
   G >$cyano = new G("NC_005070", "no msg"); 
   G >$pyro = new G("NC_003413", "no msg"); 
   G >
+```
 
 Some time might take but by typing the above commands the 5 genome will be downloaded from the data base and stored into $eco, $bsub, $mgen, $cyano, $pyro for later analysis. Normally the new G() command reads the genome data and simultaneously shows the base ratio composition, however with “no msg” option it is set so that these data will not be shown.
 
 Now, let’s see the GC skew of these genomes. The function that calculates GC skew is gcskew($gb).
 
+```
   G >gcskew($eco) 
   G >gcskew($bsub) 
   G >gcskew($mgen) 
   G >gcskew($cyano) 
   G >gcskew($pyro) 
+```
 
 By typing as the above, 5 new windows will show up each with a graph. GC skew function divides the genome every 10,000bp calculates the (C-G)/(C+G) of those regions and plots it. Thus every region with more Cs than Gs has a positive value and negative values happen in the opposite. 
 
@@ -318,11 +329,13 @@ In colon bacillus and bacillus subtillis, it can be seen that regions with relat
 
 With this it has been drawn with almost the same detail as the other graphs. However as with Cyanobacteria and Pyrococcus mycoplasma GC skew does not have any clear shift point. Should it be that in these organisms GC skew does not exist? It is known that accumulation plot is effective for seeing switching in number from positive to negative such as GC skew. This is done not by plotting each value per window, rather by adding values consecutively. The function, which calculates GC skew accumulation, is cum_gcskew($gb). As the anterior let’s see the GC skew accumulation with this function (changing window length to 1,000bp for mycoplasma). 
 
+```
   G >cum_gcskew($eco) 
   G >cum_gcskew($bsub) 
   G >cum_gcskew($mgen, -window=>1000) 
   G >cum_gcskew($cyano) 
   G >cum_gcskew($pyro) 
+```
 
 {{cumgcskews-bacteria.png?600|}}
 
@@ -330,6 +343,7 @@ Shift point of Colon bacillus and Bacillus subtillis, which showed clear GC skew
 
 Generally the leading strand in bacteria is rich in Gs than in its lagging strand. Thus it is said that the GC skew shift point is the borderline of the leading strand and the lagging strand, in other words the replication start point and ending point.  In GC skew accumulation, the highest point corresponds to the estimated replication start point and the lowest point corresponds to the replication termination point. The program that finds these two points is named find_ori_ter($gb). Let’s predict the replication starting point and finishing point of colon bacillus and bacillus subtillis, which are already known.
 
+```
   G > find_ori_ter($eco) 
   find_ori_ter: 
      Window size = 1000 
@@ -340,13 +354,16 @@ Generally the leading strand in bacteria is rich in Gs than in its lagging stran
      Window size = 1000 
      Predicted Origin:   4213500 
      Predicted Terminus: 1941500
+```
 
 In E.coli,  the replication starting point is near 3,923,500bp and the ending point is near 1,588,800bp and in the case of Bacillus subtillis the replication starting point is near 1bp and the ending point is near 2,017,000bp. It is not that it entirely matches, but it can be said that the prediction of the replication starting point and finishing point is relatively highly accurate. (The replication point of Bacillus Subtillis predicted is in the last part of the genome but since the genome is round shape, it is fair to say that it is equal to the first part. Thus it is very near to the real replication starting point, which is 1bp). It is known that the replication staring point in mycoplasma is also in 1bp and the replication finishing point is unknown, however at least the peak of the GC skew accumulation is near 1bp and it quite matches the phenomena. Mean while from the fact that in many Archaea's replication point exists in various places, it is reasonable that clear shift point and GC skew cannot be observed. 
 
 Next, let’s find out the mutation regions that corresponds to the GC skew phenomena. From Colon Bacillus and Bacillus Subtillis, which had a pretty strong GC skew, let’s plot simultaneously the whole genome, only the code area, only between genes and only the third base of codons relatively susceptible to mutation. This time every length of the plotted will be different, so we will set the window to be the 1/250 of the entire length of each. The function that will do this is genomicskew($gb).
 
+```
   G >genomicskew($eco)
   G >genomicskew($bsub)
+```
 
 {{genomicskews.png?600|}}
 
@@ -394,8 +411,10 @@ Here it is shown the way to calculate the ratio of a specific oligo arrangement 
 
 It is necessary to have the leading strand sequence obviously because it is for calculating the ratio in the leading strand. In G-language GAE by using the leading_strand($gb) function as below it is possible to get both the clockwise and the counterclockwise leading strand from the replication starting point to the replication finishing point. You can get a genome sequence of only leading strands by connecting these.
 
+```
   G > ($seq1, $seq2) = leading_strand($eco) 
   G > $leading = $seq1 . $seq2 
+```
 
 It seems that by using the new G($gb) function to read the genome database it is shown a simple statistic data of that genome base sequence, however in reality this is done by calling function seqinfo($gb). Let’s verify that the G amount in the leading strand is numerous as shown in GC skew using seqinfo($gb). Because functions that use genome information or sequence as argument in G-language GAE also automatically deduce model, here not only structure body that has the genome information annotation but also scalar value with only base sequence is inputted.
 
@@ -413,6 +432,7 @@ It can be seen that compared to the entire genome, although the amount of A and 
 
 To count the ones facing the replication direction, the sequence GCTGGTGG that is in the leading strand is counted. Mean while, to count the ones facing reversely it is possible by counting the ones existing in the lagging strand but these will be the complementary sequence of GCTGGTGG of the leading strand, in other words the number of CCACCAGC.  Easy complementary sequence can be obtained by using function complement ($seq). When the ratio of the ones that face the replication direction is calculated the result becomes as the bellow.
 
+```
   G > print oligomer_counter($leading, "gctggtgg") 
   761 
   G > print oligomer_counter($leading, complement("gctggtgg")) 
@@ -421,6 +441,7 @@ To count the ones facing the replication direction, the sequence GCTGGTGG that i
   1008 
   G > print 761/1008 * 100 
   75.4960317460317
+```
 
 Let’s calculate similarly any other using 8 bases sequence. By experimenting some, soon you would probably notice some of the bellow.
 
@@ -437,10 +458,12 @@ And
 By calculating 
 > F1/(F1+F2)
 
+```
   G >$f1 = 0.2451 ** 0 * 0.2470 ** 2 * 0.2621 ** 5 * 0.2458 ** 1 
   G >$f2 = 0.2451 ** 2 * 0.2470 ** 0 * 0.2621 ** 1 * 0.2458 ** 5 
   G >print $f1/($f1 + $f2) * 100 
   56.7651511506961 
+```
 
 F1/(F1+F2) the ratio of can be obtained. Applying this to the χsequence, it can be estimated that approximately 57% is the ratio, and can be deduced that 75% largely surpass it. However provided that in this analysis it is only an estimate from the amount of each base, and in reality it is known that a Marcov quality that includes more than one base arrangement is involved in a genome, so be careful not to deduce any conclusion without using higher dimension of information such as the previous.
 
@@ -463,59 +486,60 @@ We have investigated “signal oligo sequence bias” in 8 base sequences called
 
 First, before ending the shell save the genome data of Colon Bacillus. To save the genome data give the file name as a parameter to function “output ()” by calling it from the structural body made by “new G()”. In this moment, from the file extension, G-language GAE automatically discriminates the output format and it saves it in an appropriate format. Here let’s save the file in a GenBank format.
 
+```
   G > $eco->output("ecoli.gbk") 
+```
 
 Now let’s make a Perl script. Let’s make a file named for example test1.pl and open it with emacs editor. And to declare that you are going to use G-language GAE, write down “use G;”.
 After that, load with “new G() “the previously saved Colon Bacillus genome data.
 
-<code perl>
+```
   use G; 
   $gb = new G("ecoli.gbk", "no msg"); 
-</code>
+```
 
  Next as we previously did with the shell, let’s obtain the leading strand.
 
-<code perl>
+```
   ($seq1, $seq2) = leading_strand($gb); 
   $leading = $seq1 . $seq2; 
-</code>
+```
 
 From here on, process by Perl will start. First it will count the number of every 8 base in the leading strand. This can count what type of 8 base sequences exists shifting one letter at a time from the head to the tail of the leading strand. To do a repetition as this we use “for”. To express with “for” from the number 0 (the head) to the last part where 8 bases can be taken in a window, one letter at a time, it is expressed as below.
 
-<code perl>
+```
   for ($i = 0; $i <= length($leading) - 8; $i ++){ 
   } 
-</code>
+```
 
 The commands in this “for” are repeated each time a letter is shifted. Here it is necessary to write to cut 8 letters from every $”i-th” letter from the leading strand and add one to the count number. To cut a specific letter sequence, use the standard Perl function “substr()”, and use hash to count letter sequence.
 
-<code perl>
+```
   for ($i = 0; $i <= length($leading) - 8; $i ++){ 
       $oligo{substr($leading, $i, 8)} ++; 
   }
-</code>
-
+```
 Now we have succeeded counting every 8 base sequence in the leading strand and storing it to a hash called “%oligo”. After that it only remains to calculate the ratio between all the 8 base sequence (including those in the complementary strand) and the ones that face the replication direction. As already done with theχsequence using the shell this part is written as the below.
 
-<code perl>
+```
     $total = $oligo{$nuc} + $oligo{complement($nuc)}; 
     $percent = $oligo{$nuc} / $total * 100; 
     printf "$nuc, $total, $percent¥n"; 
-</code>
+```
 
 To finish all you need to do now is to do the same work with all the 8 base sequence. To do repetitively with all the elements in hash we use “foreach”.
 
-<code perl>
+```
   foreach $nuc (sort keys %oligo){ 
       $total = $oligo{$nuc} + $oligo{complement($nuc)}; 
       $percent = $oligo{$nuc} / $total * 100; 
       printf "$nuc, $total, $percent¥n"; 
   } 
-</code>
+```
 
 The script is complete with the above. Bellow is the entire script.
 
-<code perl>
+```
   use G; 
   $gb = new G("ecoli.gbk", "no msg"); 
   ($seq1, $seq2) = leading_strand($gb); 
@@ -528,7 +552,7 @@ The script is complete with the above. Bellow is the entire script.
       $percent = $oligo{$nuc} / $total * 100; 
       printf "$nuc, $total, $percent¥n"; 
   } 
-</code>
+```
 
 Execute the script and output the result into a file named “out.csv”. Data separated by commas are useful when saved in CSV format for later usage with Excel or other table calculation programs.
 unix % perl test1.pl >out.csv 
@@ -553,20 +577,21 @@ If the program successfully ends, you can see the result as the bellow when you 
 
 
 
-===== Gene replication direction bias =====
+## Gene replication direction bias 
 
 Until now we have seen the relation between base and oligo sequence and replication direction, but what would it be happening to the direction of the genes?
 
 To process repeatedly with every oligo sequence, move each base we used the “for” sentence and to see inside the hash for each oligo sequence we used the “foreach” sentence, but to see every gene in the genome, the bellow sentence structure is used in G-language GAE.
 
-<code perl>
+```
   foreach $cds ($gb->cds()){ 
   } 
-</code>
+```
 
 In “$gb->cds() $cds”, a pointer to point every gene in a genome is stored, and by using “$cds” you can gain many information about the gene. For example the main ones are as the bellow.
 
-^ Notation	^ Explanation |
+| Notation	| Explanation |
+|:---------------------|:----------------|
 | $gb->{$cds}->{start}	| Gene starting position |
 | $gb->{$cds}->{end}	| Gene ending position |
 | $gb->{$cds}->{direction}	| The strand where the gene is located (direct or complement) |
@@ -587,7 +612,7 @@ Let’s calculate the ratio of genes facing the replication direction, by findin
 
 Taking into account the above, the script should be as the below. 
 
-<code perl>
+```
   use G; 
   $gb = new G("ecoli.gbk", "no msg"); 
   foreach $cds ($gb->cds()){ 
@@ -598,16 +623,16 @@ Taking into account the above, the script should be as the below.
       } 
   } 
   print $i/scalar($gb->cds());
-</code>
+```
 
 Let’s use this script and calculate the ratio of the genes facing the replication direction.
 
 
 
 
-===== Gene expression amount and replication direction bias =====
+## Gene expression amount and replication direction bias 
 
-=== What is Codon Adaptation Index? ===
+### What is Codon Adaptation Index? 
 
 
 Until now we have seen various relation between the genome’s constituting elements and the replication direction, however, to end let’s see the expression level of a gene which is a more functional information, and analyze the relation between gene expression level and replication direction. To see the expression level of a gene it is preferable to use exhaustive high throughput experiment techniques such as micro-array, however, here we will use Codon Adaptation Index (CAI), a representative indicator to estimate gene expression level from genome information.
@@ -617,15 +642,14 @@ CAI is a way to estimate the relative expression level from correlation between 
 
 
 
-=== Reference:  ===
+### Reference: 
   * Sharp, P.M. et al., 1987. The codon Adaptation Index--a measure of directional synonymous codon usage bias, and its potential applications. Nucleic Acids Res. 15, 1281-1295 
 
 
 
 
 
-=== Analysis ===
-
+### Analysis 
 
 The tendency of the whole genome nevertheless does have an influence to some genes and short base sequences. That is because of base bias by GC skew or/and the difference in number of genes existing between the leading strand and the lagging strand. Colon Bacillus does cell division every 30 minutes so the replication procedure in bacteria has a very deep meaning to the bacteria genome. Let’s hypothesize that there is nevertheless some kind of influences to the gene expression level by the leading strand and the lagging strand.
 
@@ -640,7 +664,7 @@ Next, until now it was only GC amount so only one strand of DNA was enough to be
 
 For each gene we calculate the CAI value arranged to have a 0 average and divide it into leading strand and lagging strand. Because later on these will be graphed we store each using arrays. To add elements into arrays we use Perl standard function “push()” . Not only CAI values but let’s also store the position of the gene in the genome. Programming the above will result as the below.
 
-<code perl>
+```
   foreach $cds ($gb->cds()){ 
       my $strand = query_strand($gb, $gb->{$cds}->{start}, 
                                             -direction=>$gb->{$cds}->{direction}); 
@@ -653,24 +677,24 @@ For each gene we calculate the CAI value arranged to have a 0 average and divide
       push(@data2, $cai_lagging); 
       push(@pos, $gb->{$cds}->{start}); 
   } 
-</code>
+```
 
 Finally, plot the graph from the obtained data. In G-language GAE there is a function named **grapher() that makes graphs easily, so let’s input data in here. Just type each data as reference, each data x coordinate list (the genome position stored above) and each data y coordinate list (the CAI value of the leading strand stored above). 
 
-<code perl>
+```
   grapher(¥@pos, ¥@data1, ¥@data2); 
-</code>
+```
 
 By only this procedure a graph will be made inside a folder in the work directory named grph.png. To make the graph more comprehensive, add title, data label, x axis and y-axis label.
 
-<code perl>
+```
   grapher(¥@pos, ¥@data1, ¥@data2, -x1=>"leading", -x2=>"lagging", 
                                    -title=>"caiskew", -x=>"position", -y=>"cai");
-</code>
+```
 
 Resuming the above a program as the below is made.
 
-<code perl>
+```
   use G; 
   $gb = new G("ecoli.gbk", "no msg"); 
   cai($gb, -output=>"/dev/null"); 
@@ -689,7 +713,7 @@ Resuming the above a program as the below is made.
   } 
   grapher(¥@pos, ¥@data1, ¥@data2, -x1=>"leading", -x2=>"lagging", 
                                    -title=>"caiskew", -x=>"position", -y=>"cai"); 
-</code>
+```
 
 To display the graph, type in command “display”.
 
@@ -706,9 +730,9 @@ Mean while the graph of the leading strand changes briskly. And if we focus the 
 
 Now, in this graph near 3.5Mbp in the leading strand the value increasingly inclines. CAI value is defined as ribosome related genes as high expression genes, and many times ribosome related genes gather up and creates gene cluster, and it seems that it is affecting the data. So let’s redraw the graph taking out the ribosome related genes. In the first part of the “foreach” sentence write: 
 
-<code perl>
+```
   next if ($gb->{$cds}->{product} =~ /ribosom/); 
-</code>
+```
 
 And it will be enough to take down all the ribosome related genes. How did the graph change?
 
@@ -716,7 +740,7 @@ And it will be enough to take down all the ribosome related genes. How did the g
 
 
 
-=== Reference:  ===
+*** Reference:  
   * Daubin, V. et al., 2003. G+C3 Structuring Along the Genome: A Common Feature in Prokaryotes. Molecular Biology and Evolution. 20, 471-483
 
 
@@ -724,7 +748,7 @@ And it will be enough to take down all the ribosome related genes. How did the g
 
 
 
-====== Concluding Remarks ======
+# Concluding Remarks 
 
 The example analyses shown, although the later were complex analysis, are scripts with less then 20 lines. As these, with G-language GAE complex analysis can be done efficiently and easily. 
 
