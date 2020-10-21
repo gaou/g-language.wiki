@@ -62,7 +62,8 @@ G-language GAE has in total more than 200 analysis programs but the ones used he
 
 ### G-language Manager 
 
-{{controlpanel.png|}}
+![controlpanel](https://user-images.githubusercontent.com/1005880/96674720-5ebde680-13a4-11eb-9261-1380596693c1.png)
+
 
 G-language Manager, which is the main window of GUI, is ready with three buttons. Configure button opens the Configurator window, Execute button executes the selected analysis as we have already seen in the example. Generate button outputs the selected analysis to a Perl script instead of executing it. By editing the selected Perl script more detail settings and function expansion can be made.
 
@@ -86,7 +87,7 @@ By using File->Convert Perl Script menu and Generate button, it is possible to i
 
 ### Configurator 
 
-{{configurator.png|}}
+![configurator](https://user-images.githubusercontent.com/1005880/96674856-9c227400-13a4-11eb-845b-06efc79f729c.png)
 
 In Configurator it is possible to select a program for analysis and set its options in detail. To do this, specify the filename of the database to be used in the $gb part in the top, select the analysis program from the left side with the On/Off button. You can specify the sequence of analysis by typing a number to the space on the right side. 
 
