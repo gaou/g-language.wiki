@@ -72,7 +72,7 @@ In the Help menu it is possible to acquire information about G-language GAE and 
 In the project web page other than various documents you can download the latest version. From the File menu, application termination and system analysis loading can be done. Analysis system file in G-language Configuration File (GCF) format can be selected and loaded from File->Load Script menu. In standard bacteria analysis system default.gcf is selected, however here in /usr/local/g-language, you can select any of the various GCF file, making it possible to do a large scale of analysis. Below is shown a GCF file list offered in standard. Additional GCF file can be obtained from the project web page.
 
 | GCF file name	| Explanation |
-|:---------------------|--------------------------------:|
+|:---------------------|:--------------------------------|
 | all.gcf	| Contains the total, more than 200 analysis program included in G-language GAE. |
 | default.gcf	| Analysis system for bacteria. Analysis adequate for complete bacteria genome. |
 | oasys.gcf	| System for exhaustive calculation of information concerning to a specific gene.   |
