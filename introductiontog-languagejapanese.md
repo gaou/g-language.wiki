@@ -548,14 +548,14 @@ GC skewが明確に見えた大腸菌と枯草菌では，累積をとること�
      G >genomicskew($bsub)
 ```      
 
-{{EXTERN_0020.png?400|}}
+![extern_0020](https://user-images.githubusercontent.com/1005880/96841506-d8c69c00-1486-11eb-8798-a0437f3ffead.png)
 
 <html>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>大腸菌</b>
 </html>
 
-{{EXTERN_0021.png?400|}}
+![extern_0021](https://user-images.githubusercontent.com/1005880/96841518-db28f600-1486-11eb-81ab-04f06f5489da.png)
 
 <html>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -943,7 +943,8 @@ G-language GAEでCAIを使う場合，**cai($genome)**関数を使います．CA
 すると，以下のようなグラフが表示されます．
 
 
-{{EXTERN_0022.png?400|}}
+![extern_0022](https://user-images.githubusercontent.com/1005880/96841526-de23e680-1486-11eb-929b-cf6ce012552c.png)
+
 
 
 既に見てきたように，大腸菌の複製開始点は3,923,500bp付近で，終結点は1,588,800bp付近です．まず，ラギング鎖を見ると，ほぼ全域が負の値になっています．これはラギング鎖全体を通じて平均以下のCAI値を持つ遺伝子が多いこと，つまり，ラギング鎖中の遺伝子の発現量が相対的に少ないことを示しています．
