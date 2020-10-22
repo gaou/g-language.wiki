@@ -48,7 +48,7 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
 
 ![extern_0003](https://user-images.githubusercontent.com/1005880/96804959-697f8680-144b-11eb-8521-e52daecc1c4b.png) ![extern_0004](https://user-images.githubusercontent.com/1005880/96804966-6be1e080-144b-11eb-9e9d-4a7e377182dd.png)  
 
-**Text Output**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**view_cds**
+**Text Output**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*view_cds**
 
 
 ![extern_0005](https://user-images.githubusercontent.com/1005880/96804983-77350c00-144b-11eb-9955-f030d94111d0.png)![extern_0006](https://user-images.githubusercontent.com/1005880/96804993-7e5c1a00-144b-11eb-8a8a-1be5adcefe79.png)  
