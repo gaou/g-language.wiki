@@ -29,8 +29,9 @@ G-language Genome Analysis Environment (G-language GAE)は，慶應義塾大学�
 
 G-language GAEには，基本的にはマウスのクリックのみで高度な解析を行うことができるグラフィカルユーザインタフェース(GUI)があります．GUIを起動するには，KNOBのメニュー（サイエンス＆数学→G-language→glang）から選択するか、コマンドラインでglangとタイプします．
 
+``
    knoppix@Knoppix:~$ glang
-
+``
 
 {{dcbbbdfc_21q7cwhnhg.png|}}
 
