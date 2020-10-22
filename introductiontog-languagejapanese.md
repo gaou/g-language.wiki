@@ -557,10 +557,10 @@ GC skewが明確に見えた大腸菌と枯草菌では，累積をとること�
 
 ![extern_0021](https://user-images.githubusercontent.com/1005880/96841518-db28f600-1486-11eb-81ab-04f06f5489da.png)
 
-<html>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<b>枯草菌</b>
-</html>
+**枯草菌**
+
 
 
 遺伝子間領域やコドンの３番目の塩基はコード領域内及びゲノム全体と比べて長さがかなり短くなってしまいますので，その分振れ幅が大きくなっています．しかし，いずれにしてもこれらどの領域もGC skewがあることを示しています．よって，GC skewを作り出す突然変異は，ゲノム上特定部位に作用するというよりは，リーディング鎖全体にほぼ等しく起こる可能性が示唆されます．
