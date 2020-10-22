@@ -66,7 +66,7 @@ G-language GAE全体では200以上の解析が実装されていますが，こ
 
 
 
-==== 2.1.1 G-language Manager ====
+### 2.1.1 G-language Manager 
 
 {{EXTERN_0007.png|}}
 
@@ -88,7 +88,7 @@ GUIのメインウインドウであるG-language Managerには，３つのボ�
 
 
 
-==== 2.1.2 Configurator ====
+### 2.1.2 Configurator 
 
 {{EXTERN_0008.png|}}
 
@@ -98,7 +98,7 @@ Configuratorでは解析に使うプログラムを選択し，それらの詳�
 
 オプションは解析プログラムによって様々なものがありますが，多くに共通しているものとして，ゲノムや塩基配列などを示すinstance_G（通常は$gbそのままで変更の必要なし），ファイルに出力する場合のファイル名である-filename，返り値を格納する変数を指定する-Return，そして結果の出力形式を指定する-output（fはファイルへ出力，gはグラフへ出力，showはグラフへ出力後表示，stdoutは標準出力），があります．
 
-==== 2.1.3 解析をカスタマイズしてみましょう ====
+### 2.1.3 解析をカスタマイズしてみましょう 
 
 Configuratorで，ゲノム中のGC含量の推移をプロットするgcwinのみをOnにして他を全てOffにしてみてください．その状態をSaveしてExecuteします．
 
@@ -127,12 +127,13 @@ Configuratorで，ゲノム中のGC含量の推移をプロットするgcwinの�
 {{dcbbbdfc_22hg4smkd9.png?600|}}
 
 
-===== 2.2 G-language シェル =====
+## 2.2 G-language シェル 
 
-==== 2.2.1 まずは起動して使ってみましょう ====
+### 2.2.1 まずは起動して使ってみましょう 
 
 G-language GAEは，対話型で解析を進めることができるシェルを備えています．このシェル上ではPerlの全ての機能とG-language GAE関連の全ての機能，そして簡単なUNIXシェルの機能を使うことができ，非常に強力なインタフェースです．起動するにはGとコマンドラインで入力します．
 
+```
      knoppix@Knoppix:~$ G
      
                   __/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/
@@ -153,11 +154,11 @@ G-language GAEは，対話型で解析を進めることができるシェルを
                   __/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/
                 
      G >
-
+```
 
 行頭に G > と表示されたら，続けてPerlによるプログラムや，サポートされているシェルコマンド(ls, cd, cp, rm, less, convert)を入力すればすぐに結果が表示されます．ファイル名に関してはPerlコマンド中であっても，タブによる補完機能があります．また，通常のUNIXシェル同様，上キーを押すことによってhistory機能により直前に入力したコマンドを呼び出すことができる他，Ctrl-Kで一行消去したりすることができます．
 
-     
+```     
      G >$value = 256;
      
      G >print $value * 4;
@@ -179,11 +180,11 @@ G-language GAEは，対話型で解析を進めることができるシェルを
                GC Content :    31.69%
      
      G >
-     
+```     
 
 シェルを終了するにはquitコマンドを使います．すると，ワークスペースを保存するかと聞いてきます．ここでyを入力すると，作業中に作成した全ての変数を永続的に保存しておいて，次回シェルを起動した時にすぐに利用可能なように呼び出してくれます．通常プログラムではメモリの内容は終了時に消去されますが，シェルの永続メモリ機能はプログラム終了後も維持され，次回起動時に自動的に読み込まれます．
 
-
+```
      G >quit
        save value ?  y/n ?
      quit >>y
@@ -222,17 +223,18 @@ G-language GAEは，対話型で解析を進めることができるシェルを
      
      
      G >
-     
+```
+    
 また，シェルで作業をした後にmakelogコマンドを入力すると，それまでに入力した全ての作業を，実行可能なPerlスクリプトとして保存してくれます．このログは作業ディレクトリのG-languageSessionLog-<日付>.plというファイルに保存されます．
 
-     
+```     
      G > makelog
-     
+```     
 
 G-language GAEには200以上にも及ぶ豊富な解析プログラムが実装されています。さらに，全てのプログラムには複数のオプションが存在し，幅広い解析を自由にカスタマイズしながら行うことができます．しかし，当然ながらこれら200個全ての名前や使い方を覚えるのは不可能です．そこで，G-languageシェルにはマニュアルを閲覧・検索するためのhelpコマンドが実装されています。help -sのオプションでG-language GAEとBioPerlの全ドキュメントを，help -gでG-language GAEの全ドキュメントを，help -bでBioPerlの全ドキュメントをキーワード検索することができます。ここでは例としてこれから解析で使うGC skewに関連するプログラムを検索してみましょう。
 
 
-     
+```     
      G >  help -g GC skew
               Found keyword "GC skew" in the following manual pages (4 hits).
      
@@ -240,10 +242,11 @@ G-language GAEには200以上にも及ぶ豊富な解析プログラムが実装
       gcsi             -   GC Skew Index: an index for strand-specific mutational bias
       gcskew           -   calculate the GC skew of the given genome
       genomicskew      -   calculate the GC skew in different regions of the given genome
-
+```
 
 マニュアルを閲覧するには，helpコマンドに直接そのプログラム名をあたえます．
 
+```
      G > help genomicskew
      
       Name: genomicskew   -   calculate the GC skew in different  regions of the given genome
@@ -273,11 +276,11 @@ G-language GAEには200以上にも及ぶ豊富な解析プログラムが実装
         20040601-01 bug fix for output=>"f" option
         20010905-01 updated options
         20010727-01 initial posting
-     
+```     
 
 他にもシェルからはPubMed（pubmedコマンド）で論文を検索したり，Entrez（entrezコマンド）からデータを検索したりすることができます。以下に例を示しますが，詳しくはhelpコマンドを使って調べてみてください．
 
-     
+```     
      G > pubmed G-language
          3 entries found in PUBMED: (Showing up to 10 hits)
      
@@ -344,23 +347,24 @@ G-language GAEには200以上にも及ぶ豊富な解析プログラムが実装
                  Carsonella.
      REFERENCE   1
        AUTHORS   Nakabachi,A., Yamashita,A., Toh,H., Ishikawa,H., Dunbar,H.E.,
+```
 
-==== 2.2.2 バクテリア解析システムをコマンドラインで使う ====
+### 2.2.2 バクテリア解析システムをコマンドラインで使う 
 GUIで使ったバクテリア解析システムは，GCFに定義された解析を行う機能を持っていましたが，繰り返して一連の作業を行いたい場合など，GUIよりもコマンドラインが適している場合があります．そういった場合には，シェルのGコマンドにGCFファイルを引数として与えるだけで動作します． 
 
-     
+```     
      knoppix@Knoppix:~$ G ~/.glang/default.gcf
-     
+```     
 
 同様に，拡張子が".pl"のPerlスクリプトを引数に与えると，perl -MGのようにG-language GAEのモジュールをロードしたPerlコマンドと同様に扱います． 
 
-     
+```     
      knoppix@Knoppix:~$ G test.pl
-     
+```     
 
 解析プログラムを個別に使うには，関数の形でシェル内で記述します．たいていの場合は第一引数にnew G()で読み込んだゲノムファイルを与えます．
 
-     
+```     
      G >$mgen = new G("/home/knoppix/book/chapter3/mgen.gbk");Accession Number: NC_000908
      Length of Sequence :    580074
               A Content :    200543 (34.57%)
@@ -371,14 +375,16 @@ GUIで使ったバクテリア解析システムは，GCFに定義された解�
              AT Content :    68.31%          
              GC Content :    31.69%
      G >gcwin($mgen);
-     
+```     
 
 オプションは，オプション名に続けて=>で値を指定します． 
-     
-     G > gcwin($mgen, -window=>1000);
-     
 
-====== 3. G-languageによるバクテリアゲノム解析 ======
+```     
+     G > gcwin($mgen, -window=>1000);
+```     
+
+# 3. G-languageによるバクテリアゲノム解析 
+```
      コラム： GC skewとは 
      GC skew とは，一本鎖DNA分子におけるG含量とC含量のバイアスを表す指標で，(Cの個数 - Gの個数)/(Cの
      個数 + Gの個数) の式で表されます．ワトソンとクリックによるDNA分子構造発見のきっかけともなった有名
@@ -394,8 +400,9 @@ GUIで使ったバクテリア解析システムは，GCFに定義された解�
      
        * Lobry, J.R., 1996. Asymmetric substitution patterns in the two DNA strands of 
      bacteria. Mol. Biol. Evol. 13, 660-665 
+```
 
-===== 3.1 GC skewと複製開始・終結点の関係 =====
+## 3.1 GC skewと複製開始・終結点の関係 
 GC skewという現象は，バクテリアのコンプリートゲノムが初めて読み取られてから比較的早い段階で知られ，今でもゲノム全体における傾向をつかむ手法として，基礎的な解析の一つになっています．G-language GAEは，ゲノム全体を使った解析を行う上で常に考慮すべきであるGC skew関連の情報を得るツールを豊富に備えています．
 
 それでは実際にGC skewの解析をはじめてみましょう．様々なゲノムの傾向を比較するために，今回は５つの生物のコンプリートゲノムを使用します．
