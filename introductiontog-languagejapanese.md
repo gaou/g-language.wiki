@@ -457,7 +457,10 @@ GC skewという現象は，バクテリアのコンプリートゲノムが初�
 
 以上のように入力すると，５つの新規ウインドウが立ち上がり，それぞれにグラフが表示されるはずです．GC skew関数は，ゲノムを10,000bpの領域に分割し，それぞれの領域における(C-G)/(C+G)を計算してプロットします．よって，ある領域にCがGよりも多ければ正の値をとり，逆の場合には負の値をとります．
 
-{{EXTERN_0009.png?200|}}{{EXTERN_0010.png?200|}}{{EXTERN_0011.png?200|}}
+![extern_0009](https://user-images.githubusercontent.com/1005880/96825695-b6c02000-146c-11eb-8ff4-3f880220496b.png)
+![extern_0010](https://user-images.githubusercontent.com/1005880/96825700-b9227a00-146c-11eb-9859-0338e75eda74.png)
+![extern_0011](https://user-images.githubusercontent.com/1005880/96825706-baec3d80-146c-11eb-981a-b90498f114f6.png)
+
 
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>大腸菌</b>
@@ -467,7 +470,8 @@ GC skewという現象は，バクテリアのコンプリートゲノムが初�
 <b>マイコプラズマ菌</b>
 </html>
 
-{{EXTERN_0012.png?200|}}{{EXTERN_0013.png?200|}}
+![extern_0012](https://user-images.githubusercontent.com/1005880/96825712-bd4e9780-146c-11eb-8c00-c591d16eaa72.png)
+![extern_0013](https://user-images.githubusercontent.com/1005880/96825718-c17ab500-146c-11eb-8682-8ed22916bb00.png)
 
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>シアノバクテリア</b>
@@ -481,7 +485,8 @@ GC skewという現象は，バクテリアのコンプリートゲノムが初�
      G > gcskew($mgen, -window=>1000)
      
 
-{{EXTERN_0014.png?200|}}
+![extern_0014](https://user-images.githubusercontent.com/1005880/96825724-c475a580-146c-11eb-87ab-fa39b818ca84.png)
+
 
 
 これで他のグラフと同じくらいの細かさで描画されました．しかし，マイコプラズマ菌のGC skewも，シアノバクテリアやパイロコッカス菌同様に明確なシフトポイントが見えません．これらの生物にはGC skewは存在しないのでしょうか？GC skewのように正と負の値をとる連続した数字の切り替わりを見るには，累積プロットが有効であることが知られています．ウインドウ毎に個別の値をプロットするのではなく，次々に値を累積して足し合わせていくのです．このように，累積GC skewを計算するには-cumulative=>1オプションを指定します。先ほどと同様に，このオプションをつけて（マイコプラズマ菌ではウインドウ幅を1,000bpに変えて）累積GC skewを見てみましょう．
