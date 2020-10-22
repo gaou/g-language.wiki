@@ -43,7 +43,8 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>codon_usage</b>
 </html>  
-<br>
+
+**codon_usage**  
 
  ![extern_0001](https://user-images.githubusercontent.com/1005880/96804948-5ec4f180-144b-11eb-94e1-e76de0cbfc3f.png)![extern_0002](https://user-images.githubusercontent.com/1005880/96804952-62587880-144b-11eb-8ab2-4e69a9e10558.png)  
 
