@@ -53,10 +53,9 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
 
 ![extern_0005](https://user-images.githubusercontent.com/1005880/96804983-77350c00-144b-11eb-9955-f030d94111d0.png)![extern_0006](https://user-images.githubusercontent.com/1005880/96804993-7e5c1a00-144b-11eb-8a8a-1be5adcefe79.png)  
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**genome_map**
 
-<html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<b>genome_map</b>
-</html>
 
 
 実行すると，すぐに次々と結果が出力されてきます．文字列として出力される結果はText Outputウインドウに，それ以外の結果は個別のウインドウで表示されます．G-language GAEでは結果はできる限りグラフや表などにし，一目で結果を理解できるようにしているため，ほとんどの解析はグラフィカルな出力をします．これによりユーザは煩わしいデータの整理を最小限にとどめて研究や考察を進㒁ることができます．
