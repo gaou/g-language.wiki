@@ -42,7 +42,8 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
 
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>codon_usage</b>
-</html>
+</html>  
+
 
 ![extern_0001](https://user-images.githubusercontent.com/1005880/96804948-5ec4f180-144b-11eb-94e1-e76de0cbfc3f.png)![extern_0002](https://user-images.githubusercontent.com/1005880/96804952-62587880-144b-11eb-8ab2-4e69a9e10558.png)
 
@@ -50,7 +51,8 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
 <b>base_information_content</b>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>genomicskew</b>
-</html>
+</html>  
+
 
 ![extern_0003](https://user-images.githubusercontent.com/1005880/96804959-697f8680-144b-11eb-8521-e52daecc1c4b.png) ![extern_0004](https://user-images.githubusercontent.com/1005880/96804966-6be1e080-144b-11eb-9e9d-4a7e377182dd.png)
 
@@ -64,7 +66,8 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
 
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>genome_map</b>
-</html>
+</html>  
+
 
 実行すると，すぐに次々と結果が出力されてきます．文字列として出力される結果はText Outputウインドウに，それ以外の結果は個別のウインドウで表示されます．G-language GAEでは結果はできる限りグラフや表などにし，一目で結果を理解できるようにしているため，ほとんどの解析はグラフィカルな出力をします．これによりユーザは煩わしいデータの整理を最小限にとどめて研究や考察を進㒁ることができます．
 
