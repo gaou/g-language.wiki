@@ -33,18 +33,18 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
    knoppix@Knoppix:~$ glang
 ``
 
-{{dcbbbdfc_21q7cwhnhg.png|}}
+![dcbbbdfc_21q7cwhnhg](https://user-images.githubusercontent.com/1005880/96804928-5371c600-144b-11eb-9487-56eb5ab19691.png)
 
 
 すると，３つのウインドウ：解析の実行などを行うメインのウインドウであるG-language Manager，システムメッセージを表示するConsole，そして解析の詳細を調節するConfigurator，が起動します．起動した状態で，すでにG-language GAEにはバクテリア解析システムというソフトウェアと，解析対象としてのマイコプラズマ菌のゲノム，そして解析を行うためのパラメータなどがセットアップされています．まずはそのままG-language ManagerのExecuteボタンを押して，初期設定のままで解析を行ってみましょう．
 
-{{EXTERN_0000.png?200|}}
+![extern_0000](https://user-images.githubusercontent.com/1005880/96804935-58cf1080-144b-11eb-8c5b-1fb6804a4ff1.png)
 
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>codon_usage</b>
 </html>
 
-{{EXTERN_0001.png?200|}}{{EXTERN_0002.png?200|}}
+![extern_0001](https://user-images.githubusercontent.com/1005880/96804948-5ec4f180-144b-11eb-94e1-e76de0cbfc3f.png)![extern_0002](https://user-images.githubusercontent.com/1005880/96804952-62587880-144b-11eb-8ab2-4e69a9e10558.png)
 
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>base_information_content</b>
@@ -52,7 +52,7 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
 <b>genomicskew</b>
 </html>
 
-{{EXTERN_0003.png?200|}}{{EXTERN_0004.png?200|}}
+![extern_0003](https://user-images.githubusercontent.com/1005880/96804959-697f8680-144b-11eb-8521-e52daecc1c4b.png) ![extern_0004](https://user-images.githubusercontent.com/1005880/96804966-6be1e080-144b-11eb-9e9d-4a7e377182dd.png)
 
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>Text Output</b>
@@ -60,7 +60,7 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
 <b>view_cds</b>
 </html>
 
-{{EXTERN_0005.png?200|}}{{EXTERN_0006.png?200|}}
+![extern_0005](https://user-images.githubusercontent.com/1005880/96804983-77350c00-144b-11eb-9955-f030d94111d0.png)![extern_0006](https://user-images.githubusercontent.com/1005880/96804993-7e5c1a00-144b-11eb-8a8a-1be5adcefe79.png)
 
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <b>genome_map</b>
