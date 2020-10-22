@@ -68,7 +68,7 @@ G-language GAE全体では200以上の解析が実装されていますが，こ
 
 ### 2.1.1 G-language Manager 
 
-{{EXTERN_0007.png|}}
+![extern_0007](https://user-images.githubusercontent.com/1005880/96812346-1e6b7080-1457-11eb-8ab9-96aaf51d7c45.png)
 
 GUIのメインウインドウであるG-language Managerには，３つのボタンが用意されています．ConfigureボタンはConfiguratorウインドウを開き，Executeボタンは既に例で見たように，選択されている解析を実行します．Generateボタンは，選択されている解析を実行する代わりに，その内容をPerlのスクリプトとして出力します．出力されたPerlスクリプトを編集することで，より細かい設定を行ったり機能拡張を行うことができます．
 
@@ -91,7 +91,7 @@ GUIのメインウインドウであるG-language Managerには，３つのボ�
 
 ### 2.1.2 Configurator 
 
-{{EXTERN_0008.png|}}
+![extern_0008](https://user-images.githubusercontent.com/1005880/96812398-21fef780-1457-11eb-99f6-41c149266047.png)
 
 Configuratorでは解析に使うプログラムを選択し，それらの詳細なオプションを設定することができます．最上部の$gb部分に使用するデータベースのファイル名を指定し，左側にある解析プログラムのリストから，実際に使用するものを選びOn/Offボタンを押して使用／不使用を切り替えて行きます．On/Offボタンの右側の空白に数字を入力することで，解析を行う順序を定義することもできます．
 
@@ -125,7 +125,7 @@ Configuratorで，ゲノム中のGC含量の推移をプロットするgcwinの�
    操作方法は，十字キーで移動，スペースキーでミサイル発射（最大連続５発まで），シフトキーで全てを貫通する波動法
    発射（右のゲージで確認できるエネルギーを消費します），pキーでゲームの中断・再開ができます．敵を倒すとたまに
    落とす赤のカプセルで波動エネルギー充填，青いカプセルでライフ回復ができます．
-{{dcbbbdfc_22hg4smkd9.png?600|}}
+![dcbbbdfc_22hg4smkd9](https://user-images.githubusercontent.com/1005880/96812419-26c3ab80-1457-11eb-8ce0-05a6a8664e1e.png)
 
 
 ## 2.2 G-language シェル 
