@@ -462,30 +462,30 @@ GC skewという現象は，バクテリアのコンプリートゲノムが初�
 ![extern_0011](https://user-images.githubusercontent.com/1005880/96825706-baec3d80-146c-11eb-981a-b90498f114f6.png)
 
 
-<html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<b>大腸菌</b>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**大腸菌**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<b>枯草菌</b>
+**枯草菌**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<b>マイコプラズマ菌</b>
-</html>
+**マイコプラズマ菌**
+
 
 ![extern_0012](https://user-images.githubusercontent.com/1005880/96825712-bd4e9780-146c-11eb-8c00-c591d16eaa72.png)
 ![extern_0013](https://user-images.githubusercontent.com/1005880/96825718-c17ab500-146c-11eb-8682-8ed22916bb00.png)
 
-<html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<b>シアノバクテリア</b>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**シアノバクテリア**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<b>パイロコッカス菌</b>
-</html>
+**パイロコッカス菌**
+
 
 大腸菌と枯草菌では相対的にGが多い領域とCが多い領域が，非常に綺麗に分かれているのが見て取れます．逆に，シアノバクテリアとパイロコッカス菌ではそういった傾向は見えません．一方，マイコプラズマ菌のグラフはデータポイント数が他のものと比べてかなり少なくなっています．どうやらマイコプラズマ菌の58万bpというゲノム長に対し，10,000bpのウインドウは大きすぎたようです（他のゲノムは2.5Mbp~4.6Mbp）．オプションでウインドウサイズを1,000bpに縮小して再度グラフしてみましょう． 
 
-     
+```     
      G > gcskew($mgen, -window=>1000)
-     
+```     
 
-![extern_0014](https://user-images.githubusercontent.com/1005880/96825724-c475a580-146c-11eb-87ab-fa39b818ca84.png)
+![extern_0014](https://user-images.githubusercontent.com/1005880/96825724-c475a580-146c-11eb-87ab-fa39b818ca84.png)  
 
 
 
