@@ -54,6 +54,7 @@ G-language GAEには，基本的にはマウスのクリックのみで高度な
 </html>  
 
 
+
 ![extern_0003](https://user-images.githubusercontent.com/1005880/96804959-697f8680-144b-11eb-8521-e52daecc1c4b.png) ![extern_0004](https://user-images.githubusercontent.com/1005880/96804966-6be1e080-144b-11eb-9e9d-4a7e377182dd.png)
 
 <html>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
