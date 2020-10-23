@@ -6,7 +6,7 @@
 Double click on an entry to see its documentation.
 # Tutorials 
  
-Introduction to G-language GAE      | [English](https://github.com/gaou/g-language/wiki/introductiontog-languageenglish)  | [Japanese]https://github.com/gaou/g-language/wiki/introductiontog-languagejapanese |
+Introduction to G-language GAE      | [English](https://github.com/gaou/g-language/wiki/introductiontog-languageenglish)  | [Japanese](https://github.com/gaou/g-language/wiki/introductiontog-languagejapanese) |
 |:--------------------------------------|---------:|:--------:| 
 GCskew Basics	  | [English](http://link.g-language.org/wiki/tutorialgcskewenglish) | [Japanese](http://link.g-language.org/wiki/tutorialgcskewjapanese)  |
 GCskew Advanced	  | [English](http://link.g-language.org/wiki/gcskewanalysisenglish) | [Japanese](http://link.g-language.org/wiki/gcskewanalysisjapanese)  |
