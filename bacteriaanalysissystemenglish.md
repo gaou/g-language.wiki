@@ -164,6 +164,7 @@ This time we use [codon_usage](codon class),for example.
 ```
 
 * Follwing is standard output results
+
                  __/__/__/__/__/__/__/__/__/__/__/__/__/ 
      
                          G-language System 
@@ -198,11 +199,11 @@ This time we use [codon_usage](codon class),for example.
   $ gimp codon_table.gif 
 ```
 
-  *If you want to put analysis data into a file.
-  *change output option to [f].
-  *save the file
-  *run the BAS.
-  *output the file
+  *If you want to put analysis data into a file.  
+  *change output option to [f].  
+  *save the file  
+  *run the BAS.  
+  *output the file  
 
 ```
   $ cd mgen
