@@ -210,8 +210,10 @@ This time we use [codon_usage](codon class),for example.
 ```
   $ cd mgen
   $ emacs codon_usage.csv 
+```
 
 * Following is standard output results
+```
   /,taa,348,0.725 
   /,tag,132,0.275 
   A,gca,3759,0.386 
