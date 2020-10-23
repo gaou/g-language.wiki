@@ -129,7 +129,7 @@ This time we use [codon_usage](codon class),for example.
 
 
 
-^-output	|f	|(put analysis data into a file)	|
+|-output	|f	|(put analysis data into a file)	|
 |:--------------|:------|:--------------------------------------|
 | 	|g	|(output a graph analysis data)	|
 | 	|show	|(show all analysis data automatically)	|
@@ -158,6 +158,7 @@ This time we use [codon_usage](codon class),for example.
 1. save the file.
 
 2. run the BAS
+
 ```
           $./BAS 
 ```
@@ -191,11 +192,11 @@ This time we use [codon_usage](codon class),for example.
                                . 
                                . 
 
+```
 1. output the graph
   $ cd mgen/graph 
   $ gimp codon_table.gif 
-
-
+```
 
   *If you want to put analysis data into a file.
   *change output option to [f].
@@ -203,6 +204,7 @@ This time we use [codon_usage](codon class),for example.
   *run the BAS.
   *output the file
 
+```
   $ cd mgen
   $ emacs codon_usage.csv 
 
@@ -224,9 +226,9 @@ This time we use [codon_usage](codon class),for example.
       . 
       . 
       . 
+```
 
-
-====== Notes ======
+## Notes 
 
 
 There is difference between [Essential] and [option]. [option] has [-] before option name(ex. -CDSid ), but [Essential] hasn't. You must to put variable into [Essential], but [option] is not.
