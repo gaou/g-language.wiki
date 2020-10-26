@@ -7,11 +7,11 @@
 そこで作ったのがこのリングブックマークレットです。以下のリンクをブックマークに追加すると、あなたが見ているどのウェブページからでもリング状のメニューを呼び出し、瞬時にさまざまなツールで検索などを行うことができます。興味のある単語をハイライトしてブックマークレットを呼び出すと、どこか<del>聖剣伝説２（スクエア・エニックスのゲーム）</del>で聞いたこと・見たことのあるようなアニメーションと音と共にリング状のメニューが飛び出します。あとは好きなアイコンを選んで進んで行くだけで、ウェブをスマートに使いこなせます。
 
 
-<html>
+
 →→→→→<a href="
 javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=mashup';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();
 ">これをブックマーク！</a>←←←←←
-</html>
+
 
 
 ほとんどのブラウザでアニメーションは動きますが、Sound Effectを使うためにはHTML5対応ブラウザ（Safari 4, Firefox 3.5, Chromeなど）をお使いください。
