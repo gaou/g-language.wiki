@@ -6,9 +6,10 @@
 
 ## プリムの魔法 
 
-<html>
+
 <a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=2B876FC084C';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">これをブックマークしてプリムの魔法リングを呼び出す！</a>
-</html>
+
+<"javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=2B876FC084C';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">これをブックマークしてプリムの魔法リングを呼び出す！</a>
 
 
 | プリム			| 2B876FC084C |
