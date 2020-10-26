@@ -59,9 +59,9 @@ Let's take an example.
 ```
  
 We have 10 classes and 24 methods.
-
-   *CAI  
-     *cai  
+ 
+  *CAI  
+   *cai  
    *Codon  
      *codon_counter  
      *amino_counter  
