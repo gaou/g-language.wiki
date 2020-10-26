@@ -47,6 +47,7 @@ javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWi
   - **Amazon.co.jp**: 最近は本以外も充実しているAmazon。配送料も無料になりました。
 
 ##### 街の情報系 
+![hotpepper](https://user-images.githubusercontent.com/1005880/97134525-dcad3380-1790-11eb-8f65-235d1a017fdd.jpg)
 {{http://www.g-language.org/cube/icons/grunavi.png?57}}
 {{http://www.suntory.co.jp/enjoy/img/link_03.gif?57}}
 {{http://www.infoatmackers.jp/weblog/img/hotpepper.jpg?57}}
