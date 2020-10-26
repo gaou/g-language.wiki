@@ -10,13 +10,13 @@
 
 →→→→→<a href="
 javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=mashup';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();
-">これをブックマーク！</a>←←←←←
+">これをブックマーク！[これをブックマーク！](javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=mashup';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();)</a>←←←←←
 
 
 
 ほとんどのブラウザでアニメーションは動きますが、Sound Effectを使うためにはHTML5対応ブラウザ（Safari 4, Firefox 3.5, Chromeなど）をお使いください。
 
-{{http://www.g-language.org/cube/screen.png?600|}}
+
 ## 操作方法 
   * **リングメニューの起動**: ブックマークレットをブラウザのブックマークリスト（あるいばブックマークバー）から起動してください。ブラウジング中のウェブサイトでキーワードをハイライトしておけばそれが検索語として使えます。ハイライトがない場合、ブックマークレットが検索に使う単語を聞いてきます。Safariでは、ブックマークバーに登録したリンクにはCommand+数字のショートカットが使えて便利です。例えば、ブックマークバーの一番左の項目としてリングブックマークレットを登録しておくと、Command+1で起動できます。
   * **リングの回転**: マウスのスクロールホイール、キーボードの左右の矢印キー（←と→）でリングを回転します。iPadやiPhoneから利用する場合は、2本指でそのまま回転できます。
