@@ -66,4 +66,4 @@
 |:----------------|:-------------|
 
 アイコン素材：  
-    * http://wakayama.cool.ne.jp/egile/seiken2_3/index.html
+    *  http://wakayama.cool.ne.jp/egile/seiken2_3/index.html
