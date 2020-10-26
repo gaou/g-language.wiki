@@ -38,9 +38,10 @@
 <a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=67EB642AAA1';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">これをブックマークしてプリムの魔法リング（聖剣３バージョン）を呼び出す！</a>
 </html>
 
-^ プリムの魔法（聖剣３）^ 67EB642AAA1 ^
+| プリムの魔法（聖剣３）| 67EB642AAA1 |
+|:----------------|:-------------|
 
-===== アイテム =====
+## アイテム 
 
 
 <html>
@@ -48,16 +49,17 @@
 </html>
 
 | アイテム | 7C954DB1ED5 |
+|:----------------|:-------------|
 
 アイコン素材：
    * http://wakayama.cool.ne.jp/egile/seiken2_3/2_item.html
 
 
-===== レベル９武器 =====
+## レベル９武器 
 
-<html>
+
 <a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=4FC368CD0F3';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">これをブックマークして武器リングを呼び出す！</a>
-</html>
+
 
 ^ 武器 ^ 4FC368CD0F3 ^
 
