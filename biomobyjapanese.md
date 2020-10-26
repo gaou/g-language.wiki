@@ -1,6 +1,7 @@
 # Using BioMOBY Web Services from G-language GAE 
-
+```
   help -w
+```
 
 で他のドキュメントと同じように、ウェブサービスを検索できます。
 
