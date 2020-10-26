@@ -61,38 +61,38 @@ Let's take an example.
 We have 10 classes and 24 methods.  
  
 
-*CAI  
-  *cai  
-*Codon  
+   *CAI  
+     *cai  
+   *Codon  
      *codon_counter  
      *amino_counter  
      *codon_usage  
-*Consensus  
+   *Consensus  
      *base_counter  
      *base_information_content  
      *base_z_value  
      *base_entropy  
      *base_relative_entropy  
      *base_individual_information_matrix  
-*GCskew  
+   *GCskew  
      *view_cds  
      *find_ori_ter  
      *gcskew  
      *genomicskew  
      *cum_gcskew  
      *gcwin  
-*Free Energy  
+   *Free Energy  
      *foreach_RNAfold  
-*Markov  
+   *Markov  
      *over_lapping_finder  
-*Over Lapping Gene  
+   *Over Lapping Gene  
      *over_lapping_finder  
-*Pat Search  
+     *Pat Search  
      *palindrome  
-*Tandem Repeat  
+   *Tandem Repeat  
      *foreach_tandem  
      *graphical_LTR_search  
-*Util  
+   *Util  
      *seq2gif  
      *genome_map  
 
