@@ -62,8 +62,8 @@
 [これをブックマークして武器リングを呼び出す！](javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=4FC368CD0F3';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();)
 
 
-
-^ 武器 ^ 4FC368CD0F3 ^
+| 武器 | 4FC368CD0F3 |
+|:----------------|:-------------|
 
 アイコン素材：
     * http://wakayama.cool.ne.jp/egile/seiken2_3/index.html
