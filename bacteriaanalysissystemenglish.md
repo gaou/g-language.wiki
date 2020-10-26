@@ -238,7 +238,8 @@ This time we use [codon_usage](codon class),for example.
 
 
 There is difference between [Essential] and [option]. [option] has [-] before option name(ex. -CDSid ), but [Essential] hasn't. You must to put variable into [Essential], but [option] is not.
->codon_usage    Y 
+>codon_usage    Y  
+ 
 G-instance      gb1                                         ##  Essential  ## 
 -CDSid                                                       #  option  # 
 -output         f       #[f or g or show] default:"show"     #  option  # 
