@@ -35,9 +35,10 @@
 
 ## プリムの魔法（精霊アイコンが聖剣3バージョン） 
 
-<html>
-<a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=67EB642AAA1';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">これをブックマークしてプリムの魔法リング（聖剣３バージョン）を呼び出す！</a>
-</html>
+
+[これをブックマークしてプリムの魔法リング（聖剣３バージョン）を呼び出す！](javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=67EB642AAA1';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();)
+
+
 
 | プリムの魔法（聖剣３）| 67EB642AAA1 |
 |:----------------|:-------------|
