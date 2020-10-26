@@ -77,6 +77,6 @@ MIT Licenseによる提供です。
 
 また、リングコマンドのアイディアは、スクエアエニックス(株）のゲーム、聖剣伝説２にインスパイアされています。
 
-基本となるJavascriptの実装は [[http://nyatla.jp/ws/nr/|NavigationRing]]に基づいています.
+基本となるJavascriptの実装は [NavigationRing](http://nyatla.jp/ws/nr/)に基づいています.
 
-Sound Effectは [[http://hp.vector.co.jp/authors/VA030448/|SKLaunch]] のデータを使わせていただいています。.
+Sound Effectは [SKLaunch](http://hp.vector.co.jp/authors/VA030448/) のデータを使わせていただいています。.
