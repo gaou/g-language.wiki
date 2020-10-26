@@ -2,7 +2,9 @@
 
 You can search for web services by 
 
+```
   help -w
+```
 
 in G-language Shell, just like searching for other documentations.
 
