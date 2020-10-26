@@ -61,7 +61,7 @@ Let's take an example.
 We have 10 classes and 24 methods.  
  
 
-  *CAI  
+*CAI  
    *cai  
   *Codon  
      *codon_counter  
