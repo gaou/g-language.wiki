@@ -46,9 +46,8 @@
 ## アイテム 
 
 
-<html>
-<a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=7C954DB1ED5';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">これをブックマークしてアイテムリングを呼び出す！</a>
-</html>
+[これをブックマークしてアイテムリングを呼び出す！](javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=7C954DB1ED5';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();)
+
 
 | アイテム | 7C954DB1ED5 |
 |:----------------|:-------------|
@@ -60,7 +59,8 @@
 ## レベル９武器 
 
 
-<a href="javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=4FC368CD0F3';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();">これをブックマークして武器リングを呼び出す！</a>
+[これをブックマークして武器リングを呼び出す！](javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=4FC368CD0F3';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();)
+
 
 
 ^ 武器 ^ 4FC368CD0F3 ^
