@@ -63,11 +63,11 @@ We have 10 classes and 24 methods.
 
   *CAI  
    *cai  
-   *Codon  
+  *Codon  
      *codon_counter  
      *amino_counter  
      *codon_usage  
-   *Consensus  
+  *Consensus  
      *base_counter  
      *base_information_content  
      *base_z_value  
