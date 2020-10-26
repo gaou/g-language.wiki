@@ -65,5 +65,5 @@
 | 武器 | 4FC368CD0F3 |
 |:----------------|:-------------|
 
-アイコン素材：
+アイコン素材：  
     * http://wakayama.cool.ne.jp/egile/seiken2_3/index.html
