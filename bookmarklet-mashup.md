@@ -7,6 +7,7 @@
 そこで作ったのがこのリングブックマークレットです。以下のリンクをブックマークに追加すると、あなたが見ているどのウェブページからでもリング状のメニューを呼び出し、瞬時にさまざまなツールで検索などを行うことができます。興味のある単語をハイライトしてブックマークレットを呼び出すと、どこか<del>聖剣伝説２（スクエア・エニックスのゲーム）</del>で聞いたこと・見たことのあるようなアニメーションと音と共にリング状のメニューが飛び出します。あとは好きなアイコンを選んで進んで行くだけで、ウェブをスマートに使いこなせます。
 
 
+
 →→→→→<a href="
 javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWindow=0&useAudio=1&id=mashup';if(!url.match(/\?/))url+='?t='+(new%20Date()).getTime();var%20d=document;var%20e=d.createElement('script');e.charset='UTF-8';e.src=url;d.getElementsByTagName('head')[0].appendChild(e);})();
 ">これをブックマーク！</a>←←←←←
@@ -59,10 +60,7 @@ javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWi
   - **じゃらん**: 「箱根」などの温泉地名で検索してのんびりした週末をプラン！（温泉APIなので温泉地限定です）
 
 ##### その他 
-{{http://www.g-language.org/cube/icons/yahoo.png?57}}
-{{http://www.g-language.org/cube/icons/kazuyo.png?57}}
-{{http://www.g-language.org/cube/icons/sagool.png?57}}
-{{http://www.g-language.org/cube/icons/r25.png?57}}
+
   - **Yahooカテゴリ**:  Yahooカテゴリをキーワード検索できます。
   - **勝間和代Tweet**: 勝間さんのTweetをキーワード検索できます。勝間さんは「ブログ」や「Twitter」に関して何を思っていらっしゃるでしょうか。
   - **SAGOOL**: WebとVideoから面白いネタを探しましょう。
