@@ -1,19 +1,19 @@
-====== A Web Server for Zoomable Chaos Game Represenations ======
-===== Publication =====
+# A Web Server for Zoomable Chaos Game Represenations 
+#3 Publication 
 This software is described in the following manuscript: 
 [[http://www.scfbm.org/content/4/1/6|Arakawa K, Oshita K, Tomita M, "A web server for interactive and zoomable Chaos Game Representation images", Source Code for Biology and Medicine, 2009, 4:6.]]
 
-===== Browser Compatibility =====
+## Browser Compatibility 
 __**Internet Explorer is NOT supported for Google Map view. Please use Safari or Firefox. **__
-===== Quick Demo =====
-  * [[http://ws.g-language.org/db/cgr/NC_000913/|Escherichia coli K12 genome]]
-  * [[http://ws.g-language.org/db/cgr/NC_000964/|Bacillus subtillis genome]]
-  * [[http://ws.g-language.org/db/cgr/NC_005070/|Synechococcus sp. genome]]
-  * [[http://ws.g-language.org/db/cgr/NC_003413/|Pyrococcus furiosus genome]]
-  * [[http://ws.g-language.org/db/cgr/NC_000908/|Mycoplasma genitalium genome]]
-  * [[http://ws.g-language.org/db/cgr/NC_001133/|Saccharomyces cerevisiae chromosome I]]
-  * [[http://ws.g-language.org/db/cgr/NT_033778/|Drosophila melanogaster chromosome 2R]]
-  * [[http://ws.g-language.org/db/cgr/NT_011512/|Homo sapiens chromosome 21]]
+## Quick Demo 
+  * [Escherichia coli K12 genome](http://ws.g-language.org/db/cgr/NC_000913/)
+  * [Bacillus subtillis genome](http://ws.g-language.org/db/cgr/NC_000964/)
+  * [Synechococcus sp. genome](http://ws.g-language.org/db/cgr/NC_005070/)
+  * [Pyrococcus furiosus genome](http://ws.g-language.org/db/cgr/NC_003413/)
+  * [Mycoplasma genitalium genome](http://ws.g-language.org/db/cgr/NC_000908/)
+  * [Saccharomyces cerevisiae chromosome I](http://ws.g-language.org/db/cgr/NC_001133/)
+  * [Drosophila melanogaster chromosome 2R](Drosophila melanogaster chromosome 2R)
+  * [Homo sapiens chromosome 21](http://ws.g-language.org/db/cgr/NT_011512/)
 
 
 ===== Overview =====
