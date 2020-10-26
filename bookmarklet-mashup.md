@@ -26,11 +26,6 @@ javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWi
 ## リングの内容 
 ##### キーワード検索系 
 
-{{http://www.g-language.org/cube/icons/google.png?57}}
-{{http://www.g-language.org/cube/icons/youtube.png?57}}
-{{http://www.g-language.org/cube/icons/wikipedia.png?57}}
-{{http://www.g-language.org/cube/icons/eijiro.png?57}} 
-{{http://www.g-language.org/cube/icons/cookpad.png?57}} 
 
   - **Google**: 言わずと知れたGoogle検索。なんでもGoogle先生に聞きましょう。
   - **YouTube**: 言わずと知れた動画サイト。話題の動画をチェック！
@@ -40,19 +35,14 @@ javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWi
 
 ##### ショッピング系 
 
-{{http://www.g-language.org/cube/icons/rakuten.png?57}}
-{{http://www.g-language.org/cube/icons/amazon.png?57}}
+
 
   - **楽天市場**: どんなものでもまずは楽天で最安値をチェック！
   - **Amazon.co.jp**: 最近は本以外も充実しているAmazon。配送料も無料になりました。
 
 ##### 街の情報系 
 ![hotpepper](https://user-images.githubusercontent.com/1005880/97134525-dcad3380-1790-11eb-8f65-235d1a017fdd.jpg)
-{{http://www.g-language.org/cube/icons/grunavi.png?57}}
-{{http://www.suntory.co.jp/enjoy/img/link_03.gif?57}}
-{{http://www.infoatmackers.jp/weblog/img/hotpepper.jpg?57}}
-{{http://www.g-language.org/cube/icons/eruca.png?57}}
-{{http://www.g-language.org/cube/icons/jalan.png?57}}
+
 
   - **ぐるなび**: 例えば「新宿」で検索して、"300m以内"を選べば、週末の飲み会幹事もバッチリ！
   - **BAR-NAVI**: 「六本木」で検索して、"100m以内"で出来る男のデートを演出？！
