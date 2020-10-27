@@ -19,7 +19,8 @@ Please download this file and save as "~/.embossrc" on your home directory.
   ]
 ```
 
-==== GENBANK(nucleotide) ====
+### GENBANK(nucleotide) 
+```
   DB genbankn [
     type: N 
     format: genbank
@@ -29,7 +30,7 @@ Please download this file and save as "~/.embossrc" on your home directory.
     comment: "The NIH genetic sequence database, an annotated collection of all publicly 
               available DNA sequences."
   ]
-
+```
 ### RefSeq(nucleotide) 
 ```
   DB refseqn [
