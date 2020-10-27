@@ -181,10 +181,10 @@ See the [G-language System tutorial](http://link.g-language.org/wiki/introductio
 
 ### API Documentations 
 
-* ["kmer_table" function documentation](https://rest.g-language.org/help/kmer_table)
-* ["cgr" function documentation](https://rest.g-language.org/help/cgr)
-* ["load" function documentation](https://rest.g-language.org/help/load)  
+ * ["kmer_table" function documentation](https://rest.g-language.org/help/kmer_table)
+ * ["cgr" function documentation](https://rest.g-language.org/help/cgr)
+ * ["load" function documentation](https://rest.g-language.org/help/load)  
 
 
 
-  * [G-language REST API documentations](http://link.g-language.org/wiki/rest)
+ * [G-language REST API documentations](http://link.g-language.org/wiki/rest)
