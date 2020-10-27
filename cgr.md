@@ -84,19 +84,19 @@ Click on the images to enlarge.
 |***Pyrococcus furiosus*** |
 |![pyro](https://user-images.githubusercontent.com/1005880/97259993-61668300-185f-11eb-9379-f314e0579d38.png)|
 
-===== Usage =====
-==== Web Service (Generation of images) ====
+## Usage 
+### Web Service (Generation of images) 
 
 Basically, our web service can be accessed by specifying the URL according to a certain syntax.
 
 **Syntax:**
-<code>
+```
 http://rest.g-language.org/[genome]/[method]/
-</code>
+```
 
 Here the **[genome]** is a RefSeq accession number (see [[http://rest.g-language.org/organism_list/|here]] for listing), and **[method]** is either **cgr** (for Chaos Game Representation) or **kmer_table** (for k-mer table).
 
-For example, for //Mycoplasma genitalium// genome (RefSeq: NC_000908),
+For example, for **Mycoplasma genitalium// genome (RefSeq: NC_000908),
   * [[http://rest.g-language.org/NC_000908/cgr/]]
   * [[http://rest.g-language.org/NC_000908/kmer_table/]]
 
@@ -126,7 +126,7 @@ For example,
   * [[http://rest.g-language.org/NC_000908/kmer_table/k=3]] (table of tri-nucleotides)
   * [[http://rest.g-language.org/NC_000908/kmer_table/k=2]] (table of di-nucleotides)
 
-==== Web Service (Google Maps) ====
+### Web Service (Google Maps) 
 
 For generation of zoomable Google Maps, simply add **output=gmap** option to the above URLs.
   * [[http://rest.g-language.org/NC_000908/cgr/output=gmap/]]
@@ -136,54 +136,54 @@ For generation of zoomable Google Maps, simply add **output=gmap** option to the
 
 Since this feature requires a lot of computational power, web service is limited to the generation of 5 zoom levels. For larger zoom level, use the Perl API. 
 
-==== Perl API ====
+### Perl API 
 
 For usage through Perl API, firstly download and install G-language Genome Analysis Environment v.1.8.9 or above following the instructions in:
 http://www.g-language.org/wiki/software
 
 Then, create the following script:
-<code perl>
+```
 use G;
 $genome = load("FastaFile.fasta");
 cgr($genome);
 kmer_table($genome);
-</code>
+```
 
 The **load** function can take most common sequence formats, such as GenBank and EMBL.
 See the [[http://rest.g-language.org/help/load|API documentation for "load"]] for more details.
 
 In order to change the parameters, such as the length of oligomers for **kmer_table** (-k option), generation of Google Map (-gmap=>1 option), or changing the image width for **cgr** (-width option), simply add these options and values to the function call, as follows:
 
-<code perl>
+```
 use G;
 $genome = load("genbank.gbk");
 cgr($genome, -width=>512, -gmap=>1);
 kmer_table($genome, -k=>8, -gmap=>1);
-</code>
+```
 
 See the API documentation for further details about the optional parameters.
 
 
-==== G-language Shell ====
+### G-language Shell 
 
 For usage through G-language Shell, firstly download and install G-language Genome Analysis Environment v.1.8.9 or above following the instructions in:
 http://www.g-language.org/wiki/software
 
 Then, start the G-language Shell by typing **G** in your UNIX shell:
 
-<code>
+```
 unix % G
-</code>
+```
 
 Follow the instructions of the above Perl API once you enter the G-language Shell. 
 
 See the [[introductiontog-languageenglish#g-language_shell|G-language System tutorial]] for more details about the G-language Shell.
 
-==== API Documentations ====
+### API Documentations 
 
-  * [[http://rest.g-language.org/help/kmer_table|"kmer_table" function documentation]]
-  * [[http://rest.g-language.org/help/cgr|"cgr" function documentation]]
-  * [[http://rest.g-language.org/help/load|"load" function documentation]]
+  * ["kmer_table" function documentation](https://rest.g-language.org/help/kmer_table)
+  * ["cgr" function documentation](https://rest.g-language.org/help/cgr)
+  * ["load" function documentation](https://rest.g-language.org/help/load)
 
 
   * [[rest|G-language REST API documentations]]
