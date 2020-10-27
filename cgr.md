@@ -106,7 +106,7 @@ You can simply change the genome ID for other species. For example, for //Carson
 
 In this way, all maps are generated on the fly, and is always up-to-date. Moreover, other web-pages or web-database sites can utilize our service to add CGR and k-mer table to their website, by simply referring to our URL.
 
-To use with your own sequence data (i.e. those not included in [[http://rest.g-language.org/organism_list/|our list of genomes]], access the following URL and upload.
+To use with your own sequence data (i.e. those not included in [our list of genomes](https://rest.g-language.org/organism_list/), access the following URL and upload.
 
   * [[http://rest.g-language.org/upload/]]
 
