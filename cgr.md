@@ -5,7 +5,7 @@ This software is described in the following manuscript:
 [Arakawa K, Oshita K, Tomita M, "A web server for interactive and zoomable Chaos Game Representation images", Source Code for Biology and Medicine, 2009, 4:6.](https://scfbm.biomedcentral.com/articles/10.1186/1751-0473-4-6)
 
 ## Browser Compatibility 
-*Internet Explorer is NOT supported for Google Map view. Please use Safari or Firefox.*
+**Internet Explorer is NOT supported for Google Map view. Please use Safari or Firefox.**
 ## Quick Demo 
   * [Escherichia coli K12 genome](http://ws.g-language.org/db/cgr/NC_000913/)
   * [Bacillus subtillis genome](http://ws.g-language.org/db/cgr/NC_000964/)
