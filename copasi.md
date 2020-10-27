@@ -44,7 +44,7 @@ http://rest.g-language.org/copasi/simulate/[ID]/
 ##### example 
   * http://rest.g-language.org/copasi/simulate/5A0ECD/start=0/steps=20/
 
-### Metabolic Control Analysis ====
+### Metabolic Control Analysis 
 ##### syntax 
 ```
 http://rest.g-language.org/copasi/mca/[ID]/
