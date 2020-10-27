@@ -150,7 +150,7 @@ kmer_table($genome);
 ```
 
 The **load** function can take most common sequence formats, such as GenBank and EMBL.
-See the [[http://rest.g-language.org/help/load|API documentation for "load"]] for more details.
+See the [API documentation for "load"](https://rest.g-language.org/help/load)
 
 In order to change the parameters, such as the length of oligomers for **kmer_table** (-k option), generation of Google Map (-gmap=>1 option), or changing the image width for **cgr** (-width option), simply add these options and values to the function call, as follows:
 
