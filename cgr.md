@@ -79,7 +79,7 @@ Click on the images to enlarge.
 |***Escherichia coli***|***Bacillus subtilis***|
 |----------------------|-----------------------|
 |![ecoli](https://user-images.githubusercontent.com/1005880/97259907-31b77b00-185f-11eb-9906-05adb8653334.png) | ![bsub](https://user-images.githubusercontent.com/1005880/97259919-37ad5c00-185f-11eb-9c27-e874a5ca32d5.png) |
-|***Mycoplasma genitalium***|***Synechococcus sp.***||
+|***Mycoplasma genitalium***|***Synechococcus sp.***|
 |![mgen](https://user-images.githubusercontent.com/1005880/97259960-51e73a00-185f-11eb-9aa8-62e3db419b1c.png) | ![cyano](https://user-images.githubusercontent.com/1005880/97259975-57dd1b00-185f-11eb-8b87-bc8f176f905b.png)|
 |***Pyrococcus furiosus*** |
 |![pyro](https://user-images.githubusercontent.com/1005880/97259993-61668300-185f-11eb-9379-f314e0579d38.png)|
