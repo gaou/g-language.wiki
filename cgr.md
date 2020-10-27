@@ -76,7 +76,7 @@ You can use "N" to represent wild card nucleotide. Therefore, searching for "NCG
 
 Click on the images to enlarge.
 
-|***Escherichia coli***｜***Bacillus subtilis*** |
+|***Escherichia coli***｜***Bacillus subtilis***|
 |----------------------|------------------------|
 |![ecoli](https://user-images.githubusercontent.com/1005880/97259907-31b77b00-185f-11eb-9906-05adb8653334.png) | ![bsub](https://user-images.githubusercontent.com/1005880/97259919-37ad5c00-185f-11eb-9c27-e874a5ca32d5.png) |
 |***Mycoplasma genitalium***|***Synechococcus sp.*** |
