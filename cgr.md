@@ -1,7 +1,8 @@
 # A Web Server for Zoomable Chaos Game Represenations 
-#3 Publication 
+## Publication  
+ 
 This software is described in the following manuscript: 
-[[http://www.scfbm.org/content/4/1/6|Arakawa K, Oshita K, Tomita M, "A web server for interactive and zoomable Chaos Game Representation images", Source Code for Biology and Medicine, 2009, 4:6.]]
+[Arakawa K, Oshita K, Tomita M, "A web server for interactive and zoomable Chaos Game Representation images", Source Code for Biology and Medicine, 2009, 4:6.](https://scfbm.biomedcentral.com/articles/10.1186/1751-0473-4-6)
 
 ## Browser Compatibility 
 __**Internet Explorer is NOT supported for Google Map view. Please use Safari or Firefox. **__
