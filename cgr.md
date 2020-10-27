@@ -13,7 +13,7 @@ This software is described in the following manuscript:
   * [Pyrococcus furiosus genome](http://ws.g-language.org/db/cgr/NC_003413/)
   * [Mycoplasma genitalium genome](http://ws.g-language.org/db/cgr/NC_000908/)
   * [Saccharomyces cerevisiae chromosome I](http://ws.g-language.org/db/cgr/NC_001133/)
-  * [Drosophila melanogaster chromosome 2R](Drosophila melanogaster chromosome 2R)
+  * [Drosophila melanogaster chromosome 2R](http://ws.g-language.org/db/cgr/NT_033778/)
   * [Homo sapiens chromosome 21](http://ws.g-language.org/db/cgr/NT_011512/)
 
 
