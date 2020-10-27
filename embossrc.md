@@ -1,7 +1,7 @@
 # Database definition for EMBOSS 
 
 ## Download all definitions (embossrc file) 
-"embossrc" file including all databases definitions is available from [[http://soap.g-language.org/kbws/embossrc|here]].
+"embossrc" file including all databases definitions is available from [here](http://soap.g-language.org/kbws/embossrc).
 
 Please download this file and save as "~/.embossrc" on your home directory.
 
