@@ -94,7 +94,7 @@ Basically, our web service can be accessed by specifying the URL according to a 
 http://rest.g-language.org/[genome]/[method]/
 ```
 
-Here the **[genome]** is a RefSeq accession number (see [[http://rest.g-language.org/organism_list/|here]] for listing), and **[method]** is either **cgr** (for Chaos Game Representation) or **kmer_table** (for k-mer table).
+Here the **[genome]** is a RefSeq accession number (see [here](https://rest.g-language.org/organism_list/) for listing), and **[method]** is either **cgr** (for Chaos Game Representation) or **kmer_table** (for k-mer table).
 
 For example, for **Mycoplasma genitalium// genome (RefSeq: NC_000908),
   * [[http://rest.g-language.org/NC_000908/cgr/]]
