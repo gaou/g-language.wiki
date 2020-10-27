@@ -183,7 +183,8 @@ See the [[introductiontog-languageenglish#g-language_shell|G-language System tut
 
   * ["kmer_table" function documentation](https://rest.g-language.org/help/kmer_table)
   * ["cgr" function documentation](https://rest.g-language.org/help/cgr)
-  * ["load" function documentation](https://rest.g-language.org/help/load)
+  * ["load" function documentation](https://rest.g-language.org/help/load)  
+
 
 
   * [G-language REST API documentations](http://link.g-language.org/wiki/rest)
