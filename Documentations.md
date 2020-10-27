@@ -90,7 +90,7 @@ v2roadmap	| [Japanese](http://link.g-language.org/wiki/v2roadmap) |
 | Visualizing Complex Omics Information | [Japanese](http://link.g-language.org/wiki/bioforumeurope2) | [English](http://www.g-language.org/data/gaou/doc/BIOforumEurope-2008.pdf)|
 
 # Old versions 
-  * [[Old Page](http://www.g-language.org/documentation.html)]
+  * [Old Page](http://www.g-language.org/documentation.html)
 
 
 
