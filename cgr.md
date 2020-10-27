@@ -186,4 +186,4 @@ See the [[introductiontog-languageenglish#g-language_shell|G-language System tut
   * ["load" function documentation](https://rest.g-language.org/help/load)
 
 
-  * [[rest|G-language REST API documentations]]
+  * [G-language REST API documentations](http://link.g-language.org/wiki/rest)
