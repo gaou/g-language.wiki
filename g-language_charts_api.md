@@ -1,6 +1,6 @@
-====== G-language Charts API ======
+# G-language Charts API 
 
-===== Overview =====
+## Overview 
 G-language Charts API is a RESTful web service for creating charts by accessing a simple URL. The charts are generated via R programming language through a CGI accessible with both GET and POST requests. Some examples are shown below:
 
   * [[http://rest.g-language.org/chart?chd=1,2,3,4%7c1,3,2,4%7c1,2,3,4%7c 2,1,4,3&chs=640x480&cht=lxy]]
@@ -15,7 +15,7 @@ The URL should be specified in the following format:
 
 which is basically identical to the deprecated Google Charts API.
 
-===== Making a Chart =====
+## Making a Chart 
 A chart can be made by accessing a URL created manually.
 
 Here are some instructions for creating a chart:
@@ -27,10 +27,11 @@ Here are some instructions for creating a chart:
   - **Build you URL string**, according to the format above. The base URL for the API is http://rest.g-language.org/chart, followed with the parameters of your choice. Be sure to sanitize all HTML metacharacters in the URL when embedding into an HTML file.
   - **Get your chart image**, by accessing the URL with a GET request via web browser, or by embedding the image into HTML using <img> tags. If the URL is too long, send a POST request instead.
 
-====== Parameters ======
+# Parameters 
 Here is a list of parameters available for styling your chart. Mandatory parameters have a star (*) by the name. More detailed information are provided below.
 
-^ Parameter        ^ Description     ^ Chart Types ^
+| Parameter        | Description     | Chart Types |
+|:-----------------|:------------|:------------|
 | [[#cht|cht*]]    | Chart Type      | All charts  |
 | [[#chd|chd*]]    | Chart Data      | All charts  |
 | [[#chs|chs*]]    | Chart Size      | All charts  |
@@ -43,9 +44,10 @@ Here is a list of parameters available for styling your chart. Mandatory paramet
 | [[#chdl|chdl]]   | Chart Legend    | All charts  |
 | [[#chdl|chdlp]]  | Legend Position | All charts  |
 
-===== cht* =====
+## cht* 
 The type of chart to draw is specified by the "cht" parameter. A table of chart types and an example for each chart are shown in the [[g-language_charts_api#chart_gallery|Chart Gallery]] below. A quick list is as follows.
-^ Chart Type                 ^ Value ^
+| Chart Type                 | Value |
+|:-----------------|:------------|
 | Line Chart                 | lc    |
 | Line Chart (With x values) | lxy   |
 | Pie Chart                  | p     |
@@ -58,25 +60,26 @@ The type of chart to draw is specified by the "cht" parameter. A table of chart 
   ex.
   cht=lxy
 
-===== chd* =====
+## chd* 
 The data used for creating a chart is specified by the "chd" paramter. Data is to be passed as series of values, where series are separated with "|" characters and values are separated with "," characters. R format is supported otherwise.
 
   ex.
   chd=1,2,3,4,5|1,5,2,4,3
   chd=rnorm(50)
 
-===== chs* =====
+## chs* 
 The size of the output chart is specified by the "chs" parameter. Data is to be passed in the format of *width*x*height*. When the output file format specified is a PDF, pixels are converted to inches, assuming the usage of 72 dpi.
 
   ex.
   chs=640x480
 
-===== chfmt =====
+## chfmt 
 The output image format of the chart is specified by the "chfmt" parameter. A list of available formats is as follows.
 
 Default is png.
 
-^ Format     ^ Value      ^
+| Format     | Value      |
+|:-----------|:-----------|
 | PNG        | png        |
 | PDF        | pdf        |
 | JPEG       | jpeg       |
@@ -85,19 +88,19 @@ Default is png.
   ex.
   chfmt=png
 
-===== chtt =====
+## chtt 
 The title of a chart is specified by the "chtt" parameter. This may be any string value.
 
   ex.
   chtt=Sample Chart
 
-===== chxt =====
+## chxt 
 The labels of the axes are specified by the "chxt" parameter. This may be any string value separated with a "," character. The option is valid for charts with x and y axes.
 
   ex.
   chxt=foo,bar
 
-===== chco =====
+## chco 
 The colors of the charts are specified by the "chco" parameter. There are two ways of passing values, which are either by using 6 digit hexadecimal values split by "," characters for each series, or the R way. The R native and RColorBrewer color libraries are available for use, and can be specified in the query. An easy way of using nice mat colors for the charts is by using the keyword "mat".
 
   ex.
@@ -105,7 +108,7 @@ The colors of the charts are specified by the "chco" parameter. There are two wa
   chco=mat
   chco=1,4
 
-===== chls =====
+## chls 
 The line style of the charts are specified by the "chls" parameter. Below is a list of types available.
 
 ^ Style                        ^ Value ^
