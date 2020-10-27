@@ -34,7 +34,9 @@ http://rest.g-language.org/ecell/run/[ID]/
 ```
 
 Another ID is returned to view the results at the following URL:
-  * http://rest.g-language.org/ecell/data/[Session ID]/
+  * http://rest.g-language.org/ecell/data/[Session ID]/  
+
+
 This folder contains models in the original format submitted to the service, model in EML format, and the time-series in ECD format as well as graphs in PNG format.
 
 ##### options 
