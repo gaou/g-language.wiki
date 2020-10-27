@@ -96,7 +96,8 @@ Please download this file and save as "~/.embossrc" on your home directory.
               with accurate, consistent and rich annotation."
   ]
 ```
-==== RefSeq(protein) ====
+### RefSeq(protein) 
+```
   DB refseqp [ 
     type: P 
     format: genbank
