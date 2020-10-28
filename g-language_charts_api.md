@@ -24,7 +24,7 @@ Here are some instructions for creating a chart:
 
   - **Select a chart type** available, which can be seen from our [ Chart Gallery](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chart_gallery). The chart type is specified by the [chd](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chd). 
   - **Prepare your chart data** for drawing your chart. The data is specified by the[chd](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chd) parameter. Separate each series of values with "|" characters and each value with "," characters. Be careful as URL length is limited when accessing with a GET request, and if more length is needed try with a POST request.
-  - **Specify the chart size**. The size is specified by the [chs](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chs) parameter, passed as //number// x //number//. For PDF, values are converted to inch assuming 72 dpi.
+  - **Specify the chart size**. The size is specified by the [chs](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chs) parameter, passed as *number* x *number*. For PDF, values are converted to inch assuming 72 dpi.
   - **Pass additional parameters**. The parameters available for each chart are listed in the [parameter]() documentation page.
   - **Build you URL string**, according to the format above. The base URL for the API is http://rest.g-language.org/chart, followed with the parameters of your choice. Be sure to sanitize all HTML metacharacters in the URL when embedding into an HTML file.
   - **Get your chart image**, by accessing the URL with a GET request via web browser, or by embedding the image into HTML using <img> tags. If the URL is too long, send a POST request instead.
