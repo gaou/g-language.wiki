@@ -10,8 +10,10 @@ G-language Charts API is a RESTful web service for creating charts by accessing 
 
 The URL should be specified in the following format:
 
+```
   http://rest.g-language.org/chart?cht=<chart_type>&chd=<chart_data>
   &chs=<chart_size>&…additional_parameters…
+```
 
 which is basically identical to the deprecated Google Charts API.
 
