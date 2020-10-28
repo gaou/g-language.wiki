@@ -47,7 +47,7 @@ Here is a list of parameters available for styling your chart. Mandatory paramet
 | [chdlp](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chdl)  | Legend Position | All charts  |
 
 ## cht* 
-The type of chart to draw is specified by the "cht" parameter. A table of chart types and an example for each chart are shown in the [[g-language_charts_api#chart_gallery|Chart Gallery]] below. A quick list is as follows.
+The type of chart to draw is specified by the "cht" parameter. A table of chart types and an example for each chart are shown in the [Chart Gallery](https://github.com/gaou/g-language/wiki/g-language_charts_api#chart_gallery) below. A quick list is as follows.
 | Chart Type                 | Value |
 |:-----------------|:------------|
 | Line Chart                 | lc    |
