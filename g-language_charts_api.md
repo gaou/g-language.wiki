@@ -34,17 +34,17 @@ Here is a list of parameters available for styling your chart. Mandatory paramet
 
 | Parameter        | Description     | Chart Types |
 |:-----------------|:------------|:------------|
-| [[#cht|cht*]]    | Chart Type      | All charts  |
-| [[#chd|chd*]]    | Chart Data      | All charts  |
-| [[#chs|chs*]]    | Chart Size      | All charts  |
-| [[#chfmt|chfmt]] | Image Format    | All charts  |
-| [[#chtt|chtt]]   | Chart Title     | All charts  |
-| [[#chxt|chxt]]   | Axes Labels     | All charts with X and Y axes |
-| [[#chco|chco]]   | Chart Colors    | All charts  |
-| [[#chls|chls]]   | Line Styles     | Line chart  |
-| [[#chlt|chlt]]   | Line Types      | Line chart  |
-| [[#chdl|chdl]]   | Chart Legend    | All charts  |
-| [[#chdl|chdlp]]  | Legend Position | All charts  |
+| [cht*](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#cht)    | Chart Type      | All charts  |
+| [chd*](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chd)    | Chart Data      | All charts  |
+| [chs*] (https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chs)   | Chart Size      | All charts  |
+| [chfmt](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chfmt) | Image Format    | All charts  |
+| [chtt](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chtt)   | Chart Title     | All charts  |
+| [chxt](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chxt)   | Axes Labels     | All charts with X and Y axes |
+| [chco](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chco)   | Chart Colors    | All charts  |
+| [chls](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chls)   | Line Styles     | Line chart  |
+| [chlt](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chlt)   | Line Types      | Line chart  |
+| [chdl](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chdl)   | Chart Legend    | All charts  |
+| [chdlp](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chdl)  | Legend Position | All charts  |
 
 ## cht* 
 The type of chart to draw is specified by the "cht" parameter. A table of chart types and an example for each chart are shown in the [[g-language_charts_api#chart_gallery|Chart Gallery]] below. A quick list is as follows.
