@@ -22,7 +22,7 @@ A chart can be made by accessing a URL created manually.
 
 Here are some instructions for creating a chart:
 
-  - **Select a chart type** available, which can be seen from our [ Chart Gallery](https://github.com/gaou/g-language/wiki/g-language_charts_api). The chart type is specified by the [[#cht|cht]] parameter. 
+  - **Select a chart type** available, which can be seen from our [ Chart Gallery](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chart_gallery). The chart type is specified by the [chd](https://github.com/gaou/g-language/wiki/g-language_charts_api). 
   - **Prepare your chart data** for drawing your chart. The data is specified by the [[#chd|chd]] parameter. Separate each series of values with "|" characters and each value with "," characters. Be careful as URL length is limited when accessing with a GET request, and if more length is needed try with a POST request.
   - **Specify the chart size**. The size is specified by the [[#chs|chs]] parameter, passed as //number// x //number//. For PDF, values are converted to inch assuming 72 dpi.
   - **Pass additional parameters**. The parameters available for each chart are listed in the [parameter]() documentation page.
