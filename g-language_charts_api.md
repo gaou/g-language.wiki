@@ -36,7 +36,7 @@ Here is a list of parameters available for styling your chart. Mandatory paramet
 |:-----------------|:------------|:------------|
 | [cht*](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#cht)    | Chart Type      | All charts  |
 | [chd*](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chd)    | Chart Data      | All charts  |
-| [chs*] (https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chs)   | Chart Size      | All charts  |
+| [chs*](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chs)   | Chart Size      | All charts  |
 | [chfmt](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chfmt) | Image Format    | All charts  |
 | [chtt](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chtt)   | Chart Title     | All charts  |
 | [chxt](https://github.com/gaou/g-language/wiki/g-language_charts_api?do=#chxt)   | Axes Labels     | All charts with X and Y axes |
