@@ -65,15 +65,19 @@ The type of chart to draw is specified by the "cht" parameter. A table of chart 
 ## chd* 
 The data used for creating a chart is specified by the "chd" paramter. Data is to be passed as series of values, where series are separated with "|" characters and values are separated with "," characters. R format is supported otherwise.
 
+```
   ex.
   chd=1,2,3,4,5|1,5,2,4,3
   chd=rnorm(50)
+```
 
 ## chs* 
 The size of the output chart is specified by the "chs" parameter. Data is to be passed in the format of *width*x*height*. When the output file format specified is a PDF, pixels are converted to inches, assuming the usage of 72 dpi.
 
-  ex.
+``` 
+ ex.
   chs=640x480
+```
 
 ## chfmt 
 The output image format of the chart is specified by the "chfmt" parameter. A list of available formats is as follows.
@@ -87,33 +91,42 @@ Default is png.
 | JPEG       | jpeg       |
 | PostScript | postscript |
 
+```
   ex.
   chfmt=png
+```
 
 ## chtt 
 The title of a chart is specified by the "chtt" parameter. This may be any string value.
 
+```
   ex.
   chtt=Sample Chart
+```
 
 ## chxt 
 The labels of the axes are specified by the "chxt" parameter. This may be any string value separated with a "," character. The option is valid for charts with x and y axes.
 
+```
   ex.
   chxt=foo,bar
+```
 
 ## chco 
 The colors of the charts are specified by the "chco" parameter. There are two ways of passing values, which are either by using 6 digit hexadecimal values split by "," characters for each series, or the R way. The R native and RColorBrewer color libraries are available for use, and can be specified in the query. An easy way of using nice mat colors for the charts is by using the keyword "mat".
 
+```
   ex.
   chco=ff0000,0000ff
   chco=mat
   chco=1,4
+```
 
 ## chls 
 The line style of the charts are specified by the "chls" parameter. Below is a list of types available.
 
-^ Style                        ^ Value ^
+| Style                       | Value |
+|:-----------|:-----------|
 | Points                       | p |
 | Lines                        | l |
 | Points and Lines             | b |
@@ -124,13 +137,16 @@ The line style of the charts are specified by the "chls" parameter. Below is a l
 | Step from the right value    | S |
 | Plot the axes only           | n |
 
+```
   ex.
   chls=b
+```
 
-===== chlt =====
+## chlt 
 The line type of the charts are specified by the "chlt" parameter. Below is a list of lines available.
 
-^ Type ^ Value ^
+| Type | Value |
+|:-----------|:-----------|
 | Blank        | 0 or "blank"    |
 | Solid        | 1 or "solid"    |
 | Dashed       | 2 or "dashed"   |
@@ -139,26 +155,32 @@ The line type of the charts are specified by the "chlt" parameter. Below is a li
 | Long Dash    | 5 or "longdash" |
 | Two Dash     | 6 or "twodash"  |
 
+```
   ex.
   chlt=1
   chlt=solid
+```
 
-===== chdl =====
+## chdl 
 The legend of the charts are specified by the "chdl" parameter. The values should be separated with "|" characters.
 
+```
   ex.
   chdl=fizz|buzz
+```
 
-===== chdlp =====
+## chdlp 
 The legend positioning of the charts are specified by the "chdlp" parameter. The values can be set using keywords such as 'topleft' and 'bottom'.
 
+```
   ex.
   chdlp=topleft
+```
 
-====== Chart Gallery ======
+# Chart Gallery 
 Here are some minimalistic chart examples.
 
-===== Line chart =====
+## Line chart 
 
 [[http://rest.g-language.org/chart?cht=lc&chd=1,3,2,4&chs=320x240]]
 
@@ -166,7 +188,7 @@ Here are some minimalistic chart examples.
 <img src="http://rest.g-language.org/chart?cht=lc&chd=1,3,2,4&chs=320x240" alt="line"></img>
 </html>
 
-===== Line chart (with x and y values) =====
+## Line chart (with x and y values)
 
 [[http://rest.g-language.org/chart?cht=lxy&chd=1,2,3,4%7c1,3,2,4%7c1,2,3,4%7c2,1,4,3&chs=320x240]]
 
@@ -174,7 +196,7 @@ Here are some minimalistic chart examples.
 <img src="http://rest.g-language.org/chart?cht=lxy&chd=1,2,3,4%7c1,3,2,4%7c1,2,3,4%7c2,1,4,3&chs=320x240" alt="linexy"></img>
 </html>
 
-===== Pie chart =====
+## Pie chart 
 
 [[http://rest.g-language.org/chart?cht=p&chd=1,1,1,1,1&chs=320x240&chco=mat]]
 
@@ -182,7 +204,7 @@ Here are some minimalistic chart examples.
 <img src="http://rest.g-language.org/chart?cht=p&chd=1,1,1,1,1&chs=320x240&chco=mat" alt="pie"></img>
 </html>
 
-===== Box and whisker chart =====
+## Box and whisker chart 
 
 [[http://rest.g-language.org/chart?cht=bw&chd=1,2,3,4&chs=320x240]]
 
@@ -190,7 +212,7 @@ Here are some minimalistic chart examples.
 <img src="http://rest.g-language.org/chart?cht=bw&chd=1,2,3,4&chs=320x240" alt="box&whisker"></img>
 </html>
 
-===== Scatter plot chart =====
+## Scatter plot chart 
 
 [[http://rest.g-language.org/chart?cht=s&chd=1,2,3,4%7c1,3,2,4%7c1,2,3,4%7c2,1,4,3&chs=320x240]]
 
@@ -198,7 +220,7 @@ Here are some minimalistic chart examples.
 <img src="http://rest.g-language.org/chart?cht=s&chd=1,2,3,4%7c1,3,2,4%7c1,2,3,4%7c2,1,4,3&chs=320x240" alt="scatter"></img>
 </html>
 
-===== Bar chart =====
+## Bar chart 
 
 [[http://rest.g-language.org/chart?cht=b&chd=1,2,3,4&chs=320x240&chco=mat]]
 
@@ -206,7 +228,7 @@ Here are some minimalistic chart examples.
 <img src="http://rest.g-language.org/chart?cht=b&chd=1,2,3,4&chs=320x240&chco=mat" alt="bar"></img>
 </html>
 
-===== Histogram chart =====
+## Histogram chart 
 
 [[http://rest.g-language.org/chart?cht=h&chd=rnorm(1000)&chs=320x240]]
 
@@ -214,7 +236,7 @@ Here are some minimalistic chart examples.
 <img src="http://rest.g-language.org/chart?cht=h&chd=rnorm(1000)&chs=320x240" alt="histogram"></img>
 </html>
 
-===== Venn diagram =====
+## Venn diagram 
 
 [[http://rest.g-language.org/chart?cht=v&chd=0.3,0.3,1.1,0.1,0.2,0.1,0.1&chs=320x240]]
 
