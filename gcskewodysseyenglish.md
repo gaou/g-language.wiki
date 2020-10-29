@@ -29,7 +29,7 @@ In this tutorial we will skip demonstrating essence #5, 6, and 7.
 # STEP 1 – Use SubOpt API to run options 
 
 
-[SubOpt](https://www.g-language.org/documentation/1.7.1/SubOpt.html#SYNOPSIS)[SubOpt](https://perldoc.perl.org/Getopt::Std) is specialized for acquiring options in subroutine which is similar to [[http://perldoc.perl.org/Getopt/Std.html|GetOpt]] API in syntax where it begins in hyphen and ends in a double or single quotation such as –output=>”show”. This API enhances the resourcefulness of G-language GAE and provoking unity for whole system. Use of [SubOpt](https://www.g-language.org/documentation/1.7.1/SubOpt.html#SYNOPSIS) API is simple. Set a initial value in opt_default(), then fetch the options by opt_get(). In addition, options are referable by opt_val().
+[SubOpt](https://www.g-language.org/documentation/1.7.1/SubOpt.html#SYNOPSIS) is specialized for acquiring options in subroutine which is similar to [GetOpt ](https://perldoc.perl.org/Getopt::Std) API in syntax where it begins in hyphen and ends in a double or single quotation such as –output=>”show”. This API enhances the resourcefulness of G-language GAE and provoking unity for whole system. Use of [SubOpt](https://www.g-language.org/documentation/1.7.1/SubOpt.html#SYNOPSIS) API is simple. Set a initial value in opt_default(), then fetch the options by opt_get(). In addition, options are referable by opt_val().
 
 In the case of GC skew subroutine, window size is given as option so that scripting as &gcskew($gb, -window=>"1000"); makes us happy. To achive this, change following script 
 
