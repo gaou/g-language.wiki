@@ -1,20 +1,20 @@
-====== KBWS SOAP Service ======
+# KBWS SOAP Service 
 KBWS SOAP Service is the proxy web service to access Keio Bioinformatics Web Service (KBWS) via SOAP service. Detail documentation about KBWS is available from [[http://www.g-language.org/kbws|here]].
 
-== WSDL file ==
+##### WSDL file 
 - RPC/Encoded
 http://soap.g-language.org/kbws.wsdl
 
 - Document/Literal
 http://soap.g-language.org/kbws_dl.wsdl
 
-=====  Sample Code =====
+##  Sample Code 
 
-=== RPC Encoded ===
+#### RPC Encoded 
 
-== Perl ==
+##### Perl 
 using SOAP::Lite (0.60)
-<code perl>
+```
 #!/usr/bin/perl
 use SOAP::Lite;
 
@@ -29,11 +29,11 @@ sleep 3 while ( $soap->checkStatus($jobid) == 0 );
 
 print $soap->getResult($jobid);
 
-</code>
+```
 
-== Ruby ==
+##### Ruby 
 using soap4r
-<code ruby>
+```
 #!/usr/bin/env ruby
 require 'KBWSDriver.rb'
 
@@ -57,11 +57,11 @@ end
 
 # get result
 puts obj.getResult( jobid ).s_gensym3
-</code>
+```
 
-== Python ==
+##### Python 
 using SOAPpy
-<code python>
+```
 #!/usr/bin/python
 
 from SOAPpy import WSDL
@@ -87,11 +87,11 @@ while status == 0:
 results = serv.getResult(jobid)
 
 print results
-</code>
+```
 
-== Java ==
+##### Java 
 using Apache Axis (>1.4)
-<code Java>
+```
 import java.io.*;
 import kbws.*;
 
@@ -115,13 +115,13 @@ class runBlast {
         System.out.println (serv.runBlast( in0, parameter ) );
     }
 }
-</code>
+```
 
-=== Document/Literal ===
+#### Document/Literal 
 
-== Perl ==
+##### Perl 
 use SOAP::Lite (0.712)
-<code perl>
+```
 #!/usr/bin/env perl
 use SOAP::Lite;
 use MIME::Base64;
@@ -153,9 +153,9 @@ my $poll = $soap->on_action( sub{"urn:KBWS#checkStatus"} );
 sleep 3 while ( $poll->checkStatus( SOAP::Data->name('jobid')->value($jobid) )->result() == 0 );
 
 print $soap->on_action( sub{"urn:KBWS#getResult"} )->getResult( SOAP::Data->name('jobid')->value($jobid) )->result();
-</code>
+```
 
-== Ruby ==
+##### Ruby 
 <code ruby>
 using soap4r
 
