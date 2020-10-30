@@ -2,7 +2,7 @@
 
 |Chapter 0 - Preparation for genome analysis | [English](https://github.com/gaou/g-language/wiki/problem_0)|
 |:--------------------------------------------|:-----------------------|
-| Chapter 1-1 - Basic DNA sequence analysis (1) | [[problem_11|English]] |
+| Chapter 1-1 - Basic DNA sequence analysis (1) | [English](https://github.com/gaou/g-language/wiki/problem_11) |
 | Chapter 1-2 - Basic DNA sequence analysis (2) | [[problem_12|English]] |
 | Chapter 1-3 - Basic DNA sequence analysis (3) | [[problem_13|English]] |
 | Chapter 2-0 & 2-1 - CDS search and translation (1) | [[problem_2a|English]] | #problem_2a
