@@ -1,5 +1,5 @@
 # Practice 1-3 - Basic DNA sequence analysis (3) 
-**A consecutive pair of nucleotides are called dinucleotide and there are 16 types of nucleotides as a combination of four bases. In the Practice 1-3, modify previous program for dinucleotide frequency analysis. Calculate the dinucleotide composition in the //Mycoplasma// genome and compare it with the result of Practice 1-2, considering the result of Practice 1-2 as the expected value.
+**A consecutive pair of nucleotides are called dinucleotide and there are 16 types of nucleotides as a combination of four bases. In the Practice 1-3, modify previous program for dinucleotide frequency analysis. Calculate the dinucleotide composition in the *Mycoplasma* genome and compare it with the result of Practice 1-2, considering the result of Practice 1-2 as the expected value.
 
 Key method in this practice is (1) the calculation of the expected value and (2) how to compare the observed and expected values. O/E (observed/expected ratio) values are defined as observed value divided by the expected value. By using O/E values, one can identify a certain bias in the observed value from the expected value, such as to say, "AA is only half abundant than expected, but CT is twice as abundant as what has been expected.**
 
