@@ -1,11 +1,11 @@
 
-====== [KBWS] How to add a new service ======
+# [KBWS] How to add a new service 
 How to add a new SOAP service to KBWS package using gSOAP toolkit.
-===== Notes =====
+## Notes 
   * This method is available SOAP web-based services that prepare WSDL file.
   * In the following examples, we assume KBWS version is 1.0.8.
 
-===== Tutorial =====
+## Tutorial 
 
 In this tutorial, we add a new tool named "new_app" to KBWS package.
 
