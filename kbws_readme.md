@@ -88,7 +88,7 @@ When you are upgrading EMBOSS, please be sure to uninstall old version of EMBOSS
 When EMBOSS is already installed in your system, please install KBWS at the same PATH as existed EMBOSS by '--prefix' option.
 
 ##### Non-root users (using '--prefix' option) 
-If you use "./configure" command with "prefix" option, please rewrite "emboss_acdroot" and "emboss_data" value in ~/.embossrc file. Please check "~/.embossrc" file for further informations.
+If you use "./configure" command with "--prefix" option, please rewrite "emboss_acdroot" and "emboss_data" value in ~/.embossrc file. Please check "~/.embossrc" file for further informations.
 
 ## QuickStart 
 
