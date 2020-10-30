@@ -182,7 +182,7 @@ end
 puts obj.getResult( jobid ).s_gensym3
 ```
 
-== Java ==
+##### Java 
 require Apache Axis (>1.4)
 ```
 import java.io.*;
