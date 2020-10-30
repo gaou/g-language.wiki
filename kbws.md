@@ -1,5 +1,5 @@
 # KBWS SOAP Service 
-KBWS SOAP Service is the proxy web service to access Keio Bioinformatics Web Service (KBWS) via SOAP service. Detail documentation about KBWS is available from [[http://www.g-language.org/kbws|here]].
+KBWS SOAP Service is the proxy web service to access Keio Bioinformatics Web Service (KBWS) via SOAP service. Detail documentation about KBWS is available from [here](https://www.g-language.org/kbws).
 
 ##### WSDL file 
 - RPC/Encoded
@@ -156,7 +156,7 @@ print $soap->on_action( sub{"urn:KBWS#getResult"} )->getResult( SOAP::Data->name
 ```
 
 ##### Ruby 
-<code ruby>
+```
 using soap4r
 
 #!/usr/bin/env ruby
@@ -180,11 +180,11 @@ while obj.checkStatus( jobid ).s_gensym3 == 0
 end
 
 puts obj.getResult( jobid ).s_gensym3
-</code>
+```
 
 == Java ==
 require Apache Axis (>1.4)
-<code java>
+```
 import java.io.*;
 import kbws.*;
 
@@ -216,4 +216,4 @@ class runBlast {
 
     }
 }
-</code>
+```
