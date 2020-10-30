@@ -136,9 +136,9 @@ As advanced comment, function s//// can use regular expression for pattern match
 Regular expression is useful in Perl so if users have any interest we recommend learning further.
 
 Last tip in this section is the joining of two strings. In Perl, use .= operator to append a string to another.
-
+```
   $seq1 .= $seq2;
-
+```
 ### 3.3 Counting the bases 
 
 You can count each base (A, T, G and C) in the C Programming language-like way.
