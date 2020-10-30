@@ -178,7 +178,8 @@ Sample files used in this section are available from EMBOSS package.
 You can use sample data included in EMBOSS.
 Please check test/ directory in EMBOSS package.
 ## Content 
-  * gSOAP Toolkit
+  * gSOAP Toolkit  
+
 This EMBASSY package is depended on gSOAP Toolkit to use SOAP
 transfer, which is included in gsoap/ directory and automatically used during
 compilation.
