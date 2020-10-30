@@ -1,12 +1,13 @@
-====== Learning the Perl for genome analysis ======
-^ Chapter 0 - Preparation for genome analysis | [[problem_0|English]]  |
-^ Chapter 1-1 - Basic DNA sequence analysis (1) | [[problem_11|English]] |
-^ Chapter 1-2 - Basic DNA sequence analysis (2) | [[problem_12|English]] |
-^ Chapter 1-3 - Basic DNA sequence analysis (3) | [[problem_13|English]] |
-^ Chapter 2-0 & 2-1 - CDS search and translation (1) | [[problem_2a|English]] | #problem_2a
-^ Chapter 2-2 & 2-3 - CDS search and translation (2) | [[problem_2b|English]] | #problem_2b
-^ An introduction of G-language GAE | [[g-basic|English]]  |
+# Learning the Perl for genome analysis 
+|:----------------------|:------------|
+| Chapter 0 - Preparation for genome analysis | [[problem_0|English]]  |
+| Chapter 1-1 - Basic DNA sequence analysis (1) | [[problem_11|English]] |
+| Chapter 1-2 - Basic DNA sequence analysis (2) | [[problem_12|English]] |
+| Chapter 1-3 - Basic DNA sequence analysis (3) | [[problem_13|English]] |
+| Chapter 2-0 & 2-1 - CDS search and translation (1) | [[problem_2a|English]] | #problem_2a
+| Chapter 2-2 & 2-3 - CDS search and translation (2) | [[problem_2b|English]] | #problem_2b
+| An introduction of G-language GAE | [[g-basic|English]]  |
 
-===== License =====
+## License =
 
 All the documents are open access under Creative Commons 2.1 BY-NC-SA. Inheritance is attached to the license for ease trace of reworks. If users use this document in your work, please note to state my name and affiliation.
