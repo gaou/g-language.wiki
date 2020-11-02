@@ -97,5 +97,7 @@ Restauro-G version 2について[第2回LODチャレンジデー in 東京](http
 (12~16ページが本Webサービスについての内容になります)
 
 <html>
-<div style="width:425px" id="__ss_10447451"> <strong style="display:block;margin:12px 0 4px"><a href="http://www.slideshare.net/cory_ko/lod-10447451" title="LODを用いたバイオインフォマティクスアプリケーション" target="_blank">LODを用いたバイオインフォマティクスアプリケーション</a></strong> <iframe src="http://www.slideshare.net/slideshow/embed_code/10447451?rel=0&startSlide=12" width="425" height="355" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe> <div style="padding:5px 0 12px"> View more <a href="http://www.slideshare.net/" target="_blank">presentations</a> from <a href="http://www.slideshare.net/cory_ko" target="_blank">Kazuki Oshita</a> </div> </div>
+<div style="width:425px" id="__ss_10447451"> <strong style="display:block;margin:12px 0 4px"><a href="http://www.slideshare.net/cory_ko/lod-10447451" title="LODを用いたバイオインフォマティクスアプリケーション" target="_blank">LODを用いたバイオインフォマティクスアプリケーション</a></strong> <iframe src="http://www.slideshare.net/slideshow/embed_code/10447451?rel=0&startSlide=12" width="425" height="355" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe> <div style="padding:5px 0 12px">
+
+ View more <a href="http://www.slideshare.net/" target="_blank">presentations</a> from <a href="http://www.slideshare.net/cory_ko" target="_blank">Kazuki Oshita</a> </div> </div>
 </html>
