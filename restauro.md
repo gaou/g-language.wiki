@@ -60,7 +60,7 @@ Restauro-G version 2 is provided by REST interface. Database cross-references in
     * GO slim about eco:b2699 (KEGG Gene) as N-Triple format.
  * [http://rest.g-language.org/annotation/MMQESATETISNSSMNQNGMSTLSSQLD...](http://rest.g-language.org/annotation/MMQESATETISNSSMNQNGMSTLSSQLDAGSRDGRSSGDTSSEVSTVELLHLQQQQALQAARQLLLQQQTSGLKSPKSSDKQRPLQVPVSVAMMTPQVITPQQMQQILQQQVLSPQQLQALLQQQQAVMLQQQQLQEFYKKQQEQLHLQLLQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQHPGKQAKEQQQQQQQQQQLAAQQLVFQQQLLQMQQLQQQQHLLSLQ)
     * Information table about UniProt IDs which is reported by BLAT search about given AminoSeq against Swiss-Prot.
-  * https://gist.github.com/1172846
+    * https://gist.github.com/1172846
     * Perl script to get related information to top-hit UniProt ID by BLAT search against Swiss-Prot.
 
 
