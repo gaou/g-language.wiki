@@ -5,7 +5,7 @@ Users can simply download G-language GAE package either from the KNOB Project (h
 
 ## Step 1 - Start 
 
-Let's begin with a GenBank file of //Bacillus subtilis// ("bsub.gbk").
+Let's begin with a GenBank file of *Bacillus subtilis* ("bsub.gbk").
 To load the bsub.gbk into G instance just write in following lines.
 
 ```
