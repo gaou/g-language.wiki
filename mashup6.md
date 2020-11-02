@@ -12,7 +12,7 @@ javascript:(function(){var%20url='http://www.g-language.org/cube/cube.cgi?openWi
 ## 担当 
   * yves
     * おしゃべりっち http://ma6api.mashupaward.jp/entry/70667/
-    * <del>人力検索はてなおとなり質問API http://ma6api.mashupaward.jp/entry/70611/</del> <-検索結果がダメダメだったので。
+    * <del>人力検索はてなおとなり質問API http://ma6api.mashupaward.jp/entry/70611/</del> ←<-検索結果がダメダメだったので。
     * SAGOOL 検索 API (動画検索) http://ma6api.mashupaward.jp/entry/70687/
     * Yahoo! カテゴリ http://ma6api.mashupaward.jp/entry/70696/
     * 勝間系
