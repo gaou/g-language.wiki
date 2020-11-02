@@ -31,7 +31,7 @@ Restauro-G version 2 is provided by REST interface. Database cross-references in
 ##### Standard qualifiers 
    * GENE
     * Sequence (nucleotide or amino acid)
-    * Gene ID (Available ID list is [[http://rest.g-language.org/annotation/input_list|here]])
+    * Gene ID (Available ID list is [here](http://rest.g-language.org/annotation/input_list)
 
 ##### Optional qualifiers 
   * /format=[FORMAT]
@@ -45,11 +45,11 @@ Restauro-G version 2 is provided by REST interface. Database cross-references in
   * /evalue=[E-VALUE THRESHOLD]
     * default: /evalue=1e-70
     * E-value threshold for similarity search by BLAT against Swiss-Prot
-    * This option is valid only user given sequence data to //GENE//
+    * This option is valid only user given sequence data to *GENE*
   * /identity=[IDENTITY THRESHOLD]
     * default: /identity=0.98
     * Identity threshold for similarity search by BLAT against Swiss-Prot
-    * This option is valid only user given sequence data to //GENE//)
+    * This option is valid only user given sequence data to *GENE*)
   * /direct=0
     * if "/direct=1", this service shows related information about top-hit Uniprot ID (feeling lucky)
 
@@ -58,7 +58,7 @@ Restauro-G version 2 is provided by REST interface. Database cross-references in
     * Related information to GeneID:947170 as tabular format.
   * http://rest.g-language.org/annotation/eco:b2699/format=nt/filter=GOslim
     * GO slim about eco:b2699 (KEGG Gene) as N-Triple format.
- * [[http://rest.g-language.org/annotation/MMQESATETISNSSMNQNGMSTLSSQLDAGSRDGRSSGDTSSEVSTVELLHLQQQQALQAARQLLLQQQTSGLKSPKSSDKQRPLQVPVSVAMMTPQVITPQQMQQILQQQVLSPQQLQALLQQQQAVMLQQQQLQEFYKKQQEQLHLQLLQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQHPGKQAKEQQQQQQQQQQLAAQQLVFQQQLLQMQQLQQQQHLLSLQ|http://rest.g-language.org/annotation/MMQESATETISNSSMNQNGMSTLSSQLD...]]
+ * [http://rest.g-language.org/annotation/MMQESATETISNSSMNQNGMSTLSSQLD...](http://rest.g-language.org/annotation/MMQESATETISNSSMNQNGMSTLSSQLDAGSRDGRSSGDTSSEVSTVELLHLQQQQALQAARQLLLQQQTSGLKSPKSSDKQRPLQVPVSVAMMTPQVITPQQMQQILQQQVLSPQQLQALLQQQQAVMLQQQQLQEFYKKQQEQLHLQLLQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQHPGKQAKEQQQQQQQQQQLAAQQLVFQQQLLQMQQLQQQQHLLSLQ)
     * Information table about UniProt IDs which is reported by BLAT search about given AminoSeq against Swiss-Prot.
   * https://gist.github.com/1172846
     * Perl script to get related information to top-hit UniProt ID by BLAT search against Swiss-Prot.
