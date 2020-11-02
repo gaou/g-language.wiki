@@ -68,7 +68,7 @@ The function codon_usage() perform analysis of codon usage.
 The codon_usage() has three types of options:
 
 
-|option^description|
+|option|description|
 |:----------------------|:------------|
 |-CDSid    | This sets specific gene ID to analyze (default: whole gene)|
 |-output   | This sets directory for output. 'stdout' is for standard output, 'f' is for saving to given file (default: 'stdout')|
