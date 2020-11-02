@@ -29,6 +29,6 @@ Here the [genome ID] can by any RefSeq ID, or ID given by the REST service upon 
 The uploaded file must be in GenBank format, and each CDS feature.
 
 ##### example 
-  * http://rest.g-language.org/NC_000913/restauro  for //Eshecrichia coli// K12
-  * http://rest.g-language.org/NC_000964/restauro  for //Bacillus subtilis//
+  * http://rest.g-language.org/NC_000913/restauro  for *Eshecrichia coli* K12
+  * http://rest.g-language.org/NC_000964/restauro  for *Bacillus subtilis*
 
