@@ -31,7 +31,7 @@ Restauro-G version 2 is provided by REST interface. Database cross-references in
 ##### Standard qualifiers 
    * GENE
     * Sequence (nucleotide or amino acid)
-    * Gene ID (Available ID list is [here](http://rest.g-language.org/annotation/input_list)
+    * Gene ID (Available ID list is [here](http://rest.g-language.org/annotation/input_list))
 
 ##### Optional qualifiers 
   * /format=[FORMAT]
@@ -40,7 +40,7 @@ Restauro-G version 2 is provided by REST interface. Database cross-references in
     * rdf (RDF)
     * html (HTML)
   * /filter=[FILTER]
-    * Available filter list is [[http://rest.g-language.org/annotation/filter_list|here]].
+    * Available filter list is [here](http://rest.g-language.org/annotation/filter_list).
 
   * /evalue=[E-VALUE THRESHOLD]
     * default: /evalue=1e-70
