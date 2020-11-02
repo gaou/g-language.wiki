@@ -21,11 +21,13 @@ http://rest.g-language.org/[genome ID]/restauro
 
 Here the [genome ID] can by any RefSeq ID, or ID given by the REST service upon local file upload. (described later)
 
-##### List of locally available genomes 
+##### List of locally available genomes  
+ 
    * http://rest.g-language.org/organism_list
 
 ### File upload 
-   * http://rest.g-language.org/upload/
+   * http://rest.g-language.org/upload/  
+
 The uploaded file must be in GenBank format, and each CDS feature.
 
 ##### example 
