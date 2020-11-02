@@ -7,7 +7,7 @@
 | Chapter 1-3 - Basic DNA sequence analysis (3) | [English](https://github.com/gaou/g-language/wiki/problem_13) |
 | Chapter 2-0 & 2-1 - CDS search and translation (1) | [English](https://github.com/gaou/g-language/wiki/problem_2a) |
 | Chapter 2-2 & 2-3 - CDS search and translation (2) | [English](https://github.com/gaou/g-language/wiki/problem_2b) | 
-| An introduction of G-language GAE | [[g-basic|English]]  |
+| An introduction of G-language GAE | [English](https://github.com/gaou/g-language/wiki/g-basic)  |
 
 ## License 
 
