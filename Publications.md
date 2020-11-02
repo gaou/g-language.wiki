@@ -25,7 +25,7 @@
   * "Visualizing Complex Omics Information - Scientific Visualization for Genomics and Systems Biology", Arakawa K, Yachie N, Tomita M, *BIOforum Europe*, 2008, 6:27-29 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-2008.pdf)).
 
   * "Large-scale Modeling for Systems Biology", Arakawa K, Tomita M, *BIOforum Europe*, 2006, 10:54-55 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-54-55.pdf)).
-# Researches using G-language System 
+## Researches using G-language System 
 
 #### Genomic Compositional Skews: 
 
