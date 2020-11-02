@@ -10,7 +10,6 @@
 
 http://rest.g-language.org/annotation/RECA_ECOLI
 
-{{http://web.sfc.keio.ac.jp/~cory/image/restauro_sample.png|}}
 
 
 得られた大量のデータから必要な情報を抜き出すフィルタリングや、Tabular/RDF/Notation3など多様なフォーマット指定も簡単。生物学の大規模なLODから必要な情報を効率的に検索できるサービスです。
