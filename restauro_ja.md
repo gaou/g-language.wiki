@@ -42,7 +42,7 @@ http://rest.g-language.org/annotation/RECA_ECOLI/filter=GOslim/format=n3/
 #### Input Value 
    * GENE : あなたが知りたい遺伝子を示すIDか配列をいれてください。
     * 配列 : 塩基配列でもアミノ酸配列でもOK。
-    * 遺伝子ID : 使えるIDのデータベースのリストは[[http://rest.g-language.org/annotation/input_list|ここ]]から利用できます。
+    * 遺伝子ID : 使えるIDのデータベースのリストは[ここ](http://rest.g-language.org/annotation/input_list)から利用できます。
 
 #### Optional Value 
 ##### GENEが遺伝子IDでも配列でも有効 =
