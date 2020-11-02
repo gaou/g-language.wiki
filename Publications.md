@@ -114,7 +114,7 @@
 #### Systems Biology: 
 
   * "Multiple High-Throughput Analyses Monitor the Response of E. coli to Perturbations", Ishii N, Nakahigashi K, Baba T, Robert M, Soga T, Kanai A, Hirasawa T, Naba M, Hirai K, Hoque A, Ho PY, Kakazu Y, Sugawara K, Igarashi A, Harada A, Masuda T, Sugiyama N, Togashi T, Hasegawa M, Takai Y, Yugi K, Arakawa K, Iwata N, Toya Y, Nakayama Y, Nishioka T, Shimizu K, Mori H, Tomita M, *Science*, 2007, 316(5824): 593-597. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17379776/))
-# Software developed with G-language System 
+## Software developed with G-language System 
 
   * "Pathway Projector: Web-based Zoomable Pathway Browser using KEGG Atlas and Google Maps API", Kono N, Arakawa K, Ogawa R, Kido N, Oshita K, Ikegami K, Tamaki S, Tomita M, PLoS One, 2009, 4(11):e7710. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/19907644/))
 
