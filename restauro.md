@@ -14,7 +14,7 @@ Whole genome mode re-annotates all of genes included in genome file with "Single
 
 
 ##### Document (Japanese)  
-  * Japanese document is available from [[restauro_ja|here]].
+  * Japanese document is available from [here](https://github.com/gaou/g-language/wiki/restauro_ja).
 
 
 # Usage 
