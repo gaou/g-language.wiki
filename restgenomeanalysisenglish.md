@@ -32,7 +32,7 @@ Here we introduce examples of file upload, genome/gene information retrieval, an
 
 
 # File upload 
-You can upload your genome file at http://rest.g-language.org/upload/. Push [Choose file] to select a file and then push [Submit] button. This returns a unique reference ID for the uploaded file. You can use this ID for the rest of the analysis. For example, if you uploaded a GenBank file (e.g. [[http://www.ncbi.nlm.nih.gov/nuccore/NC_002127|NC_002127.gbk]]) and received an ID of "2F9509",
+You can upload your genome file at http://rest.g-language.org/upload/. Push [Choose file] to select a file and then push [Submit] button. This returns a unique reference ID for the uploaded file. You can use this ID for the rest of the analysis. For example, if you uploaded a GenBank file (e.g. [NC_002127.gbk](https://www.ncbi.nlm.nih.gov/nuccore/NC_002127) and received an ID of "2F9509",
   * http://rest.g-language.org/2F9509 (show genome information)
   * http://rest.g-language.org/2F9509/output (output the genome data in GenBank format)
   * http://rest.g-language.org/2F9509/output/fasta (output the genome data in FASTA format)
@@ -64,29 +64,29 @@ The following genomes can also be accessed with G-language preset names.
   NC_001416 Enterobacteria phage lambda (lambda)
 
 
-For //E.coli// (ecoli),
+For *E.coli* (ecoli),
 http://rest.g-language.org/ecoli/TAXONOMY
 prints taxonomic information where '0' indicates 'all' taxonomic ranks, and taxonomic ranks 1, 2, 3, 4, and 5 correspond with domain, phylum, class, order, and family, respectively.
 
 
-====== Gene information retrieval ======
-//repB// gene information for plasmid F (plasmidf) is given by
+# Gene information retrieval 
+*repB* gene information for plasmid F (plasmidf) is given by
 http://rest.g-language.org/plasmidf/repB
 
-G-language assigns a FEATURE number and CDS number to each gene. For example, //repB// gene has a FEATURE number of 110 and CDS number of 35.
+G-language assigns a FEATURE number and CDS number to each gene. For example, *repB* gene has a FEATURE number of 110 and CDS number of 35.
   'feature' => 110,
   'cds' => 35,
 
-As shown below, the genome coordinate for //repB// gene is 36643..37620, and its direction (either direct or complement) is complement.
+As shown below, the genome coordinate for *repB* gene is 36643..37620, and its direction (either direct or complement) is complement.
   'start' => '36643'
   'end' => '37620',
   'direction' => 'complement',
 
-Functional annotations for //repB// gene are
+Functional annotations for *repB* gene are
   'product' => 'replication initiator protein',
   'note' => 'binds to repeated iterons in RepFIB',
 
-Gene IDs for //repB// gene are
+Gene IDs for *repB* gene are
   'protein_id' => 'NP_061412.1',
   'db_xref' => 'GI:9507746	GeneID:1263561',
 
@@ -97,13 +97,13 @@ G-Links (http://link.g-language.org/) collects related information from multiple
 
 
 http://rest.g-language.org/plasmidf/repB/translation
-shows amino acid sequence for //repB// gene.
+shows amino acid sequence for *repB* gene.
 
 http://rest.g-language.org/plasmidf/repB/get_geneseq
-shows nucleotide sequence for //repB// gene.
+shows nucleotide sequence for *repB* gene.
 
 http://rest.g-language.org/plasmidf/repB/before_startcodon/200
-shows 200 bp sequence upstream of the start codon of //repB// gene.
+shows 200 bp sequence upstream of the start codon of *repB* gene.
 
 [[http://rest.g-language.org/plasmidf/*/product]]
 shows product names of all genes.
@@ -118,17 +118,17 @@ For //E.coli// O157:H7 str. Sakai plasmid pOSAK1 (NC_002127),
   * http://rest.g-language.org/NC_002127/seq (shows nucleotide sequence of the genome. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.fna|NC_002127.fna]])
   * [[http://rest.g-language.org/NC_002127/output]] (output the genome data in GenBank format. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.gbk|NC_002127.gbk]])
 
-== Retrieving rRNA genes ==
-For //E.coli// str. K-12 substr. MG1655 chromosome (NC_000913),
+##### Retrieving rRNA genes 
+For *E.coli* str. K-12 substr. MG1655 chromosome (NC_000913),
   * http://rest.g-language.org/NC_000913/rRNA (shows the array of all feature IDs of rRNAs)
   * http://rest.g-language.org/NC_000913/rRNA/16S (shows a list of feature IDs of 16S rRNAs)
   * http://rest.g-language.org/NC_000913/get_geneseq/FEATURE462 (shows nucleotide sequence of 16S rRNA with FEATURE462)
 
 
-====== Pattern searches ======
+# Pattern searches 
 The [[http://www.g-language.org/documentation/1.9.0/lib/G/Seq/PatSearch.html|PatSearch]] class is a collection of sequence analysis methods related to pattern searches for oligonucleotides, including [[http://rest.g-language.org/help/oligomer_search|oligomer_search]] and [[http://rest.g-language.org/help/palindrome|palindrome]]. For example, you can search an [[https://en.wikipedia.org/wiki/Inverted_repeat#Palindrome_vs._inverted_repeat|inverted repeat]] (5' TTACGnnnnnnCGTAA 3') and palindrome (5' TTACGCGTAA 3') as follows.
 
-For //E.coli// (ecoli),
+For *E.coli* (ecoli),
 http://rest.g-language.org/ecoli/oligomer_search/TTACGCGTAA
 searches for an oligomer "TTACGCGTAA" and returns list of positions where oligomers are found as follows.
   209570,1164188,1443204,1934579,2167198,2919269,4203297
@@ -143,10 +143,10 @@ http://rest.g-language.org/plasmidf/palindrome/shortest=10
 searches 10-bp or longer palindrome sequences in plasmid F (plasmidf)
 
 
-====== Sequence conservation ======
+# Sequence conservation 
 Shannon information theory has been used to identify conserved regions such as transcription factor binding sites and Shine-Dalgarno/Kozak sequences for ribosome binding sites. [[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|(Arakawa K et al., 2008)]]
 
-For //E.coli// (ecoli),
+For *E.coli* (ecoli),
 http://rest.g-language.org/ecoli/base_entropy
 calculates and graphs the sequence conservation in regions around the "start" codons using Shanon uncertainty (entropy).
 
@@ -158,7 +158,7 @@ calculates and graphs the sequence conservation in regions around the "start" co
   * http://rest.g-language.org/ecoli/base_relative_entropy (calculates Kullback-Leibler divergence)
 
 
-====== Replication strand analysis ======
+# Replication strand analysis 
 The excess of G over C and T over A in the leading strand of DNA replication relative to the lagging strand is observed in many bacteria, and this is thought to reflect strand-specific mutational bias. [[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|(Arakawa K et al., 2008)]]
 
 http://rest.g-language.org/ecoli/gcskew
@@ -189,7 +189,7 @@ predicts the replication origin and terminus based on the vertices of cumulative
 http://rest.g-language.org/ecoli/genomicskew
 calculates the GC skew in different regions of the given genome (whole genome, coding regions, intergenic regions, and third codon positions).
 
-//dnaA// gene (http://rest.g-language.org/ecoli/dnaA) is located around the replication origin.
+*dnaA* gene (http://rest.g-language.org/ecoli/dnaA) is located around the replication origin.
 
 http://rest.g-language.org/ecoli/find_dnaAbox
 finds dnaA box (5'-TT A/T TNCACA-3') in both strands.
@@ -198,8 +198,8 @@ http://rest.g-language.org/plasmidf/find_iteron
 finds iteron (5'-TGAGGG G/A C/T-3') in both strands of plasmids.
 
 
-====== Nucleotide composition analysis ======
-== G+C content along the genome ==
+# Nucleotide composition analysis 
+##### G+C content along the genome 
 Genomic G+C content (G+C)/(A+T+G+C) is correlated with a number of factors including genome size, aerobiosis, optimal growth temperature, and free-living lifestyle [[http://www.ncbi.nlm.nih.gov/pubmed/20838593|(Hildebrand F et al., 2010)]]. To identify genomic islands (clusters of foreign genes), intragenomic variation in G+C content is computed using sliding windows [[http://www.ncbi.nlm.nih.gov/pubmed/11435108|(Karlin S., 2001)]].
 
 http://rest.g-language.org/mgen/gcwin
@@ -209,17 +209,17 @@ http://rest.g-language.org/mgen/gcwin/window=1000
 uses 1,000-bp window size instead of the default 10,000-bp window size.
 
 
-== Oligonucleotide composition analysis ==
+##### Oligonucleotide composition analysis 
 Each organism has its characteristic “genomic signature” defined as the ratios between the observed and expected frequencies of oligonucleotides (di-, tri-, and tetranucleotides). The genomic signature has been applied to taxonomic classification and predicting plasmid hosts [[http://www.ncbi.nlm.nih.gov/pubmed/22966151|(Teeling H and Glöckner FO, 2012)]][[http://www.ncbi.nlm.nih.gov/pubmed/10430917|(Campbell A et al., 1999)]][[http://www.ncbi.nlm.nih.gov/pubmed/18953039|(Suzuki H et al., 2008)]][[http://www.ncbi.nlm.nih.gov/pubmed/20851899|(Suzuki H et al., 2010)]].
 
-For //M.genitalium// (mgen),
+For *M.genitalium* (mgen),
 http://rest.g-language.org/mgen/signature
 calculates 2-mer signature, and 
 http://rest.g-language.org/mgen/signature/wordlength=3
 calculates 3-mer signature.
 
 
-== Base Usage Indices (bui) ==
+***** Base Usage Indices (bui) 
 http://rest.g-language.org/mgen/bui
 calculates the following base usage indices for protein-coding sequences (CDS) in //M.genitalium// (mgen).
   * acgt: A + T + G + C
