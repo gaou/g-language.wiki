@@ -1,12 +1,12 @@
 
 # Introduction  
-[REST Service for G-language System](https://www.g-language.org/wiki/rest) provides URL-based access to all functions of [G-language Genome Analysis Environment](https://github.com/gaou/g-language/wiki)[[http://www.g-language.org/|G-language Genome Analysis Environment]]. Here all analysis resource can be accessed through the web browser on your smartphone, tablet, or PC. 
+[REST Service for G-language System](https://www.g-language.org/wiki/rest) provides URL-based access to all functions of [G-language Genome Analysis Environment](https://github.com/gaou/g-language/wiki). Here all analysis resource can be accessed through the web browser on your smartphone, tablet, or PC. 
 
-For example for //Escherichia coli// genome (ecoli),
+For example for *Escherichia coli* genome (ecoli),
 
 http://useG.jp/ecoli shows genome information such as genome size and G+C content.
 
-http://useG.jp/ecoli/recA retrieves information for //recA// gene.
+http://useG.jp/ecoli/recA retrieves information for *recA* gene.
 
 http://useG.jp/ecoli/base_entropy calculates sequence conservation using entropy.
 
@@ -16,14 +16,14 @@ http://useG.jp/ecoli/gcwin calculates G+C content along the genome.
 
 http://useG.jp/ecoli/gcskew calculates GC skew (C-G)/(C+G) along the genome. A documentation for gcskew function can be viewed at http://useG.jp/help/gcskew.
 
-Details for the methods are described in [[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|Arakawa K et al. (2008)]].
+Details for the methods are described in [Arakawa K et al. (2008)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf).
 
 
-== Base URL ==
+##### Base URL 
    * http://rest.g-language.org/
    * http://useG.jp/  (this URL forwards to the above)
 
-== list of available methods and data ==
+##### list of available methods and data 
   * http://rest.g-language.org/method_list/gb (data access methods)
   * http://rest.g-language.org/method_list/ (analysis methods)
   * http://rest.g-language.org/organism_list/ (list of available genomes)
@@ -31,7 +31,7 @@ Details for the methods are described in [[http://www.g-language.org/data/gaou/d
 Here we introduce examples of file upload, genome/gene information retrieval, and analysis methods for sequence conservation, DNA replication, and composition of nucleotides, amino acids, and codons.
 
 
-====== File upload ======
+# File upload 
 You can upload your genome file at http://rest.g-language.org/upload/. Push [Choose file] to select a file and then push [Submit] button. This returns a unique reference ID for the uploaded file. You can use this ID for the rest of the analysis. For example, if you uploaded a GenBank file (e.g. [[http://www.ncbi.nlm.nih.gov/nuccore/NC_002127|NC_002127.gbk]]) and received an ID of "2F9509",
   * http://rest.g-language.org/2F9509 (show genome information)
   * http://rest.g-language.org/2F9509/output (output the genome data in GenBank format)
@@ -39,12 +39,12 @@ You can upload your genome file at http://rest.g-language.org/upload/. Push [Cho
   * http://rest.g-language.org/2F9509/output/embl (output the genome data in EMBL format)
 
 
-====== Genome information retrieval ======
+# Genome information retrieval 
 http://rest.g-language.org/organism_list/ shows NCBI RefSeq ACCESSION No. and DEFINITION for available genomes (chromosomes and plasmids) of bacteria as follows.
-<code>
+```
 ACCESSION  DEFINITION                    
 NC_000913  Escherichia coli str. K-12 substr. MG1655 chromosome, complete genome.
-</code>
+```
 
 Genome information (e.g. Length of Sequence and GC Content) is given by
   http://rest.g-language.org/[ACCESSION]
