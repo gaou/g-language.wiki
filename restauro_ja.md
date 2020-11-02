@@ -55,7 +55,7 @@ http://rest.g-language.org/annotation/RECA_ECOLI/filter=GOslim/format=n3/
       * /format=html : HTML rich table
   * /filter=[Filters]
     * example:  /filter=GOslim
-    * 使用できるフィルタのリストは[[http://rest.g-language.org/annotation/filter_list|ここ]]から利用できます。
+    * 使用できるフィルタのリストは[ここ](http://rest.g-language.org/annotation/filter_list)から利用できます。
     * 指定がない場合はフィルタリングを行わず、取得できるすべての情報を返します。
 
 ##### GENEが配列の場合のみ有効 
