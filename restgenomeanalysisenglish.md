@@ -1,5 +1,5 @@
 
-====== Introduction  ======
+# Introduction  
 [[http://www.g-language.org/wiki/rest|REST Service for G-language System]] provides URL-based access to all functions of [[http://www.g-language.org/|G-language Genome Analysis Environment]]. Here all analysis resource can be accessed through the web browser on your smartphone, tablet, or PC. 
 
 For example for //Escherichia coli// genome (ecoli),
