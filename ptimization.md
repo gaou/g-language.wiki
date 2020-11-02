@@ -9,7 +9,7 @@ lib/G/Shell/Help.pm
 
 lib/G/DynamicLoader.pm
 ```
-# deprecated 
+## deprecated 
 ```
 lib/G/Seq/COMGA.pm
 lib/G/Seq/FreeEnergy.pm
