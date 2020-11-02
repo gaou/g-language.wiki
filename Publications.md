@@ -1,6 +1,6 @@
-# Book about G-language System 
+## Book about G-language System 
   * "Learning Bioinformatics with Open Source Software", (in Japanese), Japan Open Bioinformatics Research Group, *Tokyo Denki University Press*, 2008, (ISBN4501622601) [Amazon.co.jp](https://www.amazon.co.jp/exec/obidos/ASIN/4501622601/gaounet-22/ref=nosim/).
-# Publication about G-language System 
+## Publication about G-language System 
   * "G-language Genome Analysis Environment: a workbench for nucleotide sequence data mining", Arakawa K, Mori K, Ikeda K, Matsuzaki T, Kobayashi Y, Tomita M, *Bioinformatics*, 2003, 19(2):305-306 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/12538262/)).
 
 > This is the main article. Please cite this paper when you publish your research work using G-language System.
@@ -21,13 +21,13 @@
 
 > This paper describes the EMBOSS interface package for the G-language System.
 
-# Review papers related to G-language Project 
+## Review papers related to G-language Project 
   * "Visualizing Complex Omics Information - Scientific Visualization for Genomics and Systems Biology", Arakawa K, Yachie N, Tomita M, *BIOforum Europe*, 2008, 6:27-29 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-2008.pdf)).
 
   * "Large-scale Modeling for Systems Biology", Arakawa K, Tomita M, *BIOforum Europe*, 2006, 10:54-55 ([PDF](http://www.g-language.org/data/gaou/doc/BIOforumEurope-54-55.pdf)).
 # Researches using G-language System 
 
-### Genomic Compositional Skews: 
+#### Genomic Compositional Skews: 
 
   * "Undesigned selection for replication termination of bacterial chromosomes", Kono N, Arakawa K, Sato M, Yoshikawa H, Tomita M, Itaya M, *J Mol Biol*, 2014, 12;426(16):2918-27. doi: 10.1016/j.jmb.2014.06.005. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/24946150/))
 
@@ -41,10 +41,10 @@
 
   * "Noise-reduction filtering for accurate detection of replication termini in bacterial genomes", Arakawa K, Saito R, Tomita M, *FEBS Letters*, 2007, 581(2):253-258. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17188685/))
 
-### Genomics Compositions: 
+#### Genomics Compositions: 
   * "Plasmids are vectors for redundant chromosomal genes in the Bacillus cereus group", Zheng J, Guan Z, Cao S, Peng D, Ruan L, Jiang D, Sun M, *BMC Genomics*, 2015, 16(1):6. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/25608745/))
 
-### Oligonucleotides: 
+#### Oligonucleotides: 
 
   * "Predicting Plasmid Promiscuity Based on Genomic Signature", Suzuki H, Yano H, Brown CJ, Top EM, *Journal of Bacteriology*, 2010, 192(22):6045-6055. ([PubMed](http://pubmed.org/20851899))
 
@@ -58,7 +58,7 @@
 
   *  "The orientation bias of Chi sequences is a general tendency of G-rich oligomers", Uno R, Nakayama Y, Arakawa K, Tomita M, *Gene*, 2000, 259(1-2):207-215 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/11163978/))
 
-### Codons: 
+#### Codons: 
 
   * "Codon Adaptation of Plastid Genes", Suzuki H and Morton BR, *PLoS One*, 2016, 11(5):e0154306. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/27196606/))
 
@@ -76,12 +76,12 @@
 
   * "The 'weighted sum of relative entropy': a new index for synonymous codon usage bias.", Suzuki H, Saito R, Tomita M, //Gene//, 2004, 335:19-23. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=15194186))
 
-### Gene structures: 
+#### Gene structures: 
 
   * "On the Interplay of Gene Positioning and the Role of Rho- Independent Terminators in Escherichia coli", Yachie N, Arakawa K, Tomita M, //FEBS Letters//, 2006, 580(30):6909-6914.([PubMed](https://pubmed.ncbi.nlm.nih.gov/17156778/))
   * "On dynamics of overlapping genes in bacterial genomes.", Fukuda Y, Nakayama Y, Tomita M, //Gene//, 2003, 323:181-187. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=14659892))
 
-### Genomics: 
+#### Genomics: 
 
   * "Draft Genome Sequence of Caedibacter varicaedens, a Kappa Killer Endosymbiont Bacterium of the Ciliate Paramecium biaurelia", Suzuki H, Dapper AL, Jackson CE, Lee H, Pejaver V, Doak TG, Lynch M, Preer JR Jr., *Genome Announc.*, 2015, 3(6). pii: e01310-15. doi: 10.1128/genomeA.01310-15.([PubMed](https://pubmed.ncbi.nlm.nih.gov/26543129/))
 
@@ -105,13 +105,13 @@
 
   * "The Applications of Systematic In-Frame, Single-Gene Knockout Mutant Collection of Escherichia coli K-12.", Baba T, Huan HC, Datsenko K, Wanner BL, Mori H, *Methods Mol Biol*, 2008, 416:183-194 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/18392968/))
 
-### RNA: 
+#### RNA: 
 
   * "Evolution of ribonuclease H genes in prokaryotes to avoid inheritance of redundant genes.", Kochiwa H, Tomita M, Kanai A, *BMC Evol Biol.*, 2007, 7:128. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=17663799&ordinalpos=1&itool=EntrezSystem2.PEntrez.Pubmed.Pubmed_ResultsPanel.Pubmed_RVDocSum))
   * "In Silico Screening of Archaeal tRNA-encoding Genes Having Multiple Introns with Bulge-Helix-Bulge Splicing Motifs", Sugahara J, Yachie N, Arakawa K*, Tomita M, *RNA*, 2007, 13(5): 671-681. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17369313/))
   * "Prediction of non-coding and antisense RNA genes in Escherichia coli with Gapped Markov Model.", Yachie N, Numata K, Saito R, Kanai A, Tomita M, *Gene*, 2006, 372:171-181. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=16564143))
 
-### Systems Biology: 
+#### Systems Biology: 
 
   * "Multiple High-Throughput Analyses Monitor the Response of E. coli to Perturbations", Ishii N, Nakahigashi K, Baba T, Robert M, Soga T, Kanai A, Hirasawa T, Naba M, Hirai K, Hoque A, Ho PY, Kakazu Y, Sugawara K, Igarashi A, Harada A, Masuda T, Sugiyama N, Togashi T, Hasegawa M, Takai Y, Yugi K, Arakawa K, Iwata N, Toya Y, Nakayama Y, Nishioka T, Shimizu K, Mori H, Tomita M, *Science*, 2007, 316(5824): 593-597. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17379776/))
 # Software developed with G-language System 
