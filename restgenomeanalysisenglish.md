@@ -235,7 +235,7 @@ calculates 3-mer signature.
 
 ***** Base Usage Indices (bui) 
 http://rest.g-language.org/mgen/bui
-calculates the following base usage indices for protein-coding sequences (CDS) in //M.genitalium// (mgen).
+calculates the following base usage indices for protein-coding sequences (CDS) in *M.genitalium* (mgen).
   * acgt: A + T + G + C
   * ryr: purine/pyrimidine ratio (A + G)/(T + C)
   * gcc: G+C content (G + C)/(A + T + G + C)
@@ -277,14 +277,16 @@ performs COA of amino acid usage for M.genitalium (mgen) proteome. The first axi
 Synonymous codon usage varies both between organisms and among genes within a genome, and arises due to differences in G+C content, replication strand skew, or gene expression levels. Thus, synonymous codon usage analysis provides a way to identify horizontally transferred or highly expressed genes. [(Arakawa K et al., 2008)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)
 
 ##### Representation of codon usage data 
-Different kinds of representations of codon usage data (termed here R0-R4) have been used in codon usage studies.
+Different kinds of representations of codon usage data (termed here R0-R4) have been used in codon usage studies.  
+
   * R0: absolute codon frequency (or codon count).
   * R1: relative codon frequency in a complete sequence.
   * R2: relative codon frequency in each amino acid.
   * R3: Relative Synonymous Codon Usage (RSCU).
   * R4: Relative adaptiveness (or W value).
 
-For plasmid F (plasmidf), codon usage data R0-R4 for all genes are graphically shown by
+For plasmid F (plasmidf), codon usage data R0-R4 for all genes are graphically shown by  
+
   * http://rest.g-language.org/plasmidf/codon_compiler/data=R0
   * http://rest.g-language.org/plasmidf/codon_compiler/data=R1
   * http://rest.g-language.org/plasmidf/codon_compiler/data=R2
@@ -298,13 +300,15 @@ calculates codon counts for *repB* gene ('feature' => 110) accessible at http://
 
 
 ##### Synonymous codon usage diversity 
-The mean distance (Dmean) between all pairs of genes can be used to measure the level of diversity in synonymous codon usage among genes [[http://www.ncbi.nlm.nih.gov/pubmed/19480720|(Suzuki H et al., 2009)]]. http://rest.g-language.org/plasmidf/Dmean calculates the Dmean value for plasmid F (plasmidf).
+The mean distance (Dmean) between all pairs of genes can be used to measure the level of diversity in synonymous codon usage among genes [(Suzuki H et al., 2009)](https://pubmed.ncbi.nlm.nih.gov/19480720/). http://rest.g-language.org/plasmidf/Dmean calculates the Dmean value for plasmid F (plasmidf).
 
 
-##### Synonymous codon usage evenness 
-Several measures have been used to estimate the degree of deviation from equal usage of synonymous codons, including [[http://www.ncbi.nlm.nih.gov/pubmed/9732453|ENC (Effective Number of Codons), SCS (Scaled Chi-Square), CBI (Codon Bias Index), ICDI (Intrinsic Codon Deviation Index)]], and [[http://www.ncbi.nlm.nih.gov/pubmed/18350114|Ew (weighted sum of relative entropy)]]. Ew ranges from 0 (maximum bias) to 1 (no bias). Ew takes into account all three aspects of amino acid usage (i.e., the number of different amino acids, their relative frequency, and their codon degeneracy), and indeed is little affected by amino acid usage biases [[http://www.ncbi.nlm.nih.gov/pubmed/15194186|(Suzuki H et al., 2004)]].
+##### Synonymous codon usage evenness  
 
-For plasmid F (plasmidf), values of ENC, SCS, CBI, ICDI, and Ew for each gene are calculated by
+Several measures have been used to estimate the degree of deviation from equal usage of synonymous codons, including [ENC (Effective Number of Codons), SCS (Scaled Chi-Square), CBI (Codon Bias Index), ICDI (Intrinsic Codon Deviation Index)](https://pubmed.ncbi.nlm.nih.gov/9732453/), and [Ew (weighted sum of relative entropy)](Ew (weighted sum of relative entropy)). Ew ranges from 0 (maximum bias) to 1 (no bias). Ew takes into account all three aspects of amino acid usage (i.e., the number of different amino acids, their relative frequency, and their codon degeneracy), and indeed is little affected by amino acid usage biases [(Suzuki H et al., 2004)](https://pubmed.ncbi.nlm.nih.gov/15194186/).
+
+For plasmid F (plasmidf), values of ENC, SCS, CBI, ICDI, and Ew for each gene are calculated by  
+
   * http://rest.g-language.org/plasmidf/enc
   * http://rest.g-language.org/plasmidf/scs
   * http://rest.g-language.org/plasmidf/cbi
@@ -312,10 +316,10 @@ For plasmid F (plasmidf), values of ENC, SCS, CBI, ICDI, and Ew for each gene ar
   * http://rest.g-language.org/plasmidf/Ew
 
 
-== Predicting gene expression level ==
-Various methods of predicting gene expression level from codon usage bias have been proposed, including [[http://www.ncbi.nlm.nih.gov/pubmed/3118331|P2 index]], [[http://www.ncbi.nlm.nih.gov/pubmed/3916708|Fop (Frequency of OPtimal codons)]], [[http://www.ncbi.nlm.nih.gov/pubmed/3547335|CAI (Codon Adaptation Index)]], [[http://www.ncbi.nlm.nih.gov/pubmed/15448185|tAI (tRNA adaptation index)]], and [[http://www.cmbl.uga.edu/software/PHX-PA-guide.htm|PHX (Predicted Highly eXpressed)]].
+##### Predicting gene expression level =
+Various methods of predicting gene expression level from codon usage bias have been proposed, including [P2 index](https://pubmed.ncbi.nlm.nih.gov/3118331/), [Fop (Frequency of OPtimal codons)](https://pubmed.ncbi.nlm.nih.gov/3916708/), [CAI (Codon Adaptation Index)](CAI (Codon Adaptation Index)), [tAI (tRNA adaptation index)](https://pubmed.ncbi.nlm.nih.gov/15448185/), and [PHX (Predicted Highly eXpressed)](https://www.cmbl.uga.edu//software/PHX-PA-guide.htm).
 
-For //E.coli// (ecoli), P2, Fop, CAI, tAI, and PHX are implemented by
+For *E.coli* (ecoli), P2, Fop, CAI, tAI, and PHX are implemented by
   * http://rest.g-language.org/ecoli/P2
   * http://rest.g-language.org/ecoli/fop
   * http://rest.g-language.org/ecoli/cai
@@ -337,26 +341,26 @@ http://rest.g-language.org/ecoli/phx/output=stdout (standard output)
 Values of CAI and PHX analyses derived from different genomes cannot be simply compared because these values are based on highly expressed genes in the genomes.
 
 
-== Detecting translational selection ==
-In some bacteria exhibiting no evidence of translational selection on codon usage, highly expressed genes do not have unusual codon usage, and thus codon usage cannot be used to predict gene expression levels. [[http://www.ncbi.nlm.nih.gov/pubmed/17038449|(Henry I and Sharp PM, 2006)]]
+##### Detecting translational selection 
+In some bacteria exhibiting no evidence of translational selection on codon usage, highly expressed genes do not have unusual codon usage, and thus codon usage cannot be used to predict gene expression levels. [(Henry I and Sharp PM, 2006)](https://pubmed.ncbi.nlm.nih.gov/17038449/)
 
-S_value (http://rest.g-language.org/help/S_value) calculates the strength of translationally selected codon usage bias (S) [[http://www.ncbi.nlm.nih.gov/pubmed/15728743|(Sharp PM et al., 2005)]]. Fast-growing bacteria tend to have more rRNA/tRNA genes and higher S-values. For example, S-values are higher in //E.coli// (http://rest.g-language.org/ecoli/S_value) and //Bacillus subtilis// (http://rest.g-language.org/bsub/S_value) than in //B.burgdorferi// (http://rest.g-language.org/bbur/S_value) and //M.genitalium// (http://rest.g-language.org/mgen/S_value).
+S_value (http://rest.g-language.org/help/S_value) calculates the strength of translationally selected codon usage bias (S) [(Sharp PM et al., 2005)](https://pubmed.ncbi.nlm.nih.gov/15728743/). Fast-growing bacteria tend to have more rRNA/tRNA genes and higher S-values. For example, S-values are higher in *E.coli* (http://rest.g-language.org/ecoli/S_value) and *Bacillus subtilis* (http://rest.g-language.org/bsub/S_value) than in *B.burgdorferi* (http://rest.g-language.org/bbur/S_value) and *M.genitalium* (http://rest.g-language.org/mgen/S_value).
 
 
-== Multivariate analyses of codon usage data ==
+##### Multivariate analyses of codon usage data 
 Multivariate analysis methods, such as correspondence analysis (COA) and principal component analysis (PCA), are often used to identify gene features contributing to the variations in synonymous codon usage among genes.
 
-Of the existing COA methods, Within-group Correspondence Analysis (WCA) performs best because it does not mask variation in synonymous codon usage caused by amino acid composition and codon degeneracy [[http://www.ncbi.nlm.nih.gov/pubmed/18940873|(Suzuki H et al., 2008)]].
+Of the existing COA methods, Within-group Correspondence Analysis (WCA) performs best because it does not mask variation in synonymous codon usage caused by amino acid composition and codon degeneracy [(Suzuki H et al., 2008)](https://pubmed.ncbi.nlm.nih.gov/18940873/).
 
 codon_mva (http://rest.g-language.org/help/codon_mva) performs WCA of codon usage data for a given genome, and analyzes correlations between the WCA axes and various gene parameters (e.g. Laa, aroma, gravy, mmw, gcc3, gtc3, and P2). In the WCA plots, the first four axes (Comp1 to Comp4) obtained by WCA are shown in y-axes, and the gene features (e.g. gcc3 and gtc3) having the largest absolute correlation coefficients (|r|) are shown in x-axes. 
 
-  * For //E.coli// (http://rest.g-language.org/ecoli/codon_mva), Comp1 (20.8% of variation) is correlated with gcc3 (G+C content at 3rd codon position) (r = 0.70). Comp2 (9.9% of variation) clearly separates highly expressed genes (red circles) from the other genes (black crosses) (the mean absolute standard score for highly expressed genes, z = 3.14), suggesting that translational selection is acting on synonymous codon usage.
+  * For *E.coli* (http://rest.g-language.org/ecoli/codon_mva), Comp1 (20.8% of variation) is correlated with gcc3 (G+C content at 3rd codon position) (r = 0.70). Comp2 (9.9% of variation) clearly separates highly expressed genes (red circles) from the other genes (black crosses) (the mean absolute standard score for highly expressed genes, z = 3.14), suggesting that translational selection is acting on synonymous codon usage.
 
-  * For //B.burgdorferi// (http://rest.g-language.org/bbur/codon_mva), Comp1 is correlated with gtc3 (G+T content at 3rd codon position) (r = 0.96), and it clearly separates genes located on leading and lagging strands of DNA replication. Intragenomic variation in GC skew (http://rest.g-language.org/bbur/gcskew) and AT skew (http://rest.g-language.org/bbur/gcskew/at=1) presumably reflects strand-specific mutational bias.
+  * For *B.burgdorferi* (http://rest.g-language.org/bbur/codon_mva), Comp1 is correlated with gtc3 (G+T content at 3rd codon position) (r = 0.96), and it clearly separates genes located on leading and lagging strands of DNA replication. Intragenomic variation in GC skew (http://rest.g-language.org/bbur/gcskew) and AT skew (http://rest.g-language.org/bbur/gcskew/at=1) presumably reflects strand-specific mutational bias.
 
-  * For //M.genitalium// (http://rest.g-language.org/mgen/codon_mva), Comp1 is correlated with gcc3 (r = 0.96). Intragenomic variation in G+C content mostly reflects the existence of regions with anomalous nucleotide composition, putatively acquired by horizontal transfer. The exception to this is //M.genitalium//, in which intragenomic G+C variation is continuous along the genome (http://rest.g-language.org/mgen/gcwin).
+  * For *M.genitalium* (http://rest.g-language.org/mgen/codon_mva), Comp1 is correlated with gcc3 (r = 0.96). Intragenomic variation in G+C content mostly reflects the existence of regions with anomalous nucleotide composition, putatively acquired by horizontal transfer. The exception to this is *M.genitalium*, in which intragenomic G+C variation is continuous along the genome (http://rest.g-language.org/mgen/gcwin).
 
 http://rest.g-language.org/mgen/codon_mva/output=stdout (standard output)
 shows the contribution of each axis (%), the mean absolute standard score (z-score) for highly expressed genes on each axis, and the absolute correlation coefficient (|r|) between each axis and each gene parameter (e.g. Laa, aroma, gravy, mmw, gcc3, gtc3, and P2).
 
-Of the five codon usage data (R0-R4), only R4 is independent of all three biases (gene length, amino acid composition, and codon degeneracy). Indeed, Principal Component Analysis (PCA) of R4 data (PCA-R4) performs best because it is not affected by any of these biases [[http://www.ncbi.nlm.nih.gov/pubmed/16289058|(Suzuki H et al., 2005)]]. http://rest.g-language.org/mgen/codon_mva/method=pca/data=R4 performs PCA-R4 for //M.genitalium// (mgen).
+Of the five codon usage data (R0-R4), only R4 is independent of all three biases (gene length, amino acid composition, and codon degeneracy). Indeed, Principal Component Analysis (PCA) of R4 data (PCA-R4) performs best because it is not affected by any of these biases [(Suzuki H et al., 2005)](https://pubmed.ncbi.nlm.nih.gov/16289058/). http://rest.g-language.org/mgen/codon_mva/method=pca/data=R4 performs PCA-R4 for *M.genitalium* (mgen).
