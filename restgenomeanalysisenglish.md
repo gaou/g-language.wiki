@@ -74,21 +74,29 @@ prints taxonomic information where '0' indicates 'all' taxonomic ranks, and taxo
 http://rest.g-language.org/plasmidf/repB
 
 G-language assigns a FEATURE number and CDS number to each gene. For example, *repB* gene has a FEATURE number of 110 and CDS number of 35.
+```
   'feature' => 110,
   'cds' => 35,
+```
 
 As shown below, the genome coordinate for *repB* gene is 36643..37620, and its direction (either direct or complement) is complement.
+```
   'start' => '36643'
   'end' => '37620',
   'direction' => 'complement',
+```
 
 Functional annotations for *repB* gene are
+```
   'product' => 'replication initiator protein',
   'note' => 'binds to repeated iterons in RepFIB',
+```
 
 Gene IDs for *repB* gene are
+```
   'protein_id' => 'NP_061412.1',
   'db_xref' => 'GI:9507746	GeneID:1263561',
+```
 
 G-Links (http://link.g-language.org/) collects related information from multiple databases (e.g. GO, KEGG, Pfam, PubMed, and UniProtKB) to a given gene with gene IDs or nucleotide/amino acid sequences.
   * http://link.g-language.org/NP_061412.1
@@ -111,8 +119,9 @@ shows product names of all genes.
 http://rest.g-language.org/plasmidf/product=replication/product
 show product names of genes containing "replication" in the product feature tag.
 
-== Output sequence data in FASTA format ==
-For //E.coli// O157:H7 str. Sakai plasmid pOSAK1 (NC_002127),
+##### Output sequence data in FASTA format 
+For *E.coli* O157:H7 str. Sakai plasmid pOSAK1 (NC_002127),  
+
   * [[http://rest.g-language.org/NC_002127/*/translation]] (shows amino acid sequence of all proteins. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.faa|NC_002127.faa]])
   * [[http://rest.g-language.org/NC_002127/*/get_geneseq]] (shows nucleotide sequence of all genes. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.ffn|NC_002127.ffn]])
   * http://rest.g-language.org/NC_002127/seq (shows nucleotide sequence of the genome. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.fna|NC_002127.fna]])
@@ -126,16 +135,20 @@ For *E.coli* str. K-12 substr. MG1655 chromosome (NC_000913),
 
 
 # Pattern searches 
-The [[http://www.g-language.org/documentation/1.9.0/lib/G/Seq/PatSearch.html|PatSearch]] class is a collection of sequence analysis methods related to pattern searches for oligonucleotides, including [[http://rest.g-language.org/help/oligomer_search|oligomer_search]] and [[http://rest.g-language.org/help/palindrome|palindrome]]. For example, you can search an [[https://en.wikipedia.org/wiki/Inverted_repeat#Palindrome_vs._inverted_repeat|inverted repeat]] (5' TTACGnnnnnnCGTAA 3') and palindrome (5' TTACGCGTAA 3') as follows.
+The [PatSearch](https://www.g-language.org/documentation/1.9.0/lib/G/Seq/PatSearch.html) class is a collection of sequence analysis methods related to pattern searches for oligonucleotides, including [oligomer_search](https://rest.g-language.org/help/oligomer_search) and [palindrome](https://rest.g-language.org/help/palindrome). For example, you can search an [inverted repeat](https://en.wikipedia.org/wiki/Inverted_repeat#Palindrome_vs._inverted_repeat) (5' TTACGnnnnnnCGTAA 3') and palindrome (5' TTACGCGTAA 3') as follows.
 
 For *E.coli* (ecoli),
 http://rest.g-language.org/ecoli/oligomer_search/TTACGCGTAA
 searches for an oligomer "TTACGCGTAA" and returns list of positions where oligomers are found as follows.
+```
   209570,1164188,1443204,1934579,2167198,2919269,4203297
+```
 
 http://rest.g-language.org/ecoli/oligomer_search/TTACGnnnnnnCGTAA/return=both
 searches for an inverted repeat "TTACGnnnnnnCGTAA" and returns both positions and oligomers as follows.
+```
   843936,ttacgaaacagcgtaa,3112312,ttacgcacaggcgtaa
+```
 
 Oligomer can be specified using degenerate code (e.g. "grtggngg") or regular expressions (e.g. "g[ag]tgg[a-z]gg").
 
@@ -144,7 +157,7 @@ searches 10-bp or longer palindrome sequences in plasmid F (plasmidf)
 
 
 # Sequence conservation 
-Shannon information theory has been used to identify conserved regions such as transcription factor binding sites and Shine-Dalgarno/Kozak sequences for ribosome binding sites. [[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|(Arakawa K et al., 2008)]]
+Shannon information theory has been used to identify conserved regions such as transcription factor binding sites and Shine-Dalgarno/Kozak sequences for ribosome binding sites. [(Arakawa K et al., 2008)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)
 
 For *E.coli* (ecoli),
 http://rest.g-language.org/ecoli/base_entropy
@@ -159,10 +172,10 @@ calculates and graphs the sequence conservation in regions around the "start" co
 
 
 # Replication strand analysis 
-The excess of G over C and T over A in the leading strand of DNA replication relative to the lagging strand is observed in many bacteria, and this is thought to reflect strand-specific mutational bias. [[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|(Arakawa K et al., 2008)]]
+The excess of G over C and T over A in the leading strand of DNA replication relative to the lagging strand is observed in many bacteria, and this is thought to reflect strand-specific mutational bias. [(Arakawa K et al., 2008)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)
 
 http://rest.g-language.org/ecoli/gcskew
-calculates and graphs GC skew (C-G)/(C+G) for //E.coli// (ecoli). Replication origin and terminus are located around the GC skew shift points.
+calculates and graphs GC skew (C-G)/(C+G) for *E.coli* (ecoli). Replication origin and terminus are located around the GC skew shift points.
 
 As shown in manual of gcskew analysis method (http://rest.g-language.org/help/gcskew), default parameters are 10,000-bp window size (window=10000), and graph output and display (output=show).
 
@@ -179,12 +192,12 @@ http://rest.g-language.org/ecoli/gcskew/cumulative=1
 calculates cumulative GC skew. Cumulative graph of GC skew is used to clarify the shift points, where the maximum and minimum points correspond to the replication origin and terminus (3.9e+06 bp and 1.5e+06 bp), respectively.
 
 http://rest.g-language.org/ecoli/gcsi
-calculates the [[http://www.iab.keio.ac.jp/jp/content/view/300/141/|GC Skew Index (GCSI)]] to quantify the degree of GC Skew. //E.coli// genome has GCSI of 0.09666.
+calculates the [GC Skew Index (GCSI)](http://www.iab.keio.ac.jp/) to quantify the degree of GC Skew. //E.coli// genome has GCSI of 0.09666.
 
 http://rest.g-language.org/ecoli/find_ori_ter
 predicts the replication origin and terminus based on the vertices of cumulative skew graphs.
 
-[[http://rest.g-language.org/help/rep_ori_ter|rep_ori_ter]] gets the position of replication origin and terminus by several means. For example, http://rest.g-language.org/ecoli/rep_ori_ter retrieves the position of replication origin (3924034) and terminus (1588773) in //E.coli// genome (ecoli) from the databases. If the positions of origin or terminus cannot be found in the databases, rep_ori_ter calls [[http://rest.g-language.org/help/find_ori_ter|find_ori_ter]] method.
+[rep_ori_ter](https://rest.g-language.org/help/rep_ori_ter) gets the position of replication origin and terminus by several means. For example, http://rest.g-language.org/ecoli/rep_ori_ter retrieves the position of replication origin (3924034) and terminus (1588773) in *E.coli* genome (ecoli) from the databases. If the positions of origin or terminus cannot be found in the databases, rep_ori_ter calls [find_ori_ter](https://rest.g-language.org/help/find_ori_ter) method.
 
 http://rest.g-language.org/ecoli/genomicskew
 calculates the GC skew in different regions of the given genome (whole genome, coding regions, intergenic regions, and third codon positions).
@@ -200,17 +213,17 @@ finds iteron (5'-TGAGGG G/A C/T-3') in both strands of plasmids.
 
 # Nucleotide composition analysis 
 ##### G+C content along the genome 
-Genomic G+C content (G+C)/(A+T+G+C) is correlated with a number of factors including genome size, aerobiosis, optimal growth temperature, and free-living lifestyle [[http://www.ncbi.nlm.nih.gov/pubmed/20838593|(Hildebrand F et al., 2010)]]. To identify genomic islands (clusters of foreign genes), intragenomic variation in G+C content is computed using sliding windows [[http://www.ncbi.nlm.nih.gov/pubmed/11435108|(Karlin S., 2001)]].
+Genomic G+C content (G+C)/(A+T+G+C) is correlated with a number of factors including genome size, aerobiosis, optimal growth temperature, and free-living lifestyle [(Hildebrand F et al., 2010)](https://pubmed.ncbi.nlm.nih.gov/20838593/). To identify genomic islands (clusters of foreign genes), intragenomic variation in G+C content is computed using sliding windows [(Karlin S., 2001)](https://pubmed.ncbi.nlm.nih.gov/11435108/).
 
 http://rest.g-language.org/mgen/gcwin
-calculates and graphs the GC content along the genome of //Mycoplasma genitalium// (mgen).
+calculates and graphs the GC content along the genome of *Mycoplasma genitalium* (mgen).
 
 http://rest.g-language.org/mgen/gcwin/window=1000
 uses 1,000-bp window size instead of the default 10,000-bp window size.
 
 
 ##### Oligonucleotide composition analysis 
-Each organism has its characteristic “genomic signature” defined as the ratios between the observed and expected frequencies of oligonucleotides (di-, tri-, and tetranucleotides). The genomic signature has been applied to taxonomic classification and predicting plasmid hosts [[http://www.ncbi.nlm.nih.gov/pubmed/22966151|(Teeling H and Glöckner FO, 2012)]][[http://www.ncbi.nlm.nih.gov/pubmed/10430917|(Campbell A et al., 1999)]][[http://www.ncbi.nlm.nih.gov/pubmed/18953039|(Suzuki H et al., 2008)]][[http://www.ncbi.nlm.nih.gov/pubmed/20851899|(Suzuki H et al., 2010)]].
+Each organism has its characteristic “genomic signature” defined as the ratios between the observed and expected frequencies of oligonucleotides (di-, tri-, and tetranucleotides). The genomic signature has been applied to taxonomic classification and predicting plasmid hosts [(Teeling H and Glöckner FO, 2012)](https://pubmed.ncbi.nlm.nih.gov/22966151/)[(Campbell A et al., 1999)](https://pubmed.ncbi.nlm.nih.gov/10430917/)[(Suzuki H et al., 2008)](https://pubmed.ncbi.nlm.nih.gov/18953039/)[(Suzuki H et al., 2010)](https://pubmed.ncbi.nlm.nih.gov/20851899/).
 
 For *M.genitalium* (mgen),
 http://rest.g-language.org/mgen/signature
