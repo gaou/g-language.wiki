@@ -122,10 +122,11 @@ show product names of genes containing "replication" in the product feature tag.
 ##### Output sequence data in FASTA format 
 For *E.coli* O157:H7 str. Sakai plasmid pOSAK1 (NC_002127),  
 
-  * [[http://rest.g-language.org/NC_002127/*/translation]] (shows amino acid sequence of all proteins. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.faa|NC_002127.faa]])
-  * [[http://rest.g-language.org/NC_002127/*/get_geneseq]] (shows nucleotide sequence of all genes. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.ffn|NC_002127.ffn]])
-  * http://rest.g-language.org/NC_002127/seq (shows nucleotide sequence of the genome. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.fna|NC_002127.fna]])
-  * [[http://rest.g-language.org/NC_002127/output]] (output the genome data in GenBank format. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.gbk|NC_002127.gbk]])
+  * [[http://rest.g-language.org/NC_002127/*/translation]] (shows amino acid sequence of all proteins. 
+   [NC_002127.faa](ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.faa)
+  * [[http://rest.g-language.org/NC_002127/*/get_geneseq]] (shows nucleotide sequence of all genes. [NC_002127.ffn](ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.ffn)
+  * http://rest.g-language.org/NC_002127/seq (shows nucleotide sequence of the genome. [NC_002127.fna](ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.fna)
+  * [[http://rest.g-language.org/NC_002127/output]] (output the genome data in GenBank format. [NC_002127.gbk](ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_O157_H7_uid57781/NC_002127.gbk)
 
 ##### Retrieving rRNA genes 
 For *E.coli* str. K-12 substr. MG1655 chromosome (NC_000913),
@@ -248,16 +249,16 @@ http://rest.g-language.org/mgen/bui/tag=start
 shows start positions of CDS in the genome. Values for the tag= option can be 'start', 'end', 'gene', 'product', 'locus_tag', 'protein_id', 'db_xref', and so on.
 
 
-====== Amino acid usage analysis ======
-== Amino acid frequency ==
-For //M.genitalium// (mgen), absolute frequencies (data=A0) and relative frequencies (data=A1) of amino acids summed across all proteins are given by
+# Amino acid usage analysis 
+##### Amino acid frequency 
+For *M.genitalium* (mgen), absolute frequencies (data=A0) and relative frequencies (data=A1) of amino acids summed across all proteins are given by
   * http://rest.g-language.org/mgen/codon_compiler/output=stdout/data=A0
   * http://rest.g-language.org/mgen/codon_compiler/output=stdout/data=A1
 
 
-== Amino Acid Usage Indices (aaui) ==
+##### Amino Acid Usage Indices (aaui) 
 http://rest.g-language.org/mgen/aaui
-calculates the following amino acid usage indices for proteins in //M.genitalium// (mgen).
+calculates the following amino acid usage indices for proteins in *M.genitalium* (mgen).
   * Laa: length in amino acids
   * ndaa: number of different amino acids
   * aroma: relative frequency of aromatic amino acids
@@ -265,17 +266,17 @@ calculates the following amino acid usage indices for proteins in //M.genitalium
   * mmw: mean molecular weight
 
 
-== Multivariate analyses of amino acid usage ==
-Multivariate statistical methods such as correspondence analysis (COA) have been used to identify major sources of variation in amino acid usage among proteins [[http://www.ncbi.nlm.nih.gov/pubmed/8065933|(Lobry JR et al., 1994)]][[http://www.ncbi.nlm.nih.gov/pubmed/11965430|(Zavala A et al., 2002)]].
+##### Multivariate analyses of amino acid usage 
+Multivariate statistical methods such as correspondence analysis (COA) have been used to identify major sources of variation in amino acid usage among proteins [(Zavala A et al., 2002)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)[(Lobry JR et al., 1994)](https://pubmed.ncbi.nlm.nih.gov/8065933/)[(Zavala A et al., 2002)](https://pubmed.ncbi.nlm.nih.gov/11965430/).
 For example,
 http://rest.g-language.org/mgen/codon_mva/method=coa/data=A0
 performs COA of amino acid usage for M.genitalium (mgen) proteome. The first axis is correlated with protein hydrophobicity (gravy), and it discriminated integral membrane proteins from the others.
 
 
-====== Codon usage analysis ======
-Synonymous codon usage varies both between organisms and among genes within a genome, and arises due to differences in G+C content, replication strand skew, or gene expression levels. Thus, synonymous codon usage analysis provides a way to identify horizontally transferred or highly expressed genes. [[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|(Arakawa K et al., 2008)]]
+# Codon usage analysis 
+Synonymous codon usage varies both between organisms and among genes within a genome, and arises due to differences in G+C content, replication strand skew, or gene expression levels. Thus, synonymous codon usage analysis provides a way to identify horizontally transferred or highly expressed genes. [(Arakawa K et al., 2008)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)
 
-== Representation of codon usage data ==
+##### Representation of codon usage data 
 Different kinds of representations of codon usage data (termed here R0-R4) have been used in codon usage studies.
   * R0: absolute codon frequency (or codon count).
   * R1: relative codon frequency in a complete sequence.
@@ -293,14 +294,14 @@ For plasmid F (plasmidf), codon usage data R0-R4 for all genes are graphically s
 http://rest.g-language.org/plasmidf/codon_compiler/data=R0/output=stdout (standard output)
 
 http://rest.g-language.org/plasmidf/codon_compiler/data=R0/output=stdout/id=FEATURE110
-calculates codon counts for //repB// gene ('feature' => 110) accessible at http://rest.g-language.org/plasmidf/repB
+calculates codon counts for *repB* gene ('feature' => 110) accessible at http://rest.g-language.org/plasmidf/repB
 
 
-== Synonymous codon usage diversity ==
+##### Synonymous codon usage diversity 
 The mean distance (Dmean) between all pairs of genes can be used to measure the level of diversity in synonymous codon usage among genes [[http://www.ncbi.nlm.nih.gov/pubmed/19480720|(Suzuki H et al., 2009)]]. http://rest.g-language.org/plasmidf/Dmean calculates the Dmean value for plasmid F (plasmidf).
 
 
-== Synonymous codon usage evenness ==
+##### Synonymous codon usage evenness 
 Several measures have been used to estimate the degree of deviation from equal usage of synonymous codons, including [[http://www.ncbi.nlm.nih.gov/pubmed/9732453|ENC (Effective Number of Codons), SCS (Scaled Chi-Square), CBI (Codon Bias Index), ICDI (Intrinsic Codon Deviation Index)]], and [[http://www.ncbi.nlm.nih.gov/pubmed/18350114|Ew (weighted sum of relative entropy)]]. Ew ranges from 0 (maximum bias) to 1 (no bias). Ew takes into account all three aspects of amino acid usage (i.e., the number of different amino acids, their relative frequency, and their codon degeneracy), and indeed is little affected by amino acid usage biases [[http://www.ncbi.nlm.nih.gov/pubmed/15194186|(Suzuki H et al., 2004)]].
 
 For plasmid F (plasmidf), values of ENC, SCS, CBI, ICDI, and Ew for each gene are calculated by
