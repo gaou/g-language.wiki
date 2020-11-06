@@ -44,7 +44,7 @@ http://useG.jp/help/gcskew
 
 ##### 参考URL 
   * [REST Service for G-language System](https://github.com/gaou/g-language/wiki/restaurog) (英語版チュートリアル)
-  * [[http://www.iab.keio.ac.jp/jp/content/view/413/141/|ゲノム解析統合環境 G-language Systemのウェブサービス]] (論文紹介)
+  * [ゲノム解析統合環境 G-language Systemのウェブサービス](http://www.iab.keio.ac.jp/) (論文紹介)
   * http://rest.g-language.org/method_list/gb (データアクセス手法の一覧)
   * http://rest.g-language.org/method_list/ (データ解析手法の一覧)
   * http://rest.g-language.org/organism_list/ (利用可能なゲノムの一覧)
