@@ -158,10 +158,10 @@ http://rest.g-language.org/plasmidf/product=replication/product
 
 ##### FASTA形式で配列を出力 
 大腸菌 (NC_000913) の配列をFASTA形式で出力するには以下のようにします。
-  * [[http://rest.g-language.org/NC_000913/*/translation]] (全タンパク質のアミノ酸配列. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.faa](NC_000913.faa)に相当)
-  * [[http://rest.g-language.org/NC_000913/*/get_geneseq]] (全遺伝子の塩基配列. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.ffn|NC_000913.ffn]]に相当)
-  * http://rest.g-language.org/NC_000913/seq (ゲノム塩基配列. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.fna|NC_000913.fna]]に相当)
-  * [[http://rest.g-language.org/NC_000913/output]] (ゲノムをGenbank形式で出力. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.gbk|NC_000913.gbk]]に相当)
+  * [[http://rest.g-language.org/NC_000913/*/translation]] (全タンパク質のアミノ酸配列. [NC_000913.faa](ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.faa)に相当)
+  * [[http://rest.g-language.org/NC_000913/*/get_geneseq]] (全遺伝子の塩基配列. [NC_000913.ffn](ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.ffn)に相当)
+  * http://rest.g-language.org/NC_000913/seq (ゲノム塩基配列. [NC_000913.fna](ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.fna)に相当)
+  * [[http://rest.g-language.org/NC_000913/output]] (ゲノムをGenbank形式で出力. [NC_000913.gbk](ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.gbk)に相当)
 
 
 ##### rRNA遺伝子の情報の取得 
@@ -172,7 +172,7 @@ http://rest.g-language.org/plasmidf/product=replication/product
 
 
 # パターン検索 
-塩基配列のパターン検索を実行する関数群[[http://www.g-language.org/documentation/1.9.0/lib/G/Seq/PatSearch.html|(PatSearch)]]として、[[http://rest.g-language.org/help/oligomer_search|oligomer_search]]関数や[[http://rest.g-language.org/help/palindrome|palindrome]]関数が用意されています。例えば、[[https://en.wikipedia.org/wiki/Inverted_repeat#Palindrome_vs._inverted_repeat|inverted repeat]] (5' TTACGnnnnnnCGTAA 3')とパリンドローム配列 (5' TTACGCGTAA 3')を検索する方法は以下の通りです。
+塩基配列のパターン検索を実行する関数群[(PatSearch)](https://www.g-language.org/documentation/1.9.0/lib/G/Seq/PatSearch.html)として、[[http://rest.g-language.org/help/oligomer_search|oligomer_search]]関数や[palindrome](https://rest.g-language.org/help/oligomer_search)関数が用意されています。例えば、[inverted repeat](https://en.wikipedia.org/wiki/Inverted_repeat#Palindrome_vs._inverted_repeat) (5' TTACGnnnnnnCGTAA 3')とパリンドローム配列 (5' TTACGCGTAA 3')を検索する方法は以下の通りです。
 
 大腸菌ゲノム (ecoli) でオリゴマー TTACGCGTAA が存在する位置を調べるには
 http://rest.g-language.org/ecoli/oligomer_search/TTACGCGTAA
@@ -192,7 +192,7 @@ http://rest.g-language.org/plasmidf/palindrome/shortest=10
 
 
 # コンセンサス解析 
-転写開始点やリボソーム結合部位 (原核生物のShine Dalgarno配列や真核生物のKozak配列) といったコンセンサス配列の保存度を解析するのに、情報理論のエントロピー (entropy) が利用されています [[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|(Arakawa K et al., 2008)]]。エントロピーは、4つの塩基 (A, T, G, C) が均等に出現する場合に最大値の2を示し、1つの塩基だけが出現する場合に最小値の0を示します。
+転写開始点やリボソーム結合部位 (原核生物のShine Dalgarno配列や真核生物のKozak配列) といったコンセンサス配列の保存度を解析するのに、情報理論のエントロピー (entropy) が利用されています [(Arakawa K et al., 2008)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)。エントロピーは、4つの塩基 (A, T, G, C) が均等に出現する場合に最大値の2を示し、1つの塩基だけが出現する場合に最小値の0を示します。
 
 大腸菌 (ecoli) で開始コドン周辺のエントロピーを計算するには
 http://rest.g-language.org/ecoli/base_entropy
@@ -211,7 +211,7 @@ http://rest.g-language.org/ecoli/base_entropy
 
 
 # DNA複製系の解析 
-複製鎖間の変異圧や選択圧の違いにより、リーディング鎖はGとTの塩基が過剰に、ラギング鎖はCとAの塩基が過剰になると考えられています [[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|(Arakawa K et al., 2008)]]。
+複製鎖間の変異圧や選択圧の違いにより、リーディング鎖はGとTの塩基が過剰に、ラギング鎖はCとAの塩基が過剰になると考えられています [(Arakawa K et al., 2008)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)。
 
 大腸菌 (ecoli) ゲノムでGC skew (C-G)/(C+G) を計算するには
 http://rest.g-language.org/ecoli/gcskew
@@ -236,7 +236,7 @@ http://rest.g-language.org/ecoli/gcskew/cumulative=1
 と入力します。
 ゲノムの座標3.9(Mbp)と1.5(Mbp)は、累積GC skewが最大値と最小値をとり、DNA複製の開始点と終止点に対応しています。
 
-累積GC skewの明瞭さの程度を測る [[http://www.iab.keio.ac.jp/jp/content/view/300/141/|GC Skew Index (GCSI)]] を計算するには、
+累積GC skewの明瞭さの程度を測る[GC Skew Index (GCSI)](http://www.iab.keio.ac.jp/) を計算するには、
 http://rest.g-language.org/ecoli/gcsi
 と入力します。大腸菌ゲノムではGCSI = 0.09666を示します。
 
@@ -263,7 +263,7 @@ http://rest.g-language.org/plasmidf/find_iteron
 
 # 塩基組成の解析 
 ##### ゲノム領域毎のG+C含量の解析 ==
-ゲノムのG+C含量 (G+C)/(A+T+G+C) は、様々な因子（ゲノムサイズ、酸素要求性、窒素利用能、生育温度、自由生活性か否か等）と相関を示します [[http://www.ncbi.nlm.nih.gov/pubmed/20838593|(Hildebrand F et al., 2010)]]。ゲノム内のG+C含量の変動は、外来性遺伝子クラスター (genomic islands) の検出に利用されています [[http://www.ncbi.nlm.nih.gov/pubmed/11435108|(Karlin S., 2001)]]。
+ゲノムのG+C含量 (G+C)/(A+T+G+C) は、様々な因子（ゲノムサイズ、酸素要求性、窒素利用能、生育温度、自由生活性か否か等）と相関を示します [(Hildebrand F et al., 2010)](https://pubmed.ncbi.nlm.nih.gov/20838593/)。ゲノム内のG+C含量の変動は、外来性遺伝子クラスター (genomic islands) の検出に利用されています [(Karlin S., 2001)](https://pubmed.ncbi.nlm.nih.gov/11435108/)。
 
 Mycoplasma genitalium (mgen) ゲノムで領域毎にG+C含量を計算するには
 http://rest.g-language.org/mgen/gcwin
@@ -274,7 +274,7 @@ http://rest.g-language.org/mgen/gcwin/window=1000
 
 
 ##### オリゴヌクレオチド組成の解析 
-Genomic signatureは、オリゴヌクレオチド (2連続塩基や3連続塩基) の観測度数/期待度数と定義されます。Genomic signatureは、生物のDNA複製・修復系に特異的な変異圧により決定されると考えられ、生物の分類やプラスミドの宿主予測に利用されています [[http://www.ncbi.nlm.nih.gov/pubmed/10430917|(Campbell A et al., 1999)]][[http://www.ncbi.nlm.nih.gov/pubmed/18953039|(Suzuki H et al., 2008)]][[http://www.ncbi.nlm.nih.gov/pubmed/20851899|(Suzuki H et al., 2010)]]。
+Genomic signatureは、オリゴヌクレオチド (2連続塩基や3連続塩基) の観測度数/期待度数と定義されます。Genomic signatureは、生物のDNA複製・修復系に特異的な変異圧により決定されると考えられ、生物の分類やプラスミドの宿主予測に利用されています [(Campbell A et al., 1999)](https://pubmed.ncbi.nlm.nih.gov/10430917/)[(Suzuki H et al., 2008)](https://pubmed.ncbi.nlm.nih.gov/18953039/)[(Suzuki H et al., 2010)](https://pubmed.ncbi.nlm.nih.gov/20851899/)。
 
 M. genitalium (mgen) ゲノムの2連続塩基組成を計算するには
 http://rest.g-language.org/mgen/signature
@@ -322,11 +322,11 @@ http://rest.g-language.org/mgen/aaui
 
 
 ##### アミノ酸使用データの多変量解析 
-タンパク質間のアミノ酸使用の変動要因を同定するために、多変量解析手法 (対応分析や主成分分析) が利用されています[[http://www.ncbi.nlm.nih.gov/pubmed/8065933|(Lobry JR et al., 1994)]][[http://www.ncbi.nlm.nih.gov/pubmed/11965430|(Zavala A et al., 2002)]]。例えば、M.genitalium (mgen) でアミノ酸使用データの対応分析を実行するには　http://rest.g-language.org/mgen/codon_mva/method=coa/data=A0　と入力します。第1軸はgravy (平均疎水度) と高い相関（r = 0.8585）を示し、内在性膜タンパク質 (integral membrane protein) と他のタンパク質を分ける軸と解釈できます。
+タンパク質間のアミノ酸使用の変動要因を同定するために、多変量解析手法 (対応分析や主成分分析) が利用されています[(Lobry JR et al., 1994)](https://pubmed.ncbi.nlm.nih.gov/8065933/)[(Zavala A et al., 2002)](https://pubmed.ncbi.nlm.nih.gov/11965430/)。例えば、M.genitalium (mgen) でアミノ酸使用データの対応分析を実行するには　http://rest.g-language.org/mgen/codon_mva/method=coa/data=A0　と入力します。第1軸はgravy (平均疎水度) と高い相関（r = 0.8585）を示し、内在性膜タンパク質 (integral membrane protein) と他のタンパク質を分ける軸と解釈できます。
 
 
 # コドン使用の解析 
-[[http://www.nig.ac.jp/museum/evolution/04.html|コドン使用]]は、生物間やゲノム内の遺伝子間で違いが認められ、複合的な要因（G+C含量、複製鎖間の違い、遺伝子発現量の違い）を反映します [[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|(Arakawa K et al., 2008)]]。コドン使用の情報は、水平伝播遺伝子や遺伝子発現量の予測に利用されています。
+[コドン使用](https://www.nig.ac.jp/museum/evolution/04.html)は、生物間やゲノム内の遺伝子間で違いが認められ、複合的な要因（G+C含量、複製鎖間の違い、遺伝子発現量の違い）を反映します [(Arakawa K et al., 2008)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)。コドン使用の情報は、水平伝播遺伝子や遺伝子発現量の予測に利用されています。
 
 ##### コドン使用頻度の解析 
 コドン使用データは以下のように様々な形で表現されます。
@@ -353,14 +353,13 @@ http://rest.g-language.org/plasmidf/codon_compiler/data=R0/output=stdout/id=FEAT
 
 
 ##### 同義コドン使用の多様度 
-遺伝子間の同義コドン使用の多様度測定に、遺伝子間の平均距離 (Dmean) を計算できます[[http://www.ncbi.nlm.nih.gov/pubmed/19480720|(Suzuki H et al., 2009)]]。
-例えば、Plasmid F (plasmidf) のDmeanを計算するには
+遺伝子間の同義コドン使用の多様度測定に、遺伝子間の平均距離 (Dmean) を計算できます[(Suzuki H et al., 2009)](https://pubmed.ncbi.nlm.nih.gov/19480720/)。例えば、Plasmid F (plasmidf) のDmeanを計算するには
 http://rest.g-language.org/plasmidf/Dmean
 と入力します。
 
 
 ##### 同義コドン使用の均等度 
-コドン均等使用からの逸脱度を測る測度として、[[http://www.ncbi.nlm.nih.gov/pubmed/9732453|ENC (Effective Number of Codons)、SCS (Scaled Chi-Square)、CBI (Codon Bias Index)、ICDI (Intrinsic Codon Deviation Index)]]、[[http://www.ncbi.nlm.nih.gov/pubmed/18350114|Ew (weighted sum of relative entropy)]]などが利用できます。例えば、Plasmid F (plasmidf) で各遺伝子のENC、SCS、CBI、ICDI、Ewを計算するには以下のように入力します。
+コドン均等使用からの逸脱度を測る測度として、[ENC (Effective Number of Codons)、SCS (Scaled Chi-Square)、CBI (Codon Bias Index)、ICDI (Intrinsic Codon Deviation Index)](https://pubmed.ncbi.nlm.nih.gov/9732453/)、[Ew (weighted sum of relative entropy)](https://pubmed.ncbi.nlm.nih.gov/18350114/)などが利用できます。例えば、Plasmid F (plasmidf) で各遺伝子のENC、SCS、CBI、ICDI、Ewを計算するには以下のように入力します。
   * http://rest.g-language.org/plasmidf/enc
   * http://rest.g-language.org/plasmidf/scs
   * http://rest.g-language.org/plasmidf/cbi
@@ -384,7 +383,7 @@ http://rest.g-language.org/ecoli/cai/tag=product
 
 P2は、コドン・アンチコドン相互作用の効率の指標となり、高発現遺伝子はP2値が高い (P2 > 0.7) ことが報告されています。
 
-Fopは、全コドンに占める適合コドン (optimal codon) の割合と定義され、0 (適合コドンなし) から1 (適合コドンのみ) までの値をとります。デフォルトでは、翻訳適合コドンが全ての種で同じと考えられる4種類のアミノ酸 (Phe, Tyr, Ile, Asn) [[http://www.ncbi.nlm.nih.gov/pubmed/15728743|(Sharp PM et al., 2005)]] のみを計算に含めます。
+Fopは、全コドンに占める適合コドン (optimal codon) の割合と定義され、0 (適合コドンなし) から1 (適合コドンのみ) までの値をとります。デフォルトでは、翻訳適合コドンが全ての種で同じと考えられる4種類のアミノ酸 (Phe, Tyr, Ile, Asn) [(Sharp PM et al., 2005)](https://pubmed.ncbi.nlm.nih.gov/15728743/) のみを計算に含めます。
 
 CAIは高発現遺伝子のコドン使用に類似しているほど値が1に近づきます。
 
@@ -395,9 +394,9 @@ http://rest.g-language.org/ecoli/phx/output=stdout
 CAIやPHX解析で得られた値は、ゲノム毎の高発現遺伝子に基づいているので、ゲノム間で単純に比較できないことに注意してください。
 
 ##### 翻訳選択 (Translational selection) の検出 
-コドン使用に翻訳の効率・正確度を高める自然選択 (Translational selection) が働かなくて、高発現遺伝子群と他の遺伝子群との間でコドン使用に差がないゲノムでは、コドン使用から遺伝子発現量を予測できないことに注意してください [[http://www.ncbi.nlm.nih.gov/pubmed/17038449|(Henry I and Sharp PM, 2006)]]。
+コドン使用に翻訳の効率・正確度を高める自然選択 (Translational selection) が働かなくて、高発現遺伝子群と他の遺伝子群との間でコドン使用に差がないゲノムでは、コドン使用から遺伝子発現量を予測できないことに注意してください [(Henry I and Sharp PM, 2006)](https://pubmed.ncbi.nlm.nih.gov/17038449/)。
 
-翻訳選択の程度を測るのに、[[http://www.ncbi.nlm.nih.gov/pubmed/15728743|S (Strength of selected codon usage bias)]]を利用できます。[[http://www.ncbi.nlm.nih.gov/pubmed/15728743|Sharp PM et al. (2005)]]が選んだ40個の高発現遺伝子群 (翻訳伸長因子とリボソームタンパク質; tufA, tsf, fusA, rplA-rplF, rplI-rplT, rpsB-rpsT) に基づいて、S値を計算するには
+翻訳選択の程度を測るのに、[S (Strength of selected codon usage bias)](https://pubmed.ncbi.nlm.nih.gov/15728743/)を利用できます。[Sharp PM et al. (2005)](https://pubmed.ncbi.nlm.nih.gov/15728743/)が選んだ40個の高発現遺伝子群 (翻訳伸長因子とリボソームタンパク質; tufA, tsf, fusA, rplA-rplF, rplI-rplT, rpsB-rpsT) に基づいて、S値を計算するには
 http://rest.g-language.org/ecoli/S_value/sharp=1
 と入力します。大腸菌 (ecoli) や枯草菌 (bsub) は高いS値を示す (翻訳選択が強い) のに対して、B.burgdorferi (bbur) や M.genitalium (mgen) は低いS値を示す (翻訳選択が弱い) ことを確認しましょう。増殖の速い菌は、rRNAとtRNAの遺伝子コピー数が多く、高いS値 (S > 1.0) を示す傾向があります[(Sharp PM et al., 2005)](https://pubmed.ncbi.nlm.nih.gov/15728743/)。
 
