@@ -47,11 +47,15 @@ NC_000913  Escherichia coli str. K-12 substr. MG1655 chromosome, complete genome
 ```
 
 Genome information (e.g. Length of Sequence and GC Content) is given by
+```
   http://rest.g-language.org/[ACCESSION]
+```
+
 For example, information for Escherichia coli genome (NC_000913) is given by
-http://rest.g-language.org/NC_000913
+http://rest.g-language.org/NC_000913  
 
 The following genomes can also be accessed with G-language preset names.
+```
   ACCESSION Genome                      (preset name)
   
   NC_000913 Escherichia coli K12 MG1655 (ecoli) 
@@ -62,11 +66,10 @@ The following genomes can also be accessed with G-language preset names.
   NC_001318 Borrelia burgdorferi B31    (bbur)
   NC_002483 Plasmid F                   (plasmidf)
   NC_001416 Enterobacteria phage lambda (lambda)
-
+```
 
 For *E.coli* (ecoli),
-http://rest.g-language.org/ecoli/TAXONOMY
-prints taxonomic information where '0' indicates 'all' taxonomic ranks, and taxonomic ranks 1, 2, 3, 4, and 5 correspond with domain, phylum, class, order, and family, respectively.
+http://rest.g-language.org/ecoli/TAXONOMY prints taxonomic information where '0' indicates 'all' taxonomic ranks, and taxonomic ranks 1, 2, 3, 4, and 5 correspond with domain, phylum, class, order, and family, respectively.
 
 
 # Gene information retrieval 
