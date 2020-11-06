@@ -236,7 +236,7 @@ http://rest.g-language.org/mgen/signature/wordlength=3
 calculates 3-mer signature.
 
 
-***** Base Usage Indices (bui) 
+##### Base Usage Indices (bui) 
 http://rest.g-language.org/mgen/bui
 calculates the following base usage indices for protein-coding sequences (CDS) in *M.genitalium* (mgen).
   * acgt: A + T + G + C
