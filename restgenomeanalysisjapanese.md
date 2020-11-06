@@ -158,7 +158,7 @@ http://rest.g-language.org/plasmidf/product=replication/product
 
 ##### FASTA形式で配列を出力 
 大腸菌 (NC_000913) の配列をFASTA形式で出力するには以下のようにします。
-  * [[http://rest.g-language.org/NC_000913/*/translation]] (全タンパク質のアミノ酸配列. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.faa|NC_000913.faa]]に相当)
+  * [[http://rest.g-language.org/NC_000913/*/translation]] (全タンパク質のアミノ酸配列. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.faa](NC_000913.faa)に相当)
   * [[http://rest.g-language.org/NC_000913/*/get_geneseq]] (全遺伝子の塩基配列. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.ffn|NC_000913.ffn]]に相当)
   * http://rest.g-language.org/NC_000913/seq (ゲノム塩基配列. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.fna|NC_000913.fna]]に相当)
   * [[http://rest.g-language.org/NC_000913/output]] (ゲノムをGenbank形式で出力. [[ftp://ftp.ncbi.nih.gov/genomes/Bacteria/Escherichia_coli_K_12_substr__MG1655_uid57779/NC_000913.gbk|NC_000913.gbk]]に相当)
