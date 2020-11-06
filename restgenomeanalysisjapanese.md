@@ -177,12 +177,16 @@ http://rest.g-language.org/plasmidf/product=replication/product
 大腸菌ゲノム (ecoli) でオリゴマー TTACGCGTAA が存在する位置を調べるには
 http://rest.g-language.org/ecoli/oligomer_search/TTACGCGTAA
 と入力します。出力結果は以下の通りです。
+```
   209570,1164188,1443204,1934579,2167198,2919269,4203297
+```
 
 inverted repeat: TTACGnnnnnnCGTAA を検索して、位置と配列の両方を表示させるには
 http://rest.g-language.org/ecoli/oligomer_search/TTACGnnnnnnCGTAA/return=both
 と入力します。出力結果は以下の通りです。
+```
   843936,ttacgaaacagcgtaa,3112312,ttacgcacaggcgtaa
+```
 
 ヘルプページ (http://rest.g-language.org/help/oligomer_search) にあるように、塩基の縮重コード表記("grtggngg")や正規表現("g[ag]tgg[a-z]gg")を使用できます。
 
