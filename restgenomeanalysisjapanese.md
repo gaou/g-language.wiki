@@ -34,7 +34,7 @@ http://useG.jp/ecoli/gcskew
 http://useG.jp/help/gcskew
 と入力します。
 
-手法の詳細は、[[http://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf|Arakawa K et al. (2008)]]を参照してください。
+手法の詳細は、[Arakawa K et al. (2008)](https://www.g-language.org/data/gaou/doc/GGG-1-2008proof.pdf)を参照してください。
 
 
 ##### 基本URL 
@@ -393,13 +393,13 @@ CAIやPHX解析で得られた値は、ゲノム毎の高発現遺伝子に基�
 
 翻訳選択の程度を測るのに、[[http://www.ncbi.nlm.nih.gov/pubmed/15728743|S (Strength of selected codon usage bias)]]を利用できます。[[http://www.ncbi.nlm.nih.gov/pubmed/15728743|Sharp PM et al. (2005)]]が選んだ40個の高発現遺伝子群 (翻訳伸長因子とリボソームタンパク質; tufA, tsf, fusA, rplA-rplF, rplI-rplT, rpsB-rpsT) に基づいて、S値を計算するには
 http://rest.g-language.org/ecoli/S_value/sharp=1
-と入力します。大腸菌 (ecoli) や枯草菌 (bsub) は高いS値を示す (翻訳選択が強い) のに対して、B.burgdorferi (bbur) や M.genitalium (mgen) は低いS値を示す (翻訳選択が弱い) ことを確認しましょう。増殖の速い菌は、rRNAとtRNAの遺伝子コピー数が多く、高いS値 (S > 1.0) を示す傾向があります[[http://www.ncbi.nlm.nih.gov/pubmed/15728743|(Sharp PM et al., 2005)]]。
+と入力します。大腸菌 (ecoli) や枯草菌 (bsub) は高いS値を示す (翻訳選択が強い) のに対して、B.burgdorferi (bbur) や M.genitalium (mgen) は低いS値を示す (翻訳選択が弱い) ことを確認しましょう。増殖の速い菌は、rRNAとtRNAの遺伝子コピー数が多く、高いS値 (S > 1.0) を示す傾向があります[(Sharp PM et al., 2005)](https://pubmed.ncbi.nlm.nih.gov/15728743/)。
 
 多変量解析 (対応分析や主成分分析) により翻訳選択が働いたか否かを判定する方法を次に説明します。
 
 
 ##### コドン使用データの多変量解析 
-　遺伝子間の同義コドン使用の変動要因を同定するために、多変量解析手法である対応分析や主成分分析が用いられています。対応分析では、同義コドン使用の変動を覆い隠すバイアス (アミノ酸組成やコドン縮重度) の影響を受けない群内対応分析 (Within-group Correspondence Analysis; WCA) の利用が推奨されます[[http://www.ncbi.nlm.nih.gov/pubmed/18940873|(Suzuki H et al., 2008)]]。
+　遺伝子間の同義コドン使用の変動要因を同定するために、多変量解析手法である対応分析や主成分分析が用いられています。対応分析では、同義コドン使用の変動を覆い隠すバイアス (アミノ酸組成やコドン縮重度) の影響を受けない群内対応分析 (Within-group Correspondence Analysis; WCA) の利用が推奨されます[(Suzuki H et al., 2008)](https://pubmed.ncbi.nlm.nih.gov/18940873/)。
   * 大腸菌 (ecoli) でWCAを実行するには　http://rest.g-language.org/ecoli/codon_mva　と入力します。解析結果の散布図が表示されます。WCAで得られる第1軸〜第4軸の値 (Comp1 to Comp4) を縦軸に示し、縦軸との相関が最大の統計量 (gcc3, gtc3) を横軸に示しています。赤○は（リボソームタンパク質や翻訳伸長因子をコードする）高発現遺伝子群を、黒×は他の遺伝子群を示しています。第1軸 (寄与率20.8%) は、gcc3（コドン3文字目のG+C含量）と高い相関 (r = 0.70) を示し、「G+C含量を決定する変異圧の違いを表す軸」あるいは「ゲノムG+C含量の異なる生物種由来の水平伝播遺伝子群と他の遺伝子群を分ける軸」と解釈できます。第2軸 (寄与率9.9%) は、高発現遺伝子群の標準得点の平均値が大きい (z = 3.14) ので、「高発現遺伝子群と他の遺伝子群を分ける軸」と解釈できます。このことは、翻訳選択 (Translational selection) が働いたことを示唆します。なお、対応分析や主成分分析で得られる軸の符号は反転してもかまいません。
   * B. burgdorferi (http://rest.g-language.org/bbur/codon_mva) では、第1軸がgtc3 (コドン3文字目のG+T含量) と高い相関 (r = 0.96) を示し、遺伝子間の同義コドン使用の主たる変動要因は「複製鎖 (リーディング鎖とラギング鎖) 間の変異圧の違い」と解釈できます。G+T含量は、リーディング鎖で高く、ラギング鎖で低いからです。ゲノムのストランドバイアス (塩基組成の複製鎖間差) を GC skew (C-G)/(C+G) (http://rest.g-language.org/bbur/gcskew) と AT skew (A-T)/(A+T) (http://rest.g-language.org/bbur/gcskew/at=1) により確認しましょう。 
   * M. genitalium (http://rest.g-language.org/mgen/codon_mva) では、第1軸がgcc3 (コドン3文字目のG+C含量) と高い相関 (r = 0.96) を示し、遺伝子間の同義コドン使用の主たる変動要因は「ゲノム内の変異圧の違い」と解釈できます。ゲノムの領域毎のG+C含量 (http://rest.g-language.org/mgen/gcwin) の違いを確認しましょう。
@@ -409,7 +409,7 @@ http://rest.g-language.org/mgen/codon_mva/output=stdout
 と入力します。
 各軸の寄与率 (%) に加え、各軸と各統計量 (Laa, aroma, gravy, mmw, gcc3, gtc3, P2) の相関係数が出力されます。
 
-主成分分析 (Principal Component Analysis; PCA) では、同義コドン使用の変動を覆い隠すバイアス (配列の長さ、アミノ酸組成、コドン縮重度) に影響されないコドン使用データ (R4) の利用が推奨されます[[http://www.ncbi.nlm.nih.gov/pubmed/16289058|(Suzuki H et al., 2005)]]。
+主成分分析 (Principal Component Analysis; PCA) では、同義コドン使用の変動を覆い隠すバイアス (配列の長さ、アミノ酸組成、コドン縮重度) に影響されないコドン使用データ (R4) の利用が推奨されます[(Suzuki H et al., 2005)](https://pubmed.ncbi.nlm.nih.gov/16289058/)。
 M. genitalium (mgen) でR4データに対してPCAを実行するには
 http://rest.g-language.org/mgen/codon_mva/method=pca/data=R4
 と入力します。
