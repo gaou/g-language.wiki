@@ -129,7 +129,7 @@ repB遺伝子の領域は、ゲノムの座標 36643 (bp) から 37620 (bp) の�
   'db_xref' => 'GI:9507746	GeneID:1263561',
 ```
 
-[[http://www.g-language.org/wiki/restauro_ja|G-Links]] (http://link.g-language.org/) に遺伝子のIDを与えると、様々なデータベース (GO, KEGG, Pfam, PubMed, UniProtKB など) から情報を取得してくれます。
+[G-Links](https://github.com/gaou/g-language/wiki/G-Links)に遺伝子のIDを与えると、様々なデータベース (GO, KEGG, Pfam, PubMed, UniProtKB など) から情報を取得してくれます。
 以下のように入力します。
   * http://link.g-language.org/NP_061412.1
   * http://link.g-language.org/GI:9507746
