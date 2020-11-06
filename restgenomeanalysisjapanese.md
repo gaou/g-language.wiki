@@ -374,7 +374,7 @@ Ewは、アミノ酸使用の3側面（種類数、相対度数、コドン縮�
 
 
 ##### 遺伝子発現量の予測 
-コドン使用に基づいて遺伝子の発現量を予測する手法には、[[http://www.ncbi.nlm.nih.gov/pubmed/3118331|P2 index]]、[[http://www.ncbi.nlm.nih.gov/pubmed/3916708|Fop (Frequency of OPtimal codons)]]、[[http://www.ncbi.nlm.nih.gov/pubmed/3547335|CAI (Codon Adaptation Index)]]、[[http://www.ncbi.nlm.nih.gov/pubmed/15448185|tAI (tRNA adaptation index)]]、[[http://www.cmbl.uga.edu/software/PHX-PA-guide.htm|PHX (Predicted Highly eXpressed)]]などがあります。例えば、大腸菌 (ecoli) でP2、Fop、CAI、tAI、PHX解析を行うには以下のように入力します。
+コドン使用に基づいて遺伝子の発現量を予測する手法には、[P2 index](https://pubmed.ncbi.nlm.nih.gov/3118331/)、[Fop (Frequency of OPtimal codons)](https://pubmed.ncbi.nlm.nih.gov/3916708/)、[CAI (Codon Adaptation Index)](https://pubmed.ncbi.nlm.nih.gov/3547335/)、[tAI (tRNA adaptation index)](https://pubmed.ncbi.nlm.nih.gov/15448185/)、[PHX (Predicted Highly eXpressed)](https://www.cmbl.uga.edu//software/PHX-PA-guide.htm)などがあります。例えば、大腸菌 (ecoli) でP2、Fop、CAI、tAI、PHX解析を行うには以下のように入力します。
   * http://rest.g-language.org/ecoli/P2
   * http://rest.g-language.org/ecoli/fop
   * http://rest.g-language.org/ecoli/cai
