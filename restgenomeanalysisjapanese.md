@@ -370,7 +370,7 @@ http://rest.g-language.org/plasmidf/Dmean
   * http://rest.g-language.org/plasmidf/icdi
   * http://rest.g-language.org/plasmidf/Ew
 Ewは、0から1までの値をとり、同義コドンが均等に使用されているほど値が1に近づきます。
-Ewは、アミノ酸使用の3側面（種類数、相対度数、コドン縮重度）を考慮しているので、アミノ酸使用バイアスの影響を受けにくいという利点があります[[http://www.ncbi.nlm.nih.gov/pubmed/15194186|(Suzuki H et al., 2004)]]。
+Ewは、アミノ酸使用の3側面（種類数、相対度数、コドン縮重度）を考慮しているので、アミノ酸使用バイアスの影響を受けにくいという利点があります[(Suzuki H et al., 2004)](https://pubmed.ncbi.nlm.nih.gov/15194186/)。
 
 
 ##### 遺伝子発現量の予測 
