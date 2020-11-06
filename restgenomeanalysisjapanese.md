@@ -172,7 +172,7 @@ http://rest.g-language.org/plasmidf/product=replication/product
 
 
 # パターン検索 
-塩基配列のパターン検索を実行する関数群[(PatSearch)](https://www.g-language.org/documentation/1.9.0/lib/G/Seq/PatSearch.html)として、[[http://rest.g-language.org/help/oligomer_search|oligomer_search]]関数や[palindrome](https://rest.g-language.org/help/oligomer_search)関数が用意されています。例えば、[inverted repeat](https://en.wikipedia.org/wiki/Inverted_repeat#Palindrome_vs._inverted_repeat) (5' TTACGnnnnnnCGTAA 3')とパリンドローム配列 (5' TTACGCGTAA 3')を検索する方法は以下の通りです。
+塩基配列のパターン検索を実行する関数群[(PatSearch)](https://www.g-language.org/documentation/1.9.0/lib/G/Seq/PatSearch.html)として、[oligomer_search](https://rest.g-language.org/help/oligomer_search)関数や[palindrome](https://rest.g-language.org/help/oligomer_search)関数が用意されています。例えば、[inverted repeat](https://en.wikipedia.org/wiki/Inverted_repeat#Palindrome_vs._inverted_repeat) (5' TTACGnnnnnnCGTAA 3')とパリンドローム配列 (5' TTACGCGTAA 3')を検索する方法は以下の通りです。
 
 大腸菌ゲノム (ecoli) でオリゴマー TTACGCGTAA が存在する位置を調べるには
 http://rest.g-language.org/ecoli/oligomer_search/TTACGCGTAA
