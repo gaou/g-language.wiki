@@ -63,20 +63,25 @@ http://rest.g-language.org/upload/
 
 
 # ゲノム情報の取得 
-利用可能なゲノム一覧 (http://rest.g-language.org/organism_list/) には、NCBIのACCESSION番号と生物のDEFINITIONが記載されています。
+利用可能なゲノム一覧 (http://rest.g-language.org/organism_list/) には、NCBIのACCESSION番号と生物のDEFINITIONが記載されています。  
+
 ```
 ACCESSION  DEFINITION                    
 NC_000913  Escherichia coli str. K-12 substr. MG1655 chromosome, complete genome.
 ```
 
 ゲノムの基本情報を取得するには
+```
   http://rest.g-language.org/[ACCESSION]
+```
+
 と入力します。
 例えば、大腸菌 (NC_000913) のゲノムの基本情報を取得するには
 http://rest.g-language.org/NC_000913
 と入力します。ゲノムサイズ（Length of Sequence）やG+C含量（GC Content）などの情報が出力されます。
 
 ACCESSIONの代わりに略名を入力できるゲノムを以下に列挙します。
+```
   ACCESSION Genome                      (略名)
   NC_000913 Escherichia coli K12 MG1655 (ecoli) 
   NC_000964 Bacillus subtilis           (bsub)
@@ -86,6 +91,7 @@ ACCESSIONの代わりに略名を入力できるゲノムを以下に列挙し�
   NC_001318 Borrelia burgdorferi B31    (bbur)
   NC_002483 Plasmid F                   (plasmidf)
   NC_001416 Enterobacteria phage lambda (lambda)
+```
 
 大腸菌(ecoli)の分類学的情報を得るには
 http://rest.g-language.org/ecoli/TAXONOMY
