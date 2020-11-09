@@ -20,9 +20,9 @@
 | 場所|名前|ツール|DB|リンク数|説明|一般情報|
 |:-----------|:--------|:----------|:--------|:-----------|:--------|:----------|
 | 国内：| | | | | | |
-|  |[[http://www.yk.rim.or.jp/~aisoai/body-j.html|分子生物学研究用ツール集]]|○|○|◎|○|○|
-|  |[[http://member.nifty.ne.jp/fumi_ka/|Genomic Port]]|×|△|○|△|◎|
-|  |[[http://www.nih.go.jp/~jun/research/index-j.html|研究用ツール]]|○|○|○|◎|△|
+|  |[分子生物学研究用ツール集](http://www.yk.rim.or.jp/~aisoai/molbio-j.html)|○|○|◎|○|○|
+|  |[Genomic Port](http://member.nifty.ne.jp/fumi_ka/)|×|△|○|△|◎|
+|  |[研究用ツール](https://www0.niid.go.jp/~jun/research/index-j.html)|○|○|○|◎|△|
 | 国外：|　|　|　|　|　|　|
-|  |[[http://www.g-language.org/data/www.g-language.org/moin/moin.cgi/_c6_fc_cb_dc_b8_ec_c8_c7|Molecular Linux 日本語版 -by minori]]|◎|×|○|◎|×|
-|  |[[http://www.no.embnet.org/|ENBnet Norway]]|◎|△|○|◎|△|
+|  |[Molecular Linux 日本語版 -by minori](https://www.g-language.org/data/www.g-language.org/moin/moin.cgi/_c6_fc_cb_dc_b8_ec_c8_c7)|◎|×|○|◎|×|
+|  |[ENBnet Norway](http://www.no.embnet.org/)|◎|△|○|◎|△|
