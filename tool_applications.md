@@ -10,11 +10,11 @@
 | アプリケーション名|概要|関連論文|担当|
 |:--------------|:------------|:------------------|:------------|
 | [PROWL](http://prowl.rockefeller.edu/) |Entrez Structure DB Protein and peptide mass spectroscopy	| | |
-| [[http://www.ncgr.org/software/pathdb/|PathDB]]	|Biochemical pathways	| | |
-| [[http://industry.ebi.ac.uk/~alan/MicroArray/|Gene Expression Links]]	|Microarray	| | |
-| [[http://www.ebi.ac.uk/biocat/|EBI Biocatalog]]	|Bio related software archive	| | |
-| [[http://iubio.bio.indiana.edu/|IUBioArchive]]	|Bio related software archive	| | |
-| [[http://SAL.KachinaTech.COM/index.shtml|Scientific Applications on Linux]]	|Linux用科学ソフト集	| | |
+| [PathDB](http://www.ncgr.org/software/pathdb/) |Biochemical pathways	| | |
+| [Gene Expression Links](http://industry.ebi.ac.uk/~alan/MicroArray/)	|Microarray	| | |
+| [EBI Biocatalog](http://www.ebi.ac.uk/biocat/) |Bio related software archive	| | |
+| [IUBioArchive](http://iubio.bio.indiana.edu/)	|Bio related software archive	| | |
+| [Scientific Applications on Linux](http://SAL.KachinaTech.COM/index.shtml)	|Linux用科学ソフト集	| | |
 
 # リンク集 
 | 場所|名前|ツール|DB|リンク数|説明|一般情報|
