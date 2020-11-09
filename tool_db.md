@@ -9,8 +9,8 @@
 | [Entrez Genome](https://www.ncbi.nlm.nih.gov/genome)	|Genome sequence	| | | |
 | [TIGR database](https://www.jcvi.org/cms/research/projects/tdb/overview/)	|Genome sequence	| | | |
 | [GenBank (protein)](https://www.ncbi.nlm.nih.gov/nucleotide)	|Protein sequence	| | | |
-| [[http://www.ncbi.nlm.nih.gov:80/entrez/query.fcgi?db=Protein|SWISS-PROT at ExPASy]]	|Protein sequence	| | | |
-| [[http://www-nbrf.georgetown.edu/|PIR]]	|Protein sequence	|[[http://pir.georgetown.edu/pirwww/aboutpir/publication.html|http://pir.georgetown.edu/pirwww/aboutpir/publication.html]]	| | |
+| [SWISS-PROT at ExPASy](https://www.ncbi.nlm.nih.gov/protein)	|Protein sequence	| | | |
+| [PIR](http://www-nbrf.georgetown.edu/)	|Protein sequence	|[[http://pir.georgetown.edu/pirwww/aboutpir/publication.html|http://pir.georgetown.edu/pirwww/aboutpir/publication.html]]	| | |
 | [Protein Data Bank](http://www.rcsb.org/pdb/)	|Protein sequence	| | | |
 | [http://www.rcsb.org/pdb/](http://www-nbrf.georgetown.edu/pirwww/search/textresid.html)	|Post-translational modifications	|[[http://pir.georgetown.edu/pirwww/dbinfo/resid.html|http://pir.georgetown.edu/pirwww/dbinfo/resid.html]]	| | |
 | [ENZYME](https://www.expasy.org/enzyme)	|Biochemical and biophysical information	| | | |
@@ -30,10 +30,10 @@
 | [[http://www.kazusa.or.jp/codon/|Codon Usage Database]]	|Database of Codon usages	| | | |
 | [[http://www.sanger.ac.uk/|SANGER]]	|Portal site for bioinformatics	| | | |
 | [[http://watson.nih.go.jp/new/latest.html|genbank updata]]	|GenBank Updata information	| | | |
-| [[http://snp.ims.u-tokyo.ac.jp/|JSNPs]]	|日本人SNPsDB| | | |
+| [JSNPs](http://snp.ims.u-tokyo.ac.jp/|)	|日本人SNPsDB| | | |
 | [[http://biochem.agr.nagoya-u.ac.jp/atgenome/index_noframe.php3|シロイヌナズナデータベース]]	|シロイヌナズナゲノムデータベース	| | | |
-| [[http://hgrep.ims.u-tokyo.ac.jp/|HGREP]]	|ヒトゲノム再構築プロジェクト	| | | |
-| [[http://www.ncbi.nlm.nih.gov/SNP|dbSNP]]	|NCBIのSNPデータベース| | | |
+| [HGREP](http://hgrep.ims.u-tokyo.ac.jp/)	|ヒトゲノム再構築プロジェクト	| | | |
+| [dbSNP](http://www.ncbi.nlm.nih.gov/SNP)	|NCBIのSNPデータベース| | | |
 
 # リンク 
 | データベース名|概要|関連論文|
