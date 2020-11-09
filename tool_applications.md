@@ -1,7 +1,7 @@
 # Applications (since 2003/12) 
 ・[BioPerl(2003/12-gaou)](https://www.g-language.org/data/www.g-language.org/moin/moin.cgi/BioPerl_282003_2f12_2dgaou_29)
 
-====== アプリケーション ======
+# アプリケーション 
 | アプリケーション名|概要 |関連論文|担当|
 |:--------------|:------------|:------------------|:------------|
 | [e-PCR](https://www.ncbi.nlm.nih.gov/genome/sts/epcr.cgi)	|STS mapping software	| | |
@@ -9,7 +9,7 @@
 # ソフトウェア集 
 | アプリケーション名|概要|関連論文|担当|
 |:--------------|:------------|:------------------|:------------|
-| [[http://prowl.rockefeller.edu/|PROWL]]	|Entrez Structure DB Protein and peptide mass spectroscopy	| | |
+| [PROWL](http://prowl.rockefeller.edu/) |Entrez Structure DB Protein and peptide mass spectroscopy	| | |
 | [[http://www.ncgr.org/software/pathdb/|PathDB]]	|Biochemical pathways	| | |
 | [[http://industry.ebi.ac.uk/~alan/MicroArray/|Gene Expression Links]]	|Microarray	| | |
 | [[http://www.ebi.ac.uk/biocat/|EBI Biocatalog]]	|Bio related software archive	| | |
