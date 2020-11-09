@@ -1,5 +1,5 @@
 # データベース 
-| データベース名|概要|関連論文|担当|調査結果|
+| データベース名 | 概要 | 関連論文 | 担当 | 調査結果 |
 |:------------|:---------|:--------|:--------|
 | [NCBI](https://www.ncbi.nlm.nih.gov/)	|Bioinformatics Center	|　|　| |
 | [EMBL](https://www.embl-heidelberg.de/) |Bioinformatics Center	|　|　| |
