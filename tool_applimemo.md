@@ -1,6 +1,6 @@
 # 調査中アプリケーション　
 | データベース名	|概要	|
-|:--------------|---------:|
+|:--------------|:---------|
 | [Bio Catalog](https://www.ebi.ac.uk/biocat)|アプリケーション調査	|
 | [TomSchneider](http://users.fred.net/tds/lab/)|アルゴリズム調査	|
 | [R for Microarray](https://www.stat.berkeley.edu/users/terry/zarray/Software/smacode.html) |R言語によるマイクロアレイ解析	|
