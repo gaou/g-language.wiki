@@ -19,7 +19,7 @@
 | [OMIM](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=OMIM)|	Disorders Database	| | | |
 | [LocusLink](http://www.ncbi.nlm.nih.gov/LocusLink/index.html)|	Gene information	| | | |
 | [PubGene](http://www.pubgene.org/)	|MedLineから自動抽出したヒトイデンッし発現量DB	|http://www.nature.com/nglink/v28/n1/abs/ng0501_21.html|http://www.nature.com/nglink/v28/n1/abs/ng0501_21.html	| | |
-| [PartsList](http://bioinfo.mbb.yale.edu/partslist/)	アミノ酸立体構造予測	|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750	| | |
+| [PartsList](http://bioinfo.mbb.yale.edu/partslist/)|	アミノ酸立体構造予測	|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750	| | |
 | [InterPro](http://www.ebi.ac.uk/interpro/)InterPro	|プロテオーム関連DB	|http://www.ebi.ac.uk/interpro/nar_interpro.pdf|http://www.ebi.ac.uk/interpro/nar_interpro.pdf	| | |
 | [FullLengthcDNA](http://cdna.ims.u-tokyo.ac.jp/)	|HumanのFull Length cDNA8000本	| | | |
 | [ATCC](http://www.atcc.org/)	|STR(Short Tandem Repeat) and cDNA database	| | | |
