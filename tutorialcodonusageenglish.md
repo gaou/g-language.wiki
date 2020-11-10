@@ -195,7 +195,7 @@ For further explanations, use perldoc command to view the manuals,
   perldoc G [ENTER]
 ```
 
-and refer to the [perldoc documentation of G.pm](http://www.g-language.org/documentation/1.7.1/G.html#SYNOPSIS)].
+and refer to the [perldoc documentation of G.pm](http://www.g-language.org/documentation/1.7.1/G.html#SYNOPSIS).
 Now, I will show a part of the data file (“bsub”) that we have used.
 
  
