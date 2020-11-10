@@ -173,7 +173,7 @@ system(qq!
 Executing this script generates the following three output files: the gene.aln file (multiple alignment), gene.dnd file (guide tree), and gene.ph file (NJ tree).
 The following phylogram was drawn using the gene.ph file as an input file of TreeView (http://taxonomy.zoology.gla.ac.uk/rod/treeview.html).
 
-{{hs_nj_rrs.png?300|}}
+![hs_nj_rrs](https://user-images.githubusercontent.com/1005880/98643591-918b4700-2372-11eb-9e27-6a9af3ae8a07.png)
 
 
 ====== Example 4- Calculating genome statistics and their correlation analyses  ======
@@ -245,7 +245,7 @@ my @result = $rcmd->exec(
 
 Executing this script generates the following 'Rplot.ps' file.
 
-{{genomestatrplot.png?600|}}
+![genomestatrplot](https://user-images.githubusercontent.com/1005880/98643639-a36cea00-2372-11eb-83dd-5a25f873260a.png)
 
 There are a strong positive correlation between rRNA gene number and tRNA gene number (see rRNA-tRNA plot, r=0.9), as reported previouly (http://nar.oxfordjournals.org/cgi/content/full/33/4/1141/FIG4), and between the number of protein-coding sequences and genome size (see cds-size plot, r=1), as reported previouly (http://www.pnas.org/content/101/9/3160/F2.expansion.html).
 
@@ -293,7 +293,8 @@ Executing this script generates the following tab-delimited output file ('stat.t
 Scatter plots and correlation coefficients between all pairs of these values can be computed by adding the R commands described above (Example 4).
 Executing this script generates the following 'Rplot.ps' file.
 
-{{cdsstatrplot_mgen.png?600|}}
+![cdsstatrplot_mgen](https://user-images.githubusercontent.com/1005880/98643688-b8497d80-2372-11eb-88d9-d1dca2f63019.png)
+
 
 M. genitalium has a very distinctive variation in GC content within the genome (see start-gcc3 plot), and GC content is correlated with codon usage bias (see gcc3-cai and gcc3-Ew plots), as reported previously (Figure 2 in http://www.horizonpress.com/cimb/v/v3/v3n403.pdf).
 In Borrelia burgdorferi ("g-language-1.8.13/share/genomes/bbur.gbk"), GC skew (gcs3) is correlated with codon usage bias.
