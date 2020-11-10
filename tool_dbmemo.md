@@ -3,7 +3,7 @@
 |:------------|:--------|
 | [WIT](http://wit.mcs.anl.gov/WIT2/)	|Biochemical pathways	|
 | [2D-PAGE](http://www.expasy.ch/ch2d/ch2d-top.html)	|2D-PAGE	|
-| [Tandem Repeat Occurence Locater(http://bioinformatics.org/project/?group_id=70)	|タンデムリピート発見ソフトウェア	|
+| [Tandem Repeat Occurence Locater](http://bioinformatics.org/project/?group_id=70)	|タンデムリピート発見ソフトウェア	|
 | [Fungal Genetics Stock Center](http://www.fgsc.net/)	|Database of fungal genes	|
 | [理研](http://www.rtc.riken.go.jp/)	|Portal site for bioinformatics	|
 | [発現量データベースリスト](http://www.ncgr.org/research/genex/other_tools.html)	|かなり詳しく網羅的なリンク	|
