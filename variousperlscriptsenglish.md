@@ -176,11 +176,11 @@ The following phylogram was drawn using the gene.ph file as an input file of Tre
 ![hs_nj_rrs](https://user-images.githubusercontent.com/1005880/98643591-918b4700-2372-11eb-9e27-6a9af3ae8a07.png)
 
 
-====== Example 4- Calculating genome statistics and their correlation analyses  ======
+# Example 4- Calculating genome statistics and their correlation analyses  
 
 The following script calculates various genome statistics such as rRNA gene number, tRNA gene number, protein-coding sequence (cds) number, genome size, GC content [100x(G+C)/(A+C+G+T)], and GC skew index (gcsi), which is a measure of the degree of GC skew [(G-C)/(G+C)] (http://www.ncbi.nlm.nih.gov/pubmed/19461976).
 
-<code perl>
+```
 use G;
 
 my @key = qw(rRNA tRNA cds size GC gcsi);
@@ -213,10 +213,10 @@ foreach my $file (sort readdir(DIR)){
 closedir(DIR);
 
 close(OUT);
-</code>
+```
 
 Executing this script generates the following tab-delimited output file ('stat.txt').
-
+```
   rRNA    tRNA    cds     size    GC      gcsi
   5       18      851     910724  28.6    0.44353725960019
   30      86      4176    4215606 43.5    0.214855185905019
@@ -226,10 +226,11 @@ Executing this script generates the following tab-delimited output file ('stat.t
   3       36      476     580076  31.7    0.127587425631069
   0       0       108     99159   48.2    0.20973363827319
   4       46      2125    1908256 40.8    0.0203799266306591
+```
 
 Scatter plots and correlation coefficients between all pairs of these values can be computed by adding the following R commands (http://www.bioconductor.org/mogr/chapter-code/TwoColorPre.R).
 
-<code perl>
+```
 my $rcmd = new Rcmd;
 my @result = $rcmd->exec(
                          qq!
@@ -241,7 +242,8 @@ my @result = $rcmd->exec(
                          dev.off()
                          !
                          );
-</code>
+
+```
 
 Executing this script generates the following 'Rplot.ps' file.
 
@@ -250,12 +252,12 @@ Executing this script generates the following 'Rplot.ps' file.
 There are a strong positive correlation between rRNA gene number and tRNA gene number (see rRNA-tRNA plot, r=0.9), as reported previouly (http://nar.oxfordjournals.org/cgi/content/full/33/4/1141/FIG4), and between the number of protein-coding sequences and genome size (see cds-size plot, r=1), as reported previouly (http://www.pnas.org/content/101/9/3160/F2.expansion.html).
 
 
-====== Example 5- Calculating gene statistics  ======
+# Example 5- Calculating gene statistics  
 
 The following script prints various statistics for protein-coding sequences (cds) in Mycoplasma genitalium genome such as start position (start), GC content at 3rd codon positions (gcc3), GC skew at 3rd codon positions (gcs3), the codon adaptation index (cai) (http://www.ncbi.nlm.nih.gov/pubmed/3547335), and the weighted sum of relative entropy (Ew) as a measure of the degree of synonymous codon evenness (http://www.ncbi.nlm.nih.gov/pubmed/15194186).
 
-<code perl>
-use G;
+```
+ perl>use G;
 
 my $gb = load("g-language-1.8.13/share/genomes/mgen.gbk");
 
@@ -274,7 +276,7 @@ foreach my $cds ($gb->cds()){
     print OUT join("\t", @tmp), "\n";
 }
 close(OUT);
-</code>
+```
 
 Executing this script generates the following tab-delimited output file ('stat.txt').
 
