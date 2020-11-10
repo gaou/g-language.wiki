@@ -16,8 +16,8 @@
 | [ENZYME](https://www.expasy.org/enzyme)	|Biochemical and biophysical information	| | | |
 | [BIND](https://www.ncbi.nlm.nih.gov/Structure/index.shtml)	|Biochemical and biophysical information	| | | |
 | [KEGG](https://www.genome.jp/kegg/)	|Biochemical pathways	|Introduction to KEGG|http://www.genome.ad.jp/kegg/kegg1.html	| | |
-| [[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=OMIM|OMIM]]	|Disorders Database	| | | |
-| [[http://www.ncbi.nlm.nih.gov/LocusLink/index.html|LocusLink]]	|Gene information	| | | |
+| [OMIM](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=OMIM|	|Disorders Database	| | | |
+| [LocusLink](http://www.ncbi.nlm.nih.gov/LocusLink/index.html|	|Gene information	| | | |
 | [[http://www.pubgene.org/|PubGene]]	|MedLineから自動抽出したヒトイデンッし発現量DB	|[[http://www.nature.com/nglink/v28/n1/abs/ng0501_21.html|http://www.nature.com/nglink/v28/n1/abs/ng0501_21.html]]	| | |
 | [[http://bioinfo.mbb.yale.edu/partslist/|PartsList]]	|アミノ酸立体構造予測	|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750	| | |
 | [[http://www.ebi.ac.uk/interpro/|InterPro]]	|プロテオーム関連DB	|http://www.ebi.ac.uk/interpro/nar_interpro.pdf|http://www.ebi.ac.uk/interpro/nar_interpro.pdf	| | |
