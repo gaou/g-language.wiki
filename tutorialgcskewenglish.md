@@ -71,9 +71,14 @@ G-language System is prepared with various functions for genome analysis in stan
   gcskew($gb); 
 ```
 
-a graph as the below will appear.
+a graph as the below will appear.  
 
-{{http://www.g-language.org/data/gaou/gcskew/gcskew.gif?400}}
+
+
+
+
+
+
 
 This is the graph of *E.coli* genome GC skew plotted shifting the window at a rate of 10kbp. It can be seen that there is a very peculiar tendency with shift points at near 1,500,000 bp and 3,800,000 bp 
 
@@ -127,13 +132,15 @@ The script is as below
 
 the graph is as the following
 
-GC skew: 50 k bp window
+GC skew: 50 k bp window  
 
-{{http://www.g-language.org/data/gaou/gcskew/gcskew50k.gif?400}}
 
-AT skew: 50 k bp window
 
-{{http://www.g-language.org/data/gaou/gcskew/atskew50k.gif?400}}
+AT skew: 50 k bp window  
+
+
+
+
 
 When modified to 50 k bp GC skew's shift point is much clearer. However, it seems that the result of AT skew is not as noticeable as GC skew.
 
@@ -152,9 +159,10 @@ Cumulative GC skew will be useful to identify shift points. Cumulative GC skew a
 ```
    gcskew($gb, -window=>50000, -cumulative=>1); 
 ```
-when it is as the above it is possible to execute. For example it should have been displayed as below. 
+when it is as the above it is possible to execute. For example it should have been displayed as below.   
 
-{{http://www.g-language.org/data/gaou/gcskew/cum_gcskew.gif?400}}
+
+
 
 Now lets change window size and display some few accumulative GC skew graph. Notify that shift points appear very clear.
 
@@ -187,9 +195,11 @@ Formula genomicskew() has the following options.
 
 lets execute it as the above. Notice that the first argument is $gb.
 
-Output is as the following. Consider it with the all the previous analysis.
+Output is as the following. Consider it with the all the previous analysis.  
 
-{{http://www.g-language.org/data/gaou/gcskew/genomicskew.gif?400}}
+
+
+
 
 
 
