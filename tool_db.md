@@ -23,7 +23,7 @@
 | [InterPro](http://www.ebi.ac.uk/interpro/)InterPro	|プロテオーム関連DB	|http://www.ebi.ac.uk/interpro/nar_interpro.pdf|http://www.ebi.ac.uk/interpro/nar_interpro.pdf	| | |
 | [FullLengthcDNA](http://cdna.ims.u-tokyo.ac.jp/)	|HumanのFull Length cDNA8000本	| | | |
 | [ATCC](http://www.atcc.org/)	|STR(Short Tandem Repeat) and cDNA database	| | | |
-| [World data centre for Microorganisms](http://wdcm.nig.ac.jp/|World data centre for Microorganisms)	|Microbial database	| | | |
+| [World data centre for Microorganisms](http://wdcm.nig.ac.jp/)	|Microbial database	| | | |
 | [JFCCバクテリア、ウイルス](http://wdcm.nig.ac.jp/wdcm/JFCC.html)	|Culture collection	| | | |
 | [NCCB](http://www.cbs.knaw.nl/nccb/)	|mutant strains	| | | |
 | [SRS](http://srs.ebi.ac.uk/)	|EMBLE database search	| | | |
