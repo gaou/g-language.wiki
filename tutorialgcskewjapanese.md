@@ -90,7 +90,7 @@ G-language System の関数は容易に使えるだけでなく、多彩なオ�
 ```
 のように "-" をオプション名の頭に付け、"=>" で値と結びます。
 
-それではより詳しく//E.coli// のGC skewを分析するために、//E.coli// のAT skew とGC skew を50k bp ごとのウインドウで見てみることにしましょう。AT skew とは GC skew 同様A含量とT含量のバイアスを見るもので、この傾向はGC skewと異なったり、GC skewほど顕著でなかったりします。
+それではより詳しく*E.coli* のGC skewを分析するために、*E.coli* のAT skew とGC skew を50k bp ごとのウインドウで見てみることにしましょう。AT skew とは GC skew 同様A含量とT含量のバイアスを見るもので、この傾向はGC skewと異なったり、GC skewほど顕著でなかったりします。
 
 スクリプトは以下のようになります。
 
