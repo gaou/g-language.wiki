@@ -79,7 +79,9 @@ In the G-language System, there are several functions set for genome analysis. N
   codon_usage($gb); 
 ```
 
-If you execute the sript, codon usage percentage should be shown on the display, and the following codon table should be displayed.
+If you execute the sript, codon usage percentage should be shown on the display, and the following codon table should be displayed.  
+
+
 
 
 
