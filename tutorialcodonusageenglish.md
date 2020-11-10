@@ -200,6 +200,8 @@ Now, I will show a part of the data file (“bsub”) that we have used.
 
  
   LOCUS       AL009126  4214814 bp          circular  BCT       10-MAY-1999 
+
+```
   DEFINITION  Bacillus subtilis complete genome. 
   ...skip...
   FEATURES             Location/Qualifiers 
