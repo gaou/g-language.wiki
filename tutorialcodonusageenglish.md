@@ -191,10 +191,11 @@ Please calculate the codon usage percentage for the gene  (//dnaA//), witch code
 The data read into the G-lanbuage System upon mobilization, is saved inside “$gb”.
  Now, we will explain simply how to access to each genome data inside “$gb”.
 For further explanations, use perldoc command to view the manuals,  
-
+```
   perldoc G [ENTER]
+```
 
-and refer to the [[http://www.g-language.org/documentation/1.7.1/G.html#SYNOPSIS|perldoc documentation of G.pm]].
+and refer to the [perldoc documentation of G.pm](http://www.g-language.org/documentation/1.7.1/G.html#SYNOPSIS)].
 Now, I will show a part of the data file (“bsub”) that we have used.
 
  
