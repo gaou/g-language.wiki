@@ -18,8 +18,9 @@
 ```
 
 試しに、このPerlスクリプトを実行してみましょう。（ファイル名を test.pl とします）
-
+```
   perl test.pl  [ENTER] 
+```
 
 以下のような出力が得られましたか？
 ```
@@ -71,7 +72,7 @@
 
 # Step1: 標準関数の使用例（1） : 遺伝子全体でのコドン使用頻度の解析  
 
-G-language System にはゲノム解析のための関数が標準で多数用意されています。 ここでは、標準関数の一つである codon_usage() を用いて、//B. subtilis// のコドン使用頻度 を解析しましょう。Step 0で作成したPerlスクリプトに、codon_usage()関数を使用する 一行を書き足して下さい。　codon_usage()関数には、$gb を引数として渡します。
+G-language System にはゲノム解析のための関数が標準で多数用意されています。 ここでは、標準関数の一つである codon_usage() を用いて、*B. subtilis* のコドン使用頻度 を解析しましょう。Step 0で作成したPerlスクリプトに、codon_usage()関数を使用する 一行を書き足して下さい。　codon_usage()関数には、$gb を引数として渡します。
 
 ```
   use G; 
@@ -90,7 +91,7 @@ G-language System にはゲノム解析のための関数が標準で多数用�
 
 
 
-=== 課題1: ===
+#### 課題1: 
 
 *Mycoplasma genitalium*（"mgen"）における各アミノ酸の同義コドン使用の偏りと *B. subtilis* のそれとを比較検討してみてください。
 
@@ -187,7 +188,7 @@ Step 1 で作成したスクリプトを以下のように書き換えて下さ�
 
 
 #### 課題2 :  
-DNA複製開始にかかわっているDnaA タンパクをコードする遺伝子（//dnaA//）のコドン使用頻度 を計算し、先程の//tufA// 遺伝子の出力結果と比較してみましょう。 //dnaA// 遺伝子の CDS ID は、'CDS1'です。
+DNA複製開始にかかわっているDnaA タンパクをコードする遺伝子（*dnaA*）のコドン使用頻度 を計算し、先程の*tufA* 遺伝子の出力結果と比較してみましょう。 *dnaA* 遺伝子の CDS ID は、'CDS1'です。
 
 [ヒント] 上記スクリプトの codon_usage($gb, -CDSid=>'CDS113'); の行を書き換えます。
 
@@ -199,7 +200,7 @@ G-language System 起動時に読み込まれたデータは、全て $gb の中
 ```
   perldoc G.pm  [ENTER] 
 ```
-を実行し、G.pm のperldocドキュメンテーション（[[http://www.g-language.org/documentation/1.7.1/G.html#SYNOPSIS|Prelude-manual]]）を参照して下さい。
+を実行し、G.pm のperldocドキュメンテーション（[Prelude-manual](http://www.g-language.org/documentation/1.7.1/G.html#SYNOPSIS|Prelude-manual)）を参照して下さい。
 
 さて、以下に今回使用したデータファイル（"bsub"）の一部を示します。
  
@@ -237,7 +238,7 @@ G-language System 起動時に読み込まれたデータは、全て $gb の中
   (中略) 
   4214761 ttacggaaaa aagacaaatt caaacaattt gcccctaaaa tcacgcatgt ggat 
   // 
- 
+ ```
 $gb は
 
 LOCUS, HEADER, FEATURE1, FEATURE2, ... , FEATURE8444, CDS1, CDS2, ... , CDS4100, SEQ 
@@ -245,36 +246,35 @@ LOCUS, HEADER, FEATURE1, FEATURE2, ... , FEATURE8444, CDS1, CDS2, ... , CDS4100,
 
 例えば、各CDSの情報は CDS1, CDS2, ... , CDS4100（CDS＋番号） という名前の 構造体に入っており、それぞれの情報には
 
-<code perl>
+```
   $gb->{CDS480}->{gene} 
-</code>
+```
 のように階層的にアクセスします。
 
 また、ORIGIN以降の全塩基配列は
-<code perl>
+```
   $gb->{SEQ}  
-</code>
+```
 の中に入っています。
 
 
-=== 課題3 :   ===
+#### 課題3 :   
 Step 0で作成したスクリプトに、'CDS1'の開始位置と終了位置を出力する 次の一行を書き込んで実行してください。
-<code perl>
+```
   print "$gb->{CDS1}->{start}..$gb->{CDS1}->{end}"; 
-</code>
+```
 そして、出力結果が上記データファイルに一致することを確認してください。
 
-====== Step 4-より高度な解析のために ======
+# Step 4-より高度な解析のために 
 
 G-language System にはゲノム解析関数が標準で多数用意されており、それらの 標準関数のみでも幅広い解析を行うことが可能です。しかし、実際の研究においては、 より高度な解析を行う場面も想定されます。そのためには、ある程度のプログラミング 能力は不可欠です。Perl初心者は、まずはPerlのテキスト本などを参考にして下さい。
 
-G-language System はゲノム解析のための関数だけでなく、ゲノムデータベースを 扱い易くするためのプラットフォームを提供します。そのプラットフォームとは、 $gb というG-language System のインスタンスから呼び出せる関数であり、 遺伝子毎の処理、開始コドン・終止コドン周辺の処理、イントロン・エキソン処理 など多岐に渡ります。 詳しくは、G.pm のperldocドキュメンテーション（[[http://www.g-language.org/documentation/1.7.1/G.html#SYNOPSIS|Prelude-manual]]
-）を参照して下さい。
+G-language System はゲノム解析のための関数だけでなく、ゲノムデータベースを 扱い易くするためのプラットフォームを提供します。そのプラットフォームとは、 $gb というG-language System のインスタンスから呼び出せる関数であり、 遺伝子毎の処理、開始コドン・終止コドン周辺の処理、イントロン・エキソン処理 など多岐に渡ります。 詳しくは、G.pm のperldocドキュメンテーション（[Prelude-manual](http://www.g-language.org/documentation/1.7.1/G.html#SYNOPSIS)）を参照して下さい。
 
 
-$gb->cds() は、$gb に格納されている全CDSのオブジェクト名を配列で返します。 例えば、課題2で作成した//dnaA// 遺伝子のコドン使用頻度解析用のスクリプトは、 $gb->cds() を使って以下のように書き換えても同じ結果が得られるはずです。
+$gb->cds() は、$gb に格納されている全CDSのオブジェクト名を配列で返します。 例えば、課題2で作成した*dnaA* 遺伝子のコドン使用頻度解析用のスクリプトは、 $gb->cds() を使って以下のように書き換えても同じ結果が得られるはずです。
 
-<code perl>
+```
   use G; 
   $gb = new G("bsub"); 
    
@@ -283,34 +283,34 @@ $gb->cds() は、$gb に格納されている全CDSのオブジェクト名を�
         codon_usage($gb, -CDSid=>$cds); 
     } 
   } 
-</code>
+```
 
 では、スクリプトの説明をしましょう。
 (1) foreach文は次のような構造をしています。
 
-<code perl>
+```
   foreach $variable (@array){ 
        #some process here.
    } 
-</code>
+```
 
 配列の要素が先頭から順に変数に代入され、代入されるたびに処理が行われます。よって
 
-<code perl>
+```
    foreach $cds ($gb->cds()){ 
        #処理 
    } 
-</code>
+```
 
 は、配列の要素（CDSのオブジェクト名）を順次 $cds という変数に代入して処理せよ という意味です。これは、G-language Systemにおいて遺伝子毎の処理をする基本的な方法の一つです。
 
 (2) Perlでは正規表現と呼ばれる強力な表現を使うことができます。よくある使い方としては、 「ある正規表現は、ある文字列にマッチするか？」というものです。これは、変数 =~ /正規表現/ と記述します。
 
-<code perl>
+```
    if($gb->{$cds}->{gene} =~ /dnaA/){ 
         codon_usage($gb, -CDSid=>$cds); 
    } 
-</code>
+```
 
 は、もし遺伝子名（$gb->{$cds}->{gene}）が"dnaA"にマッチするなら、そのCDSのコドン使用頻度を計算せよ という意味です。
 
