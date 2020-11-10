@@ -64,7 +64,7 @@ Now, we will explain the script.
 #### Exercise 0: 
 
 Load the complete genome data for other bacteria (such as “ecoli”, “cyano”, and “mgen”).
->Hint: Rewrite the line $gb->new G("bsub"); on the above script.
+>[Hint] Rewrite the line $gb->new G("bsub"); on the above script.
 
 
 
