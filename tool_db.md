@@ -12,15 +12,15 @@
 | [SWISS-PROT at ExPASy](https://www.ncbi.nlm.nih.gov/protein)	|Protein sequence	| | | |
 | [PIR](http://www-nbrf.georgetown.edu/)	|Protein sequence	|http://pir.georgetown.edu/pirwww/aboutpir/publication.html|http://pir.georgetown.edu/pirwww/aboutpir/publication.html	| | |
 | [Protein Data Bank](http://www.rcsb.org/pdb/)	|Protein sequence	| | | |
-| [http://www.rcsb.org/pdb/](http://www-nbrf.georgetown.edu/pirwww/search/textresid.html)	|Post-translational modifications	|[[http://pir.georgetown.edu/pirwww/dbinfo/resid.html|http://pir.georgetown.edu/pirwww/dbinfo/resid.html]]	| | |
+| [http://www.rcsb.org/pdb/](http://www-nbrf.georgetown.edu/pirwww/search/textresid.html)	|Post-translational modifications	|http://pir.georgetown.edu/pirwww/dbinfo/resid.html|http://pir.georgetown.edu/pirwww/dbinfo/resid.html	| | |
 | [ENZYME](https://www.expasy.org/enzyme)	|Biochemical and biophysical information	| | | |
 | [BIND](https://www.ncbi.nlm.nih.gov/Structure/index.shtml)	|Biochemical and biophysical information	| | | |
-| [KEGG](https://www.genome.jp/kegg/)	|Biochemical pathways	|[[Introduction to KEGG|http://www.genome.ad.jp/kegg/kegg1.html]]	| | |
+| [KEGG](https://www.genome.jp/kegg/)	|Biochemical pathways	|Introduction to KEGG|http://www.genome.ad.jp/kegg/kegg1.html	| | |
 | [[http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=OMIM|OMIM]]	|Disorders Database	| | | |
 | [[http://www.ncbi.nlm.nih.gov/LocusLink/index.html|LocusLink]]	|Gene information	| | | |
 | [[http://www.pubgene.org/|PubGene]]	|MedLineから自動抽出したヒトイデンッし発現量DB	|[[http://www.nature.com/nglink/v28/n1/abs/ng0501_21.html|http://www.nature.com/nglink/v28/n1/abs/ng0501_21.html]]	| | |
-| [[http://bioinfo.mbb.yale.edu/partslist/|PartsList]]	|アミノ酸立体構造予測	|[[http://nar.oupjournals.org/cgi/content/abstract/29/8/1750|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750]]	| | |
-| [[http://www.ebi.ac.uk/interpro/|InterPro]]	|プロテオーム関連DB	|[[http://www.ebi.ac.uk/interpro/nar_interpro.pdf|http://www.ebi.ac.uk/interpro/nar_interpro.pdf]]	| | |
+| [[http://bioinfo.mbb.yale.edu/partslist/|PartsList]]	|アミノ酸立体構造予測	|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750	| | |
+| [[http://www.ebi.ac.uk/interpro/|InterPro]]	|プロテオーム関連DB	|http://www.ebi.ac.uk/interpro/nar_interpro.pdf|http://www.ebi.ac.uk/interpro/nar_interpro.pdf	| | |
 | [[http://cdna.ims.u-tokyo.ac.jp/|FullLengthcDNA]]	|HumanのFull Length cDNA8000本	| | | |
 | [[http://www.atcc.org/|ATCC]]	|STR(Short Tandem Repeat) and cDNA database	| | | |
 | [[http://wdcm.nig.ac.jp/|World data centre for Microorganisms]]	|Microbial database	| | | |
