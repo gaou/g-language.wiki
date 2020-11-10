@@ -71,7 +71,7 @@ Load the complete genome data for other bacteria (such as “ecoli”, “cyano�
 
 # Step1: Examples of standard function usage (1): Analyzing of codon usage among entire genes.  
 
-In the G-language System, there are several functions set for genome analysis. Now, let’s analyze codon usage for //B.subtilis//, using one of the standard functions “codon_usage()”. Please rewrite a line using the codon usage() function in the Perl script you have created in Step0.
+In the G-language System, there are several functions set for genome analysis. Now, let’s analyze codon usage for *B.subtilis*, using one of the standard functions “codon_usage()”. Please rewrite a line using the codon usage() function in the Perl script you have created in Step0.
 
 ```
   use G; 
@@ -81,9 +81,9 @@ In the G-language System, there are several functions set for genome analysis. N
 
 If you execute the sript, codon usage percentage should be shown on the display, and the following codon table should be displayed.
 
-{{http://www.g-language.org/data/haruo/codon_table.gif}}
 
-This is the chart of the calculation of the frequency of synonym codons in the B*.subtilis* genome. Each amino acids sum of synonym codons frequancy equals one. For example, for phenylalanine(code:F), the percentage of TTC is 0.315 compared to 0.685 for TTT. Of the two synonym codons, it heavily uses TTT. Of the three synonym codons that exist, Isoleucine (code :i) heavily uses ATT. As you can see, there is a pattern in which each amino acid is biased upon a peculiar codon.
+
+This is the chart of the calculation of the frequency of synonym codons in the B.*subtilis* genome. Each amino acids sum of synonym codons frequancy equals one. For example, for phenylalanine(code:F), the percentage of TTC is 0.315 compared to 0.685 for TTT. Of the two synonym codons, it heavily uses TTT. Of the three synonym codons that exist, Isoleucine (code :i) heavily uses ATT. As you can see, there is a pattern in which each amino acid is biased upon a peculiar codon.
 
 
 
