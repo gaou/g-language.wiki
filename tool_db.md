@@ -21,16 +21,16 @@
 | [PubGene](http://www.pubgene.org/)	|MedLineから自動抽出したヒトイデンッし発現量DB	|http://www.nature.com/nglink/v28/n1/abs/ng0501_21.html|http://www.nature.com/nglink/v28/n1/abs/ng0501_21.html	| | |
 | [PartsList](http://bioinfo.mbb.yale.edu/partslist/)	アミノ酸立体構造予測	|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750|http://nar.oupjournals.org/cgi/content/abstract/29/8/1750	| | |
 | [InterPro](http://www.ebi.ac.uk/interpro/)InterPro	|プロテオーム関連DB	|http://www.ebi.ac.uk/interpro/nar_interpro.pdf|http://www.ebi.ac.uk/interpro/nar_interpro.pdf	| | |
-| [FullLengthcDNA](http://cdna.ims.u-tokyo.ac.jp/)FullLengthcDNA	|HumanのFull Length cDNA8000本	| | | |
+| [FullLengthcDNA](http://cdna.ims.u-tokyo.ac.jp/)	|HumanのFull Length cDNA8000本	| | | |
 | [ATCC](http://www.atcc.org/)	|STR(Short Tandem Repeat) and cDNA database	| | | |
 | [World data centre for Microorganisms](http://wdcm.nig.ac.jp/|World data centre for Microorganisms)	|Microbial database	| | | |
 | [JFCCバクテリア、ウイルス](http://wdcm.nig.ac.jp/wdcm/JFCC.html)	|Culture collection	| | | |
 | [NCCB](http://www.cbs.knaw.nl/nccb/)	|mutant strains	| | | |
-| [SRS](http://srs.ebi.ac.uk/	|EMBLE database search	| | | |
-| [Codon Usage Database](http://www.kazusa.or.jp/codon/|Codon Usage Database)	|Database of Codon usages	| | | |
+| [SRS](http://srs.ebi.ac.uk/)	|EMBLE database search	| | | |
+| [Codon Usage Database](http://www.kazusa.or.jp/codon/)	|Database of Codon usages	| | | |
 | [SANGER](http://www.sanger.ac.uk/)	|Portal site for bioinformatics	| | | |
-| [genbank updata](http://watson.nih.go.jp/new/latest.html|genbank updata)	|GenBank Updata information	| | | |
-| [JSNPs](http://snp.ims.u-tokyo.ac.jp/|)	|日本人SNPsDB| | | |
+| [genbank updata](http://watson.nih.go.jp/new/latest.html)	|GenBank Updata information	| | | |
+| [JSNPs](http://snp.ims.u-tokyo.ac.jp/)	|日本人SNPsDB| | | |
 | [シロイヌナズナデータベース](http://biochem.agr.nagoya-u.ac.jp/atgenome/index_noframe.php3)	|シロイヌナズナゲノムデータベース	| | | |
 | [HGREP](http://hgrep.ims.u-tokyo.ac.jp/)	|ヒトゲノム再構築プロジェクト	| | | |
 | [dbSNP](http://www.ncbi.nlm.nih.gov/SNP)	|NCBIのSNPデータベース| | | |
