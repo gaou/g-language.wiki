@@ -10,7 +10,7 @@
 | [TIGR database](https://www.jcvi.org/cms/research/projects/tdb/overview/)	|Genome sequence	| | | |
 | [GenBank (protein)](https://www.ncbi.nlm.nih.gov/nucleotide)	|Protein sequence	| | | |
 | [SWISS-PROT at ExPASy](https://www.ncbi.nlm.nih.gov/protein)	|Protein sequence	| | | |
-| [PIR](http://www-nbrf.georgetown.edu/)	|Protein sequence	|[[http://pir.georgetown.edu/pirwww/aboutpir/publication.html|http://pir.georgetown.edu/pirwww/aboutpir/publication.html]]	| | |
+| [PIR](http://www-nbrf.georgetown.edu/)	|Protein sequence	|http://pir.georgetown.edu/pirwww/aboutpir/publication.html|http://pir.georgetown.edu/pirwww/aboutpir/publication.html	| | |
 | [Protein Data Bank](http://www.rcsb.org/pdb/)	|Protein sequence	| | | |
 | [http://www.rcsb.org/pdb/](http://www-nbrf.georgetown.edu/pirwww/search/textresid.html)	|Post-translational modifications	|[[http://pir.georgetown.edu/pirwww/dbinfo/resid.html|http://pir.georgetown.edu/pirwww/dbinfo/resid.html]]	| | |
 | [ENZYME](https://www.expasy.org/enzyme)	|Biochemical and biophysical information	| | | |
