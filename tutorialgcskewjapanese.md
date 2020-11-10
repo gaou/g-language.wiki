@@ -69,7 +69,7 @@ G-language System 起動時にロードされたゲノムデータは、全て $
 の中にはいっています。G-language System の標準関数の多くはこの$gbを引数として渡すことで動作します。
 
 #### 課題１： 
-$gb->new G("ecoli"); する時のファイルを代えて、//B.subtilis// ("bsub")、//Mycoplasma genitalium// ("mgen") などのゲノムではどういう特徴が見れるか観察してみましょう。また、その結果を比較し考察してみましょう。
+$gb->new G("ecoli"); する時のファイルを代えて、*B.subtilis* ("bsub")、*Mycoplasma genitalium* ("mgen") などのゲノムではどういう特徴が見れるか観察してみましょう。また、その結果を比較し考察してみましょう。
 
 # Step 2-GC skew の解析  
 
