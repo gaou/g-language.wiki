@@ -182,7 +182,7 @@ You can tell from this output, the deflection of synonym codons for the //tufA//
 #### Excercise 2: 
 
 Please calculate the codon usage percentage for the gene  (*dnaA*), witch codes DnaA protein and relates to DNA replication.
->Hint: rewrite  the line “codon_usage($gb, -CDSid=>'CDS113');” in the above script.
+>[Hint] rewrite  the line “codon_usage($gb, -CDSid=>'CDS113');” in the above script.
 
 
 
