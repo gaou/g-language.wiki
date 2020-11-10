@@ -1,9 +1,9 @@
-====== Introduction ======
+# Introduction 
 
 
 The sequence of nucleobase determines the sequence of the amino acid that constitutes protein. Each amino acid is coded with the links(codon) of three of the four nucleobases(A,T/U,G,C). There are 64 ways for the three bases to line up, compared to the twenty types of amino acid that exist. Actually, there are known to be several codons that correspond to an amino acid. In this way, a codon that codes the same amino acid is called a synonym codon. A deflection, peculiar to life species, is known to exist in syononym codon usage.
 
-====== Step 0 - Starting up the G-language System ======
+# Step 0 - Starting up the G-language System 
 
 Here, I will explain how to use the G-language System for beginners. As a precondition, it is expected that the biological knowledge shown above, and basic UNIX operating skills are already mastered.
 
@@ -11,17 +11,17 @@ Now, before we start to analyze codon usage, let’s start the G-language System
 
 For example, if you use the data file “bsub” (the complete genome of //Bacillus subtilis// in the GenBank format bundled with G-language System) under the current directory to analyze, you only need to input the next two lines to get ready.
 
-<code perl>
+```
   use G; 
   $gb = new G("bsub"); 
-</code>
+```
 Let’s try and execute the following  Perl script. (Please set the file name to “test.pl”)
-
+```
   perl test.pl  [ENTER] 
-
+```
 Did you get the following output?
 
-  
+``` 
              __/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/__/
                 
                    G-language  Genome Analysis Environment v.1.6.10
@@ -50,6 +50,7 @@ Did you get the following output?
               Others :         0 (0.00%) 
           AT Content :    56.48% 
           GC Content :    43.52% 
+```
   
 With the output of the Accession Number and the base content statistic, the G-language System informs that it has successfully read the data file (“bsub”).
 
@@ -60,7 +61,7 @@ Now, we will explain the script.
 
 
 
-=== Exercise 0: ===
+#### Exercise 0: 
 
 Load the complete genome data for other bacteria (such as “ecoli”, “cyano”, and “mgen”).
 >{Hint} Rewrite the line $gb->new G("bsub"); on the above script.
@@ -68,40 +69,41 @@ Load the complete genome data for other bacteria (such as “ecoli”, “cyano�
 
 
 
-====== Step1: Examples of standard function usage (1): Analyzing of codon usage among entire genes.  ======
+# Step1: Examples of standard function usage (1): Analyzing of codon usage among entire genes.  
 
 In the G-language System, there are several functions set for genome analysis. Now, let’s analyze codon usage for //B.subtilis//, using one of the standard functions “codon_usage()”. Please rewrite a line using the codon usage() function in the Perl script you have created in Step0.
 
-<code perl>
+```
   use G; 
   $gb = new G("bsub"); 
   codon_usage($gb); 
-</code>
+```
 
 If you execute the sript, codon usage percentage should be shown on the display, and the following codon table should be displayed.
 
 {{http://www.g-language.org/data/haruo/codon_table.gif}}
 
-This is the chart of the calculation of the frequency of synonym codons in the B//.subtilis// genome. Each amino acids sum of synonym codons frequancy equals one. For example, for phenylalanine(code:F), the percentage of TTC is 0.315 compared to 0.685 for TTT. Of the two synonym codons, it heavily uses TTT. Of the three synonym codons that exist, Isoleucine (code :i) heavily uses ATT. As you can see, there is a pattern in which each amino acid is biased upon a peculiar codon.
+This is the chart of the calculation of the frequency of synonym codons in the B*.subtilis* genome. Each amino acids sum of synonym codons frequancy equals one. For example, for phenylalanine(code:F), the percentage of TTC is 0.315 compared to 0.685 for TTT. Of the two synonym codons, it heavily uses TTT. Of the three synonym codons that exist, Isoleucine (code :i) heavily uses ATT. As you can see, there is a pattern in which each amino acid is biased upon a peculiar codon.
 
 
 
 
-=== Excercise 1: ===
+#### Excercise 1: 
 
-Compare and examine the deflection of each amino acids synonym codon usage for //Mycoplasma genitalium// (“mgen”) and //B.subtilis//. 
+Compare and examine the deflection of each amino acids synonym codon usage for *Mycoplasma genitalium* (“mgen”) and *B.subtilis*. 
 >[Hint]  Rewrite the line $gb->new G("bsub"); in the above script.
 
 
 
 
-====== Step2 Examples of standard function usage(2) : Analyzing of codon usage for each gene  ======
+# Step2 Examples of standard function usage(2) : Analyzing of codon usage for each gene 
 
 The standard functions for the G-language System has several options.
 
 The function “codon_usage()” has the following options.
 
-^option^description^
+|option |description |
+|:------|:------------|
 |-CDSid | specifies the ID for CDS in codon usage calculations. Calculates all genes for default.|
 |-output | specifies the output point. “stdout” outputs to the display, “f” ouputs to a file. The default is “stdout”.|
 |-filename | specifies the output file name. The default is “codon_usage.csv”.|
@@ -112,14 +114,15 @@ In Step 1, we calculated codon usage percentage in the whole genome universe, bu
 
 Please rewrite the script in Step one to the following example.
 
-<code perl>
+```
   use G; 
   $gb = new G("bsub"); 
   codon_usage($gb, -CDSid=>'CDS113'); 
-</code>
+```
 
-“CDS113” corresponds with the gene (//tufA//) that codes with the elongation factor (TU, EF-Tu). If you execute the above script, the codon usage percentage for the //tufA// gene should be shown on the display like the following example.
+“CDS113” corresponds with the gene (*tufA*) that codes with the elongation factor (TU, EF-Tu). If you execute the above script, the codon usage percentage for the *tufA* gene should be shown on the display like the following example.
 
+```
   / -> taa -> 1   1.000 
   A -> gca -> 2   0.074 
   A -> gcc -> 2   0.074 
@@ -165,6 +168,7 @@ Please rewrite the script in Step one to the following example.
   Y -> tac -> 9   0.818 
   Y -> tat -> 2   0.182 
   total -> 397 
+```
 
 It shows from the left, the abbreviation of the amino acid -> the codon -> the codon sum -> percentage of synonym codons.
 You can tell from this output, the deflection of synonym codons for the //tufA// gene, differs greatly from the pattern of the entire genome universe. For example, of the two synonym codons it possesses, phenylalanine (code: F) uses only TTC as a synonym codon. Of the four synonym codons it possesses, alanine (code :A) only uses GCT. 
@@ -173,7 +177,7 @@ You can tell from this output, the deflection of synonym codons for the //tufA//
 
 
 
-=== Excercise 2: ===
+#### Excercise 2: 
 
 Please calculate the codon usage percentage for the gene  (//dnaA//), witch codes DnaA protein and relates to DNA replication.
 >Hint: rewrite  the line “codon_usage($gb, -CDSid=>'CDS113');” in the above script.
@@ -181,7 +185,7 @@ Please calculate the codon usage percentage for the gene  (//dnaA//), witch code
 
 
 
-====== Step 3 Access to genome data  ======
+# Step 3 Access to genome data  
 The data read into the G-lanbuage System upon mobilization, is saved inside “$gb”.
  Now, we will explain simply how to access to each genome data inside “$gb”.
 For further explanations, use perldoc command to view the manuals,  
@@ -225,7 +229,7 @@ Now, I will show a part of the data file (“bsub”) that we have used.
   ...skip...
   4214761 ttacggaaaa aagacaaatt caaacaattt gcccctaaaa tcacgcatgt ggat 
   // 
-
+```
 $gb has the following structures.
 >LOCUS, HEADER, FEATURE1, FEATURE2, ... , FEATURE8444, CDS1, CDS2, ... , CDS4100, SEQ 
 For example, information for each CDS is inside structures named CDS1, CDS2, …, CDS4100(CDS+num.). For information for each structure, you access hierarchically like below.
@@ -237,17 +241,17 @@ All base sequences from Origin onward, are inside
 
 
 
-=== Excercise 3:  ===
+#### Excercise 3:  
 
 In the script written in Step 0, rewrite the following line that outputs the beginning and ending position for ‘CDS1’, and execute the file.
 
-<code perl>
+```
   print "$gb->{CDS1}->{start}..$gb->{CDS1}->{end}"; 
-</code>
+```
 
 Confirm the outcome corresponds to the data file above.
 
-====== Step 4- For further analysis  ======
+# Step 4- For further analysis  
 
 The G-language System has many gene analyzing functions as a standard, and each standard function in its own is capable of analyzing extensively. But in actual research, it is assumed that even more complex analyzing situations will occur. For this, a certain level of programming skills is required. For perl beginners, please reference the texts for “beginners session” and “newcomers study session”.
 
@@ -255,7 +259,7 @@ The G-language System not only supplies functions for genome analyzing, but prov
 
 $gb->cds() relays all CDS object names stored inside $gb in a sequence. For example, the script made in Question2 which analyzes codon usage percentage for the DnaA gene, should get the same result as above, even if you rewrite $gb->cds() like the following.
 
-<code perl>
+```
   use G; 
   $gb = new G("bsub"); 
    
@@ -264,27 +268,27 @@ $gb->cds() relays all CDS object names stored inside $gb in a sequence. For exam
         codon_usage($gb, -CDSid=>$cds); 
     } 
   } 
-</code>
+```
 
 Now, let me explain the script.
 (1) The foreach line has the following structure.
 
-<code perl>
+```
   foreach $variable (@array){ 
        #some process here.
    } 
-</code>
+```
 From the top, the element of the sequence is substituted with a variable, and is processed each time there is a substitution. Therefore, 
 “foreach $cds ($gb->cds()){” means to substitute sequence element(the object name of CDS)  to a variable called $cds in order and process it. This is the basic way to process by each gene in the G-language System.
 
 (2)With perl you can use a strong expression called regular expression. A common way to use this is to ask “does this regular expression match a certain word sequence?”
 This is written “variable=~/regular expression/.
 
-<code perl>
+```
   if($gb->{$cds}->{gene} =~ /dnaA/){ 
         codon_usage($gb, -CDSid=>$cds); 
    } 
-</code>
+```
 
 In the script above, it means if a gene($gb->{$cds}->{gene}) matches “dnaA”, it is to calculate the codon usage in the CDS. 
 　
