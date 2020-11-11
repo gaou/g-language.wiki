@@ -7,7 +7,7 @@ We here provide a REST service for this Restauro-G software.
 
 Users of this service should also consult the original documentations of Restauro-G, and cite the following article.
 
-  * Tamaki S, Arakawa K, Kono N, Tomita M, "Restauro-G: A Rapid Genome Re-Annotation System for Comparative Genomics", //Genomics Proteomics Bioinformatics//, 2007, **5**(1): 53-58. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17572364/))
+  * Tamaki S, Arakawa K, Kono N, Tomita M, "Restauro-G: A Rapid Genome Re-Annotation System for Comparative Genomics", *Genomics Proteomics Bioinformatics*, 2007, **5**(1): 53-58. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/17572364/))
 
 ### Overview 
 ##### Base URL 
