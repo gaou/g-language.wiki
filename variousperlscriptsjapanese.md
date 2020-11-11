@@ -176,7 +176,7 @@ system(qq!
 
 # Example 4 - ゲノム配列の情報と相関解析 
 
-以下のスクリプトはさまざまなゲノム情報を解析します。rRNAやtRNA遺伝子、CDSの数、ゲノムサイズ、塩基組成[100x(G+C)/(A+C+G+T)]、GC skew [(G-C)/(G+C)] の度合いを示すgcsi (GC skew index; http://www.ncbi.nlm.nih.gov/pubmed/19461976)といった解析です。
+以下のスクリプトはさまざまなゲノム情報を解析します。rRNAやtRNA遺伝子、CDSの数、ゲノムサイズ、塩基組成[100x(G+C)/(A+C+G+T)]、GC skew [(G-C)/(G+C)] の度合いを示すgcsi (GC skew index; http://www.ncbi.nlm.nih.gov/pubmed/19461976) といった解析です。
 
 ```
   use G;
