@@ -169,7 +169,7 @@ system(qq!
        !);
 ```
 
-このスクリプトを実行することで、3つのファイルを出力します。gene.aln(マルチアライメントファイル)とgene.dnd(デンドログラムファイル)とgene.ph(推定された系統樹ファイル)です。以下の系統樹はgene.phをTreeView(http://taxonomy.zoology.gla.ac.uk/rod/treeview.html)で描画したものです。
+このスクリプトを実行することで、3つのファイルを出力します。gene.aln(マルチアライメントファイル)とgene.dnd(デンドログラムファイル)とgene.ph(推定された系統樹ファイル)です。以下の系統樹はgene.phをTreeView(http://taxonomy.zoology.gla.ac.uk/rod/treeview.html) で描画したものです。
 
 ![hs_nj_rrs](https://user-images.githubusercontent.com/1005880/98643591-918b4700-2372-11eb-9e27-6a9af3ae8a07.png)
 
