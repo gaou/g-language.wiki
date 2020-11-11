@@ -7,7 +7,7 @@
       * [[Screenshots]]
   * [[Documentations|documents]]
       * [[AJAX Document Center|http://ws.g-language.org/gdoc/]]
-      * [[G-language Cookbook|]cookbook]
+      * [[G-language Cookbook|cookbook]]
       * [[Chaos Game Representation|http://www.g-language.org/wiki/cgr]]
   * [[G-language Bookmarklet|bookmarklet]]
       * [[Custom Bookmarklet Generator|http://www.g-language.org/cube/generator/]]
