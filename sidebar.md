@@ -2,7 +2,7 @@
   * [[home|Home]]
   * [[Software |Software / Download]]
       * [[changelog|Changelogs]]
-      * [[software#mailing_lists|software#mailing_lists]]
+      * [software#mailing_lists][software#mailing_lists|software#mailing_lists]]
       * [[software#development_web_site|Development]]
       * [[Screenshots]]
   * [[documents|Documentations]]
