@@ -3,7 +3,7 @@
   * [[Software |Software / Download]]
       * [[changelog|Changelogs]]
       * [[Mailing Lists|software#mailing_lists]]
-      * [[software#development_web_site|Development]]
+      * [[Development |software#development_web_site]]
       * [[Screenshots]]
   * [[documents|Documentations]]
       * [[http://ws.g-language.org/gdoc/|AJAX Document Center]]
