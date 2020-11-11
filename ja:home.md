@@ -10,7 +10,7 @@ G-language Genome Analysis Environmentの最大の特徴は既存の解析手法
 もしPackageに登録されていないプログラムを使いたいのならば自ら書き加えることもできます。
 G-language Genome Analysis Environmentを使うことでプログラムを書く時間が短縮でき、より高度な研究を行うことができるでしょう。
 
-{{ja:asimo640.jpg|}}
+![asimo640](https://user-images.githubusercontent.com/1005880/98774559-91e91800-242e-11eb-8269-a3cb34bc9510.jpg)
 
  ドキュメント 
 このページは日本語のドキュメントのページです。
