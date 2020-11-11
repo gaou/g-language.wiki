@@ -292,4 +292,4 @@ system(qq!
 ![cdsstatrplot_mgen](https://user-images.githubusercontent.com/1005880/98643688-b8497d80-2372-11eb-88d9-d1dca2f63019.png)
 
 
-図のstart-gcc3プロットより、マイコプラズマ菌のGC組成は特徴的な傾向を示していることが分かります。そして、gcc3-caiとgcc3-Ewプロっトより、GC組成とコドン使用頻度の偏りに相関があることが分かります。これらは先行研究の知見とも一致します(http://www.horizonpress.com/cimb/v/v3/v3n403.pdf・図2)。ライム病ボレリア(Borrelia burgdorferi; "g-language-1.8.10/share/genomes/bbur.gbk")ではGC skewとコドン使用頻度の偏りに相関が見られます。
+図のstart-gcc3プロットより、マイコプラズマ菌のGC組成は特徴的な傾向を示していることが分かります。そして、gcc3-caiとgcc3-Ewプロっトより、GC組成とコドン使用頻度の偏りに相関があることが分かります。これらは先行研究の知見とも一致します(http://www.horizonpress.com/cimb/v/v3/v3n403.pdf・図2)。 ライム病ボレリア(Borrelia burgdorferi; "g-language-1.8.10/share/genomes/bbur.gbk")ではGC skewとコドン使用頻度の偏りに相関が見られます。
