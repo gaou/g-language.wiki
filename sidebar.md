@@ -19,7 +19,7 @@
       * [[REST Web Service for E-Cell|https://github.com/gaou/g-language/wiki/ecell]]
       * [[REST Web Service for Restauro-G|https://github.com/gaou/g-language/wiki/restaurog]]
 
-  * [[soap|SOAP Web Service]]
+  * [[SOAP Web Service|soap]]
   * G-language Maps
       * [[GenomeProjector|http://www.g-language.org/GenomeProjector/]]
       * [[PathwayProjector|http://www.g-language.org/PathwayProjector/]]
