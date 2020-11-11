@@ -13,11 +13,11 @@
       * [[Custom Bookmarklet Generator|http://www.g-language.org/cube/generator/]]
   * [[G-Links annotation aggregator service|https://github.com/gaou/g-language/wiki/G-Links]]
   * [[REST Web Service|rest]]
-      * [[http://rest.g-language.org/emboss|REST Web Service for EMBOSS]]
-      * [[http://rest.g-language.org/keggapi|REST Web Service for KEGG API]]
-      * [[http://www.g-language.org/wiki/copasi|REST Web Service for COPASI]]
-      * [[http://www.g-language.org/wiki/ecell|REST Web Service for E-Cell]]
-      * [[http://www.g-language.org/wiki/restaurog|REST Web Service for Restauro-G]]
+      * [[REST Web Service for EMBOSS| ]]
+      * [[REST Web Service for KEGG API|  ]]
+      * [[REST Web Service for COPASI|  ]]
+      * [[REST Web Service for E-Cell| ]]
+      * [[REST Web Service for Restauro-G| ]]
 
   * [[soap|SOAP Web Service]]
   * G-language Maps
