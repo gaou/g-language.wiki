@@ -14,7 +14,7 @@
   * [[G-Links annotation aggregator service|https://github.com/gaou/g-language/wiki/G-Links]]
   * [[REST Web Service|rest]]
       * [[REST Web Service for EMBOSS|https://github.com/gaou/g-language/wiki/emboss]]
-      * [[REST Web Service for KEGG API|  ]]
+      * [[REST Web Service for KEGG API|https://github.com/gaou/g-language/wiki/keggapi]]
       * [[REST Web Service for COPASI|https://github.com/gaou/g-language/wiki/copasi]]
       * [[REST Web Service for E-Cell|https://github.com/gaou/g-language/wiki/ecell]]
       * [[REST Web Service for Restauro-G|https://github.com/gaou/g-language/wiki/restaurog]]
