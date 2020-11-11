@@ -48,7 +48,7 @@
 
 
 
-====== Contact ======
+# Contact 
 Kazuharu Arakawa, Ph.D. 
 
 G-language Project Leader
@@ -62,5 +62,3 @@ Tel/Fax: +81-466-47-5099
 <gaou@sfc.keio.ac.jp>
 
 
-\\
-\\
