@@ -11,7 +11,7 @@
       * [[Chaos Game Representation|http://www.g-language.org/wiki/cgr]]
   * [[G-language Bookmarklet|bookmarklet]]
       * [[Custom Bookmarklet Generator|http://www.g-language.org/cube/generator/]]
-  * [[G-Links annotation aggregator service|glinks]]
+  * [[G-Links annotation aggregator service|https://github.com/gaou/g-language/wiki/G-Links]]
   * [[REST Web Service|rest]]
       * [[http://rest.g-language.org/emboss|REST Web Service for EMBOSS]]
       * [[http://rest.g-language.org/keggapi|REST Web Service for KEGG API]]
