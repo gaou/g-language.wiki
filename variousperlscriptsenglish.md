@@ -178,7 +178,8 @@ The following phylogram was drawn using the gene.ph file as an input file of Tre
 
 # Example 4- Calculating genome statistics and their correlation analyses  
 
-The following script calculates various genome statistics such as rRNA gene number, tRNA gene number, protein-coding sequence (cds) number, genome size, GC content [100x(G+C)/(A+C+G+T)], and GC skew index (gcsi), which is a measure of the degree of GC skew [(G-C)/(G+C)] (http://www.ncbi.nlm.nih.gov/pubmed/19461976).
+The following script calculates various genome statistics such as rRNA gene number, tRNA gene number, protein-coding sequence (cds) number, genome size, GC content [100x(G+C)/(A+C+G+T)], and GC skew index (gcsi), which is a measure of the degree of GC skew [(G-C)/(G+C)]  
+ (http://www.ncbi.nlm.nih.gov/pubmed/19461976).
 
 ```
 use G;
