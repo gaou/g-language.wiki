@@ -171,7 +171,9 @@ system(qq!
 
 このスクリプトを実行することで、3つのファイルを出力します。gene.aln(マルチアライメントファイル)とgene.dnd(デンドログラムファイル)とgene.ph(推定された系統樹ファイル)です。以下の系統樹はgene.phをTreeView(http://taxonomy.zoology.gla.ac.uk/rod/treeview.html)で描画したものです。
 
-{{hs_nj_rrs.png?300|}}
+![hs_nj_rrs](https://user-images.githubusercontent.com/1005880/98643591-918b4700-2372-11eb-9e27-6a9af3ae8a07.png)
+
+
 # Example 4 - ゲノム配列の情報と相関解析 
 
 以下のスクリプトはさまざまなゲノム情報を解析します。rRNAやtRNA遺伝子、CDSの数、ゲノムサイズ、塩基組成[100x(G+C)/(A+C+G+T)]、GC skew [(G-C)/(G+C)] の度合いを示すgcsi (GC skew index; http://www.ncbi.nlm.nih.gov/pubmed/19461976)といった解析です。
@@ -241,7 +243,7 @@ system(qq!
 
 実行するとこのようなグラフが生成されます。
 
-{{genomestatrplot.png?600|}}
+![genomestatrplot](https://user-images.githubusercontent.com/1005880/98643639-a36cea00-2372-11eb-83dd-5a25f873260a.png)
 
 先行研究で指摘されるように(http://nar.oxfordjournals.org/cgi/content/full/33/4/1141/FIG4)、rRNA遺伝子数とtRNA遺伝子数に強い正の相関があることがわかります
 (rRNA-tRNAのプロットが相関係数r=0.9を示している)。同様に、別の先行研究で指摘されていますように(http://www.pnas.org/content/101/9/3160/F2.expansion.html)、CDS数とゲノムサイズにも強い正の相関が見られます(cds-sizeのプロットが相関係数r=1を示している)。
@@ -287,6 +289,7 @@ system(qq!
 
 得られた結果の散布図と相関係数は、Example 4で示したようにRコマンドを書き加えることで描画されます。このスクリプトを実行すると'Rplot.ps'というファイルが出力されます。
 
-{{cdsstatrplot_mgen.png?600|}}
+![cdsstatrplot_mgen](https://user-images.githubusercontent.com/1005880/98643688-b8497d80-2372-11eb-88d9-d1dca2f63019.png)
+
 
 図のstart-gcc3プロットより、マイコプラズマ菌のGC組成は特徴的な傾向を示していることが分かります。そして、gcc3-caiとgcc3-Ewプロっトより、GC組成とコドン使用頻度の偏りに相関があることが分かります。これらは先行研究の知見とも一致します(http://www.horizonpress.com/cimb/v/v3/v3n403.pdf・図2)。ライム病ボレリア(Borrelia burgdorferi; "g-language-1.8.10/share/genomes/bbur.gbk")ではGC skewとコドン使用頻度の偏りに相関が見られます。
