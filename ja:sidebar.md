@@ -1,5 +1,5 @@
 # メニュー 
-  * [[ja:home|ホーム]]
+  * [[ホーム|ja:home]]
   * [[ソフトウェア|http://bioinformatics.org/project/?group_id=133]]
   * [[関連論文|http://www.g-language.org/poster.html]]
   * [[ドキュメンテーション|ja:documents]]
@@ -7,7 +7,7 @@
   * [[リンク|http://www.g-language.org/link.html]]  
 
 
-  * [[:英語ページ (English)|documents]]
+  * [[英語ページ (English)|documents]]
 
 # 関連プロジェクト 
   * [[Institute for Advanced Biosciences|http://www.iab.keio.ac.jp/]]
