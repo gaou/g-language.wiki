@@ -1,9 +1,9 @@
 ## Menu 
   * [[home|Home]]
-  * [[Software|Software / Download]]
+  * [[Software/ Download|Software / Download]]
       * [[changelog|Changelogs]]
-      * [[software#mailing_lists|Mailing Lists]]
-      * [[software#development_web_site|Development]]
+      * [[Mailing Lists|Mailing Lists]]
+      * [[Development|Development]]
       * [[Screenshots]]
   * [[documents|Documentations]]
       * [[http://ws.g-language.org/gdoc/|AJAX Document Center]]
