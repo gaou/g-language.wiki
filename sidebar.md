@@ -28,7 +28,7 @@
   * [[Posters|http://web.sfc.keio.ac.jp/%7Egaou/Leaflets/Posters.html]]
   * [[Gallery|http://www.g-language.org/gallery/]]
 
-\\
+
 
 # Related Projects 
   * [[Institute for Advanced Biosciences|http://www.iab.keio.ac.jp/en/]]
@@ -44,21 +44,21 @@
   * [[E-Cell 3D|http://ecell3d.iab.keio.ac.jp/]]
   * [[Bio::ECell (CPAN)|http://search.cpan.org/~gaou/Bio-ECell-0.02/]]
   * [[E.coli multi-omics database|http://ecoli.iab.keio.ac.jp/]]
-  * [[Genomic compositional skews|]http://www.g-language.org/data/oriter/]
+  * [[Genomic compositional skews|http://www.g-language.org/data/oriter/]]
 
-\\
+
 
 ====== Contact ======
-Kazuharu Arakawa, Ph.D. \\
+Kazuharu Arakawa, Ph.D. 
 
-G-language Project Leader\\
-Assistant Professor\\
+G-language Project Leader
+Assistant Professor
 
-Institute for Advanced Biosciences\\
-Keio University\\
+Institute for Advanced Biosciences
+Keio University
 
-252-8520 Japan\\
-Tel/Fax: +81-466-47-5099 \\
+252-8520 Japan
+Tel/Fax: +81-466-47-5099 
 <gaou@sfc.keio.ac.jp>
 
 
