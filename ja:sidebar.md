@@ -4,7 +4,11 @@
   * [[関連論文|http://www.g-language.org/poster.html]]
   * [[ドキュメンテーション|ja:documents]]
   * [[メンバー|http://www.g-language.org/member.html]]
-  * [[リンク|http://www.g-language.org/link.html]]  
+  * [[リンク|http://www.g-language.org/link.html]]   
+
+
+
+ 
 
 
   * [[英語ページ (English)|documents]]
