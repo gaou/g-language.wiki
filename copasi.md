@@ -10,7 +10,7 @@ We here provide a REST service for this COPASI software as a proxy to the COPASI
 
 Users of this service should also consult the original documentations of COPASI, and cite the following article.
 
-  * Hoops, S., Sahle, S., Gauges, R., Lee, C., Pahle, J., Simus, N., Singhal, M., Xu, L., Mendes, P., and Kummer, U. (2006). COPASI — a COmplex PAthway SImulator. //Bioinformatics// **22**, 3067-74.
+  * Hoops, S., Sahle, S., Gauges, R., Lee, C., Pahle, J., Simus, N., Singhal, M., Xu, L., Mendes, P., and Kummer, U. (2006). COPASI — a COmplex PAthway SImulator. *Bioinformatics* **22**, 3067-74.
 
 ### Overview 
 ##### Base URL 
