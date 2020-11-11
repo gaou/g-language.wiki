@@ -59,7 +59,6 @@ Keio University
   
 252-8520 Japan
 Tel/Fax: +81-466-47-5099   
-
 <gaou@sfc.keio.ac.jp>
 
 
