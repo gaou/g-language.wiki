@@ -41,7 +41,7 @@ Regarding referring of namespaces, images and other media files are handled like
 
 ## Deleting namespaces 
 
-When all pages inside a namespace are removed (see [[delete a page|page#delete_a_page]]) the namespace logically doesn’t exist anymore. DokuWiki usually deletes the now empty directory as well.
+When all pages inside a namespace are removed (see [[delete a page|https://www.dokuwiki.org/page#delete_a_page]]) the namespace logically doesn’t exist anymore. DokuWiki usually deletes the now empty directory as well.
 
 ## How  to rename namespaces? 
 
@@ -61,7 +61,7 @@ For example, on a Unix host, you could:
   * move: ''mv /dokuwiki_base/data/attic/old_namespace /dokuwiki_base/data/attic/new_namespace'' \\ or remove: ''rm -Rf /dokuwiki_base/data/attic/old_namespace'' 
 Note that the ''old_namespace'' and/or ''new_namespace'' words may need to be encoded if they are on a non-Latin character set (i.e. Greek, Russian, etc).
 
-  * Correct (by editing them) all the links to the pages under the //moved// namespace (you can discover those before moving the namespace by reviewing each page's [[backlinks]]).
+  * Correct (by editing them) all the links to the pages under the *moved* namespace (you can discover those before moving the namespace by reviewing each page's [[backlinks|https://www.dokuwiki.org/backlinks]]).
 
   * Browse each and every page under the new namespace. This will create the missing indexing information and metadata for the pages under the moved namespace.
 
@@ -74,7 +74,7 @@ However, you will still have lots of junk left around. For example in ''data/cha
   * ''rm -Rf /dokuwiki_base/data/cache/purgefile''
   * Browse each and every page of your Wiki.
 
-DISCLAIMER: I understand this is convoluted (and maybe I missed/messed a couple of things you should also do). All in all this is a PITA. You may also use a couple of [[plugins]] that are available for (re)building the searchindex for the complete wiki, erasing entire cache and/or old wiki revisions thus avoiding having to do this manually.
+DISCLAIMER: I understand this is convoluted (and maybe I missed/messed a couple of things you should also do). All in all this is a PITA. You may also use a couple of [[plugins|https://www.dokuwiki.org/plugins]] that are available for (re)building the searchindex for the complete wiki, erasing entire cache and/or old wiki revisions thus avoiding having to do this manually.
 
 ## Namespace Default Linking 
 
@@ -89,7 +89,7 @@ foo:bar:bar
 foo:bar
 ```
 
-The pages are checked in that order and whatever page is found first will be linked to. [[config:autoplural|Autoplural]] linking is not done for those links.
+The pages are checked in that order and whatever page is found first will be linked to. [[Autoplural|https://www.dokuwiki.org/config:autoplural]] linking is not done for those links.
 
 ## Interwiki Links 
 
