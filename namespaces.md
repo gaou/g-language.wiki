@@ -1,5 +1,5 @@
 
-===== Creating Namespaces =====
+## Creating Namespaces 
 
 You don't need to create namespaces separately; simply create pages with colons in the [[pagename]]. 
 The token after the last colon will be the name of the page itself, while all other tokens are namespaces. 
@@ -9,7 +9,8 @@ A namespace can be created in the media manager after having selected a file on 
 
 In DokuWiki, pages are created as in every other wiki. Simply create a link to a non existing page, follow this link, and click on Create this page. See also [[.:page#create_a_page|Adding pages]].
 
-^  Examples:  ^^
+|  Examples:  |      |
+|:------------|:------------|
 |example\\ .example\\ .:example|refers to the page "example" in the **current** namespace.|
 |:example|refers to the page "example" in the **root** namespace.|
 |..example\\ ..:example\\ .:..:example|refers to the page "example" in the **parent** namespace|
@@ -26,22 +27,22 @@ Links are absolute if and only if they have a ":" prefix or have no prefix but d
 
 Links relative to the current namespace may also begin with either "." or ".:" (".." or "..:" for parent namespace).
 
-===== Referring Images =====
+## Referring Images 
 
 Regarding referring of namespaces, images and other media files are handled like wiki pages. That means, the following refers to an image that belongs to the current namespace:
-<code>
+```
 {{image.jpg}}
-</code>
+```
 
 
 
-===== Deleting namespaces =====
+## Deleting namespaces 
 
 When all pages inside a namespace are removed (see [[page#delete_a_page|delete a page]]) the namespace logically doesn’t exist anymore. DokuWiki usually deletes the now empty directory as well.
 
-===== How  to rename namespaces? =====
+## How  to rename namespaces? 
 
-==== Manual way ====
+### Manual way 
 
 In order to rename a namespace manually you will have to:
   * Rename the folders that represent the namespace in:
@@ -72,22 +73,22 @@ However, you will still have lots of junk left around. For example in ''data/cha
 
 DISCLAIMER: I understand this is convoluted (and maybe I missed/messed a couple of things you should also do). All in all this is a PITA. You may also use a couple of [[plugins]] that are available for (re)building the searchindex for the complete wiki, erasing entire cache and/or old wiki revisions thus avoiding having to do this manually.
 
-===== Namespace Default Linking =====
+## Namespace Default Linking 
 
 It is possible to link to the default file of a namespace by ending the linkid
 with a colon: ''%%[[foo:bar:]]%%''. Which page the link links to is dependent on the
 existence of certain named files. For ''%%[[foo:bar:]]%%'' the following pages are
 checked:
 
-<code>
+```
 foo:bar:$conf['start']
 foo:bar:bar
 foo:bar
-</code>
+```
 
 The pages are checked in that order and whatever page is found first will be linked to. [[config:autoplural|Autoplural]] linking is not done for those links.
 
-===== Interwiki Links =====
+## Interwiki Links 
 
 DokuWiki supports Interwiki links. These are quick links to other Wikis.
 For example: [[wp>Wiki]] is a link to Wikipedia's page about Wikis. → Main article: [[doku>Interwiki]]
