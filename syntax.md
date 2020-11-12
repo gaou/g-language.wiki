@@ -46,14 +46,14 @@ http://www.google.com
 
 ### Internal 
 
-Internal links are created by using square brackets. You can either just give a [[pagename]] or use an additional [[pagename|link text]].
+Internal links are created by using square brackets. You can either just give a [[pagename|https://github.com/gaou/g-language/wiki/playground]] or use an additional [[link text|]].
 
   Internal links are created by using square brackets. You can either just give
-  a [[pagename]] or use an additional [[pagename|link text]].
+  a or use an additional [[link text|https://github.com/gaou/g-language/wiki/playground]].
 
-[[doku>pagename|Wiki pagenames]] are converted to lowercase automatically, special characters are not allowed.
+[[Wiki pagenames|https://www.dokuwiki.org/pagename]] are converted to lowercase automatically, special characters are not allowed.
 
-You can use [[some:namespaces]] by using a colon in the pagename.
+You can use [[some:namespaces]|https://www.dokuwiki.org/namespaces] by using a colon in the pagename.
 
   You can use [[some:namespaces]] by using a colon in the pagename.
 
