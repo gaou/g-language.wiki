@@ -79,8 +79,8 @@ DISCLAIMER: I understand this is convoluted (and maybe I missed/messed a couple 
 ## Namespace Default Linking 
 
 It is possible to link to the default file of a namespace by ending the linkid
-with a colon: ''%%[[foo:bar:]]%%''. Which page the link links to is dependent on the
-existence of certain named files. For ''%%[[foo:bar:]]%%'' the following pages are
+with a colon: ''[[foo:bar:]]''. Which page the link links to is dependent on the
+existence of certain named files. For ''[[foo:bar:]]'' the following pages are
 checked:
 
 ```
