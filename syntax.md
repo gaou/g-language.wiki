@@ -37,7 +37,7 @@ DokuWiki supports multiple ways of creating links.
 ### External 
 
 External links are recognized automagically: http://www.google.com or simply www.google.com - You can set the link text as well: [[This Link points to google|http://www.google.com]]. Email addresses like this one: <andi@splitbrain.org> are recognized, too.
-http://www.google.com
+
 
 ```
   DokuWiki supports multiple ways of creating links. External links are recognized
