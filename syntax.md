@@ -51,21 +51,23 @@ External links are recognized automagically: http://www.google.com or simply www
 
 Internal links are created by using square brackets. You can either just give a [[pagename|https://github.com/gaou/g-language/wiki/playground]] or use an additional [[link text|]].
 
+```
   Internal links are created by using square brackets. You can either just give
   a or use an additional [[link text|https://github.com/gaou/g-language/wiki/playground]].
+```
 
 [[Wiki pagenames|https://www.dokuwiki.org/pagename]] are converted to lowercase automatically, special characters are not allowed.
 
 You can use [[some:namespaces]|https://www.dokuwiki.org/namespaces] by using a colon in the pagename.
-
+```
   You can use [[some:namespaces]] by using a colon in the pagename.
+```
+For details about namespaces see [[namespaces|https://www.dokuwiki.org/namespaces]].
 
-For details about namespaces see [[doku>namespaces]].
-
-Linking to a specific section is possible, too. Just add the section name behind a hash character as known from HTML. This links to [[syntax#internal|this Section]].
-
+Linking to a specific section is possible, too. Just add the section name behind a hash character as known from HTML. This links to [[|this Section|http://link.g-language.org/wiki/wiki/syntax#internal]].
+```
   This links to [[syntax#internal|this Section]].
-
+```
 Notes:
 
   * Links to [[syntax|existing pages]] are shown in a different style from [[nonexisting]] ones.
