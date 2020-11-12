@@ -8,7 +8,7 @@
   * [Documentations](Documents)
       * [AJAX Document Center](https://rest.g-language.org/gdoc/)
       * [G-language Cookbook](cookbook)
-      * [Chaos Game Representation](http://www.g-language.org/wiki/cgr)
+      * [Chaos Game Representation](https://github.com/gaou/g-language/wiki/cgr)
   * [G-language Bookmarklet](Bookmarklet)
       * [Custom Bookmarklet Generator](http://www.g-language.org/cube/generator/)
   * [G-Links annotation aggregator service](G-Links)
