@@ -41,7 +41,7 @@ Regarding referring of namespaces, images and other media files are handled like
 
 ## Deleting namespaces 
 
-When all pages inside a namespace are removed (see [[page#delete_a_page|delete a page]]) the namespace logically doesn’t exist anymore. DokuWiki usually deletes the now empty directory as well.
+When all pages inside a namespace are removed (see [[delete a page|page#delete_a_page]]) the namespace logically doesn’t exist anymore. DokuWiki usually deletes the now empty directory as well.
 
 ## How  to rename namespaces? 
 
