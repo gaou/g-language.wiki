@@ -10,7 +10,7 @@ A namespace can be created in the media manager after having selected a file on 
 In DokuWiki, pages are created as in every other wiki. Simply create a link to a non existing page, follow this link, and click on Create this page. See also [[Adding pages|https://www.dokuwiki.org/page#create_a_page]].
 
 |  Examples:  |      |
-|:------------|:------------|
+|:------------|:------------------------|
 |example\\ .example\\ .:example|refers to the page "example" in the **current** namespace.|
 |:example|refers to the page "example" in the **root** namespace.|
 |..example\\ ..:example\\ .:..:example|refers to the page "example" in the **parent** namespace|
