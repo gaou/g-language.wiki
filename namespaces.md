@@ -7,7 +7,7 @@ All namespaces used in your pagename that don't exist already will be created by
 
 A namespace can be created in the media manager after having selected a file on the local computer and adding a ''name:'' (of namespace wanted) just before the media file name and then clicking ''upload''. This will create on the fly the namespace (folder) for the file media, visible after a refresh of the windows.
 
-In DokuWiki, pages are created as in every other wiki. Simply create a link to a non existing page, follow this link, and click on Create this page. See also [[Adding pages|.:page#create_a_page]].
+In DokuWiki, pages are created as in every other wiki. Simply create a link to a non existing page, follow this link, and click on Create this page. See also [[Adding pages|https://www.dokuwiki.org/page#create_a_page]].
 
 |  Examples:  |      |
 |:------------|:------------|
