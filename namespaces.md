@@ -1,7 +1,7 @@
 
 ## Creating Namespaces 
 
-You don't need to create namespaces separately; simply create pages with colons in the [[https://www.dokuwiki.org/pagename|pagename]]. 
+You don't need to create namespaces separately; simply create pages with colons in the [[pagename|https://www.dokuwiki.org/pagename]]. 
 The token after the last colon will be the name of the page itself, while all other tokens are namespaces. 
 All namespaces used in your pagename that don't exist already will be created by DokuWiki automatically.
 
