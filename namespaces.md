@@ -20,7 +20,7 @@ In DokuWiki, pages are created as in every other wiki. Simply create a link to a
 |..ns1:ns2:example\\ ..:ns1:ns2:example|refers to the page "example" in the namespace ns2. The namespace ns2 is located beneath the namespace ns1; the namespace ns1 is located **beside the current** namespace (i.e. both ns1 and the current namespace are beneath the same parent namespace, wherever according to the root namespace this parent may be located itself).|
 |.ns1:ns2:\\ .:ns1:ns2:|refers to the page "start" in the namespace ns2. The namespace ns2 is located beneath the namespace ns1; the namespace ns1 is located beneath the current namespace.\\ \\ (The default page can be named something other than "start" by adjusting the [[config:startpage]] configuration setting.)| 
 
-: ! : Gotcha: The syntax for relative and absolute internal links is non-unique and complex relative to directory and filename conventions.
+:warning: Gotcha: The syntax for relative and absolute internal links is non-unique and complex relative to directory and filename conventions.
 
 
 Links are absolute if and only if they have a ":" prefix or have no prefix but do have intermediate (or suffix) ":"
