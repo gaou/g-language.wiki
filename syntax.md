@@ -1,22 +1,23 @@
 # Formatting Syntax 
 
-[[dokuWiki|https://www.dokuwiki.org/DokuWiki]] supports some simple markup language, which tries to make the datafiles to be as readable as possible. This page contains all possible syntax you may use when editing the pages. Simply have a look at the source of this page by pressing "Edit this page". If you want to try something, just use the [[playground:playground|playground]] page. The simpler markup is easily accessible via [[quickbuttons|https://www.dokuwiki.org/toolbar]], too.
+[[dokuWiki|https://www.dokuwiki.org/DokuWiki]] supports some simple markup language, which tries to make the datafiles to be as readable as possible. This page contains all possible syntax you may use when editing the pages. Simply have a look at the source of this page by pressing "Edit this page". If you want to try something, just use the [[playground|https://github.com/gaou/g-language/wiki/playground]] page. The simpler markup is easily accessible via [[quickbuttons|https://www.dokuwiki.org/toolbar]], too.
 
-===== Basic Text Formatting =====
+## Basic Text Formatting 
 
-DokuWiki supports **bold**, //italic//, __underlined__ and ''monospaced'' texts. Of course you can **__//''combine''//__** all these.
+DokuWiki supports **bold**, *italic*, __underlined__ and ''monospaced'' texts. Of course you can **__*''combine''*__** all these.
 
+```
   DokuWiki supports **bold**, //italic//, __underlined__ and ''monospaced'' texts.
   Of course you can **__//''combine''//__** all these.
-
+```
 You can use <sub>subscript</sub> and <sup>superscript</sup>, too.
-
+```
   You can use <sub>subscript</sub> and <sup>superscript</sup>, too.
-
+```
 You can mark something as <del>deleted</del> as well.
-
+```
   You can mark something as <del>deleted</del> as well.
-
+```
 **Paragraphs** are created from blank lines. If you want to **force a newline** without a paragraph, you can use two backslashes followed by a whitespace or the end of line.
 
 This is some text with some linebreaks\\ Note that the
@@ -26,14 +27,14 @@ or followed by\\ a whitespace \\this happens without it.
   This is some text with some linebreaks\\ Note that the
   two backslashes are only recognized at the end of a line\\
   or followed by\\ a whitespace \\this happens without it.
-
+```
 You should use forced newlines only if really needed.
-
-===== Links =====
+```
+## Links 
 
 DokuWiki supports multiple ways of creating links.
 
-==== External ====
+### External 
 
 External links are recognized automagically: http://www.google.com or simply www.google.com - You can set the link text as well: [[http://www.google.com|This Link points to google]]. Email addresses like this one: <andi@splitbrain.org> are recognized, too.
 
@@ -42,7 +43,7 @@ External links are recognized automagically: http://www.google.com or simply www
   link text as well: [[http://www.google.com|This Link points to google]]. Email
   addresses like this one: <andi@splitbrain.org> are recognized, too.
 
-==== Internal ====
+### Internal 
 
 Internal links are created by using square brackets. You can either just give a [[pagename]] or use an additional [[pagename|link text]].
 
@@ -67,14 +68,14 @@ Notes:
   * DokuWiki does not use [[wp>CamelCase]] to automatically create links by default, but this behavior can be enabled in the [[doku>config]] file. Hint: If DokuWiki is a link, then it's enabled.
   * When a section's heading is changed, its bookmark changes, too. So don't rely on section linking too much.
 
-==== Interwiki ====
+### Interwiki 
 
 DokuWiki supports [[doku>Interwiki]] links. These are quick links to other Wikis. For example this is a link to Wikipedia's page about Wikis: [[wp>Wiki]].
 
   DokuWiki supports [[doku>Interwiki]] links. These are quick links to other Wikis.
   For example this is a link to Wikipedia's page about Wikis: [[wp>Wiki]].
 
-==== Windows Shares ====
+### Windows Shares 
 
 Windows shares like [[\\server\share|this]] are recognized, too. Please note that these only make sense in a homogeneous user group like a corporate [[wp>Intranet]].
 
@@ -92,7 +93,7 @@ Notes:
 $lang['js']['nosmblinks'] = '';
 </code>
 
-==== Image Links ====
+### Image Links 
 
 You can also use an image to link to another internal or external page by combining the syntax for links and [[#images_and_other_files|images]] (see below) like this:
 
@@ -104,29 +105,29 @@ Please note: The image formatting is the only formatting syntax accepted in link
 
 The whole [[#images_and_other_files|image]] and [[#links|link]] syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
 
-===== Footnotes =====
+## Footnotes 
 
 You can add footnotes ((This is a footnote)) by using double parentheses.
 
   You can add footnotes ((This is a footnote)) by using double parentheses.
 
-===== Sectioning =====
+## Sectioning 
 
 You can use up to five different levels of headlines to structure your content. If you have more than three headlines, a table of contents is generated automatically -- this can be disabled by including the string ''<nowiki>~~NOTOC~~</nowiki>'' in the document.
 
-==== Headline Level 3 ====
-=== Headline Level 4 ===
-== Headline Level 5 ==
+### Headline Level 3 
+#### Headline Level 4 
+##### Headline Level 5 
 
-  ==== Headline Level 3 ====
-  === Headline Level 4 ===
-  == Headline Level 5 ==
+  ### Headline Level 3 
+  #### Headline Level 4 
+  ##### Headline Level 5 
 
 By using four or more dashes, you can make a horizontal line:
 
 ----
 
-===== Media Files =====
+## Media Files 
 
 You can include external and internal [[doku>images|images, videos and audio files]] with curly brackets. Optionally you can specify the size of them.
 
@@ -164,7 +165,7 @@ Of course, you can add a title (displayed as a tooltip by most browsers), too.
 
 For linking an image to another page see [[#Image Links]] above.
 
-==== Supported Media Formats ====
+### Supported Media Formats 
 
 DokuWiki can embed the following media formats directly.
 
