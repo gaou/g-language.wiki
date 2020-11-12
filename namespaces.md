@@ -94,4 +94,4 @@ The pages are checked in that order and whatever page is found first will be lin
 ## Interwiki Links 
 
 DokuWiki supports Interwiki links. These are quick links to other Wikis.
-For example: [[wp>Wiki]] is a link to Wikipedia's page about Wikis. → Main article: [[doku>Interwiki]]
+For example: [[Wiki|https://en.wikipedia.org/wiki/Wiki]] is a link to Wikipedia's page about Wikis. → Main article: [[Interwiki|https://www.dokuwiki.org/Interwiki]]
