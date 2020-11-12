@@ -70,16 +70,16 @@ Linking to a specific section is possible, too. Just add the section name behind
 ```
 Notes:
 
-  * Links to [[syntax|existing pages]] are shown in a different style from [[nonexisting]] ones.
-  * DokuWiki does not use [[wp>CamelCase]] to automatically create links by default, but this behavior can be enabled in the [[doku>config]] file. Hint: If DokuWiki is a link, then it's enabled.
+  * Links to [[syntax|https://github.com/gaou/g-language/wiki/syntax]] are shown in a different style from [[nonexisting]] ones.
+  * DokuWiki does not use [[CamelCase|https://en.wikipedia.org/wiki/Camel_case]] to automatically create links by default, but this behavior can be enabled in the [[config|https://www.dokuwiki.org/config]] file. Hint: If DokuWiki is a link, then it's enabled.
   * When a section's heading is changed, its bookmark changes, too. So don't rely on section linking too much.
 
 ### Interwiki 
 
-DokuWiki supports [[doku>Interwiki]] links. These are quick links to other Wikis. For example this is a link to Wikipedia's page about Wikis: [[wp>Wiki]].
+DokuWiki supports [[Interwiki|https://www.dokuwiki.org/Interwiki]] links. These are quick links to other Wikis. For example this is a link to Wikipedia's page about Wikis: [[wp>Wiki]].
 
   DokuWiki supports [[doku>Interwiki]] links. These are quick links to other Wikis.
-  For example this is a link to Wikipedia's page about Wikis: [[wp>Wiki]].
+  For example this is a link to Wikipedia's page about Wikis: [[Wiki｜https://en.wikipedia.org/wiki/Wiki]].
 
 ### Windows Shares 
 
