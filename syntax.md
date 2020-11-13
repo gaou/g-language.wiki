@@ -249,12 +249,12 @@ DokuWiki converts commonly used [[emoticon|https://en.wikipedia.org/wiki/Emotico
   *  :open_mouth:  8-O 
   *  :worried:  :-( 
   *  :simple_smile:  :-)  
-  * =)  %%  =)   
+  * 　=)  %%  =)   
   *  :grimacing: :-/ 
   *  :confused:  :-\  
   *  :unamused:  :-?  
   *  :smiley:  :-D  
-  * :-P %%  :-P  
+  *  :stuck_out_tongue_closed_eyes:  
   *  :grinning:-O  
   *  :no_mouth:  :-X  
   *  :confused: :-|  
