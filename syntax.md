@@ -245,26 +245,26 @@ The text to image conversion is mainly done for smileys. And the text to HTML co
 
 DokuWiki converts commonly used [[emoticon|https://en.wikipedia.org/wiki/Emoticon]]s to their graphical equivalents. Those [[Smileys|https://www.dokuwiki.org/Smileys]] and other images can be configured and extended. Here is an overview of Smileys included in DokuWiki:
 
-  *  :sunglasses: 8-)  %%  
-  * 8-O %%  8-O  %%
-  * :-( %%  :-(  %%
-  * :-) %%  :-)  %%
-  * =)  %%  =)   %%
-  * :-/ %%  :-/  %%
-  * :-\ %%  :-\  %%
-  * :-? %%  :-?  %%
-  * :-D %%  :-D  %%
-  * :-P %%  :-P  %%
-  * :-O %%  :-O  %%
-  * :-X %%  :-X  %%
-  * :-| %%  :-|  %%
-  * ;-) %%  ;-)  %%
-  * ^_^ %%  ^_^  %%
-  * :?: %%  :?:  %%
-  * :!: %%  :!:  %%
-  * LOL %%  LOL  %%
-  * FIXME %%  FIXME %%
-  * DELETEME %% DELETEME %%
+  *  :sunglasses: 8-)   
+  *  :open_mouth:  8-O 
+  *  :worried:  :-( 
+  *  :smiley:  :-)  
+  * =)  %%  =)   
+  *  :grimacing:  
+  * :-\ %%  :-\  
+  * :-? %%  :-?  
+  * :-D %%  :-D  
+  * :-P %%  :-P  
+  *  :grinning:-O  
+  *  :no_mouth:  :-X  
+  *  :confused: :-|  
+  *  :wink:  ;-)  
+  *  :smile:  ^_^  
+  *  :question:  :?:  
+  *  :warning:  :!:  
+  * LOL %%  LOL  
+  * FIXME %%  FIXME 
+  * DELETEME %% DELETEME 
 
 ==== Text to HTML Conversions ====
 
