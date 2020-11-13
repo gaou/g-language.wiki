@@ -149,7 +149,8 @@ Real size:                        ![dokuwiki-128](https://user-images.githubuser
 
 Resize to given width:            ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
 
-Resize to given width and height[^2]： ((when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing))
+Resize to given width and height ((2)when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing)  
+
 ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)  
 
 Resized external image:          
@@ -162,11 +163,13 @@ Resized external image:
 
 By using left or right whitespaces you can choose the alignment.
 
-{{ wiki:![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)}}
+![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
 
-{{wiki:dokuwiki-128.png }}
+![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
 
-{{ wiki:dokuwiki-128.png }}
+
+![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
+
 ```
   {{ wiki:dokuwiki-128.png}}
   {{wiki:dokuwiki-128.png }}
@@ -174,17 +177,18 @@ By using left or right whitespaces you can choose the alignment.
 ```
 Of course, you can add a title (displayed as a tooltip by most browsers), too.
 
-{{ wiki:dokuwiki-128.png |This is the caption}}
-
+![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
+```
   {{ wiki:dokuwiki-128.png |This is the caption}}
-
-For linking an image to another page see [[#Image Links]] above.
+```
+For linking an image to another page see [[Image Links|http://link.g-language.org/wiki/wiki/syntax#image_links]] above.
 
 ### Supported Media Formats 
 
 DokuWiki can embed the following media formats directly.
 
 | Image | ''gif'', ''jpg'', ''png''  |
+|:------|:---------------------------|
 | Video | ''webm'', ''ogv'', ''mp4'' |
 | Audio | ''ogg'', ''mp3'', ''wav''  |
 | Flash | ''swf''                    |
@@ -193,11 +197,10 @@ If you specify a filename that is not a supported media format, then it will be 
 
 By adding ''?linkonly'' you provide a link to the media without displaying it inline
 
-  {{wiki:dokuwiki-128.png?linkonly}}
-
-{{wiki:dokuwiki-128.png?linkonly}} This is just a link to the image.
-
-==== Fallback Formats ====
+```
+[[dokuwiki-128.png|http://link.g-language.org/wiki/_media/wiki/dokuwiki-128.png}} This is just a link to the image.
+```
+### Fallback Formats 
 
 Unfortunately not all browsers understand all video and audio formats. To mitigate the problem, you can upload your file in different formats for maximum browser compatibility.
 
