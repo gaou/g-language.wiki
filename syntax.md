@@ -248,45 +248,45 @@ DokuWiki converts commonly used [[emoticon|https://en.wikipedia.org/wiki/Emotico
   *  :sunglasses: sunglasses   
   *  :open_mouth: open_mouth
   *  :worried:  　worried
-  *  :simple:  :-)  
+  *  :simple_smile:  simple_smile  
   * 　=)  %%  =)   
-  *  :grimacing: :-/ 
-  *  :confused:  :-\  
-  *  :unamused:  :-?  
-  *  :smiley:  :-D  
-  *  :stuck_out_tongue_closed_eyes:  
+  *  :grimacing: rimacing 
+  *  :confused:  confused  
+  *  :unamused:  unamused  
+  *  :smiley:    smiley  
+  *  :stuck_out_tongue_closed_eyes:  stuck_out_tongue_closed_eyes
   *  :grinning:-O  
-  *  :no_mouth:  :-X  
-  *  :confused: :-|  
-  *  :wink:  ;-)  
-  *  :smile:  ^_^  
-  *  :question:  :?:  
-  *  :warning:  :!:  
-  *  :laughing:  LOL  
-  *  :wrench: %%  FIXME 
-  *  :put_litter_in_its_place:%% DELETEME 
+  *  :no_mouth:  no_mouth  
+  *  :neutral_face: neutral_face  
+  *  :wink:      wink  
+  *  :smile:     smile  
+  *  :question:  question  
+  *  :warning:   warning
+  *  :laughing:  laughing  
+  *  :wrench: 　　wrench
+  *  :put_litter_in_its_place:　put_litter_in_its_place 
 
 ### Text to HTML Conversions 
 
-Typography: [[DokuWiki]] can convert simple text characters to their typographically correct entities. Here is an example of recognized characters.
+Typography: [[DokuWiki｜https://github.com/gaou/g-language/wiki/dokuwiki]] can convert simple text characters to their typographically correct entities. Here is an example of recognized characters.
 
 -> <- <-> => <= <=> >> << -- --- 640x480 (c) (tm) (r)
 "He thought 'It's a man's world'..."
 
-<code>
+```
 -> <- <-> => <= <=> >> << -- --- 640x480 (c) (tm) (r)
 "He thought 'It's a man's world'..."
-</code>
+```
 
-The same can be done to produce any kind of HTML, it just needs to be added to the [[doku>entities|pattern file]].
+The same can be done to produce any kind of HTML, it just needs to be added to the [[pattern file｜https://www.dokuwiki.org/entities]].
 
-There are three exceptions which do not come from that pattern file: multiplication entity (640x480), 'single' and "double quotes". They can be turned off through a [[doku>config:typography|config option]].
+There are three exceptions which do not come from that pattern file: multiplication entity (640x480), 'single' and "double quotes". They can be turned off through a [[config option｜https://www.dokuwiki.org/config%3Atypography]].
 
-===== Quoting =====
+## Quoting 
 
 Some times you want to mark some text to show it's a reply or comment. You can use the following syntax:
 
-<code>
+```
 I think we should do it
 
 > No we shouldn't
@@ -298,7 +298,7 @@ I think we should do it
 >> Yes!
 
 >>> Then lets do it!
-</code>
+```
 
 I think we should do it
 
@@ -312,18 +312,20 @@ I think we should do it
 
 >>> Then lets do it!
 
-===== Tables =====
+## Tables 
 
 DokuWiki supports a simple syntax to create tables.
 
-^ Heading 1      ^ Heading 2       ^ Heading 3          ^
+| Heading 1      | Heading 2       | Heading 3      |
+|:---------------|:----------------|:---------------|
 | Row 1 Col 1    | Row 1 Col 2     | Row 1 Col 3        |
 | Row 2 Col 1    | some colspan (note the double pipe) ||
 | Row 3 Col 1    | Row 3 Col 2     | Row 3 Col 3        |
 
 Table rows have to start and end with a ''|'' for normal rows or a ''^'' for headers.
 
-  ^ Heading 1      ^ Heading 2       ^ Heading 3          ^
+  | Heading 1      | Heading 2       ｜ Heading 3     　  ｜
+　|:---------------|:-----------------|:------------------|
   | Row 1 Col 1    | Row 1 Col 2     | Row 1 Col 3        |
   | Row 2 Col 1    | some colspan (note the double pipe) ||
   | Row 3 Col 1    | Row 3 Col 2     | Row 3 Col 3        |
@@ -332,35 +334,43 @@ To connect cells horizontally, just make the next cell completely empty as shown
 
 Vertical tableheaders are possible, too.
 
-|              ^ Heading 1            ^ Heading 2          ^
-^ Heading 3    | Row 1 Col 2          | Row 1 Col 3        |
-^ Heading 4    | no colspan this time |                    |
-^ Heading 5    | Row 2 Col 2          | Row 2 Col 3        |
+|              | Heading 1            | Heading 2          |
+|:-------------|:---------------------|:-------------------|
+| Heading 3    | Row 1 Col 2          | Row 1 Col 3        |
+| Heading 4    | no colspan this time |                    |
+| Heading 5    | Row 2 Col 2          | Row 2 Col 3        |
 
 As you can see, it's the cell separator before a cell which decides about the formatting:
 
-  |              ^ Heading 1            ^ Heading 2          ^
-  ^ Heading 3    | Row 1 Col 2          | Row 1 Col 3        |
-  ^ Heading 4    | no colspan this time |                    |
-  ^ Heading 5    | Row 2 Col 2          | Row 2 Col 3        |
+```
+  |              | Heading 1            | Heading 2          |
+  |:-------------|:---------------------|:-------------------|
+  | Heading 3    | Row 1 Col 2          | Row 1 Col 3        |
+  | Heading 4    | no colspan this time |                    |
+  | Heading 5    | Row 2 Col 2          | Row 2 Col 3        |
+```
 
 You can have rowspans (vertically connected cells) by adding ''%%:::%%'' into the cells below the one to which they should connect.
 
-^ Heading 1      ^ Heading 2                  ^ Heading 3          ^
+         
+|  Heading 1     | Heading 2                  | Heading 3          |
+|:---------------|:---------------------------|:-------------------|
 | Row 1 Col 1    | this cell spans vertically | Row 1 Col 3        |
 | Row 2 Col 1    | :::                        | Row 2 Col 3        |
 | Row 3 Col 1    | :::                        | Row 2 Col 3        |
 
 Apart from the rowspan syntax those cells should not contain anything else.
 
-  ^ Heading 1      ^ Heading 2                  ^ Heading 3          ^
+  | Heading 1      | Heading 2                  | Heading 3          |
+  |:---------------|:---------------------------|:-------------------|
   | Row 1 Col 1    | this cell spans vertically | Row 1 Col 3        |
   | Row 2 Col 1    | :::                        | Row 2 Col 3        |
   | Row 3 Col 1    | :::                        | Row 2 Col 3        |
 
 You can align the table contents, too. Just add at least two whitespaces at the opposite end of your text: Add two spaces on the left to align right, two spaces on the right to align left and two spaces at least at both ends for centered text.
 
-^           Table with alignment           ^^^
+|           Table with alignment           |||
+|:---------------|:---------------------------|:-------------------|
 |         right|    center    |left          |
 |left          |         right|    center    |
 | xxxxxxxxxxxx | xxxxxxxxxxxx | xxxxxxxxxxxx |
