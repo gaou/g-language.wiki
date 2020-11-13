@@ -113,7 +113,7 @@ You can also use an image to link to another internal or external page by combin
 
 ```
 [[![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
-|http://www.php.net]]
+:http://www.php.net]]
 
 Please note: The image formatting is the only formatting syntax accepted in link names.
 
