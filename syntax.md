@@ -117,14 +117,14 @@ You can also use an image to link to another internal or external page by combin
 
 Please note: The image formatting is the only formatting syntax accepted in link names.
 
-The whole [[images|#images_and_other_files]] and [[#links|link]] syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
+The whole [[images|#images_and_other_files]] and [[link｜http://link.g-language.org/wiki/wiki/syntax#links]] syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
 
 ## Footnotes 
 
 You can add footnotes ((This is a footnote)) by using double parentheses.
-
+```
   You can add footnotes ((This is a footnote)) by using double parentheses.
-
+```
 ## Sectioning 
 
 You can use up to five different levels of headlines to structure your content. If you have more than three headlines, a table of contents is generated automatically -- this can be disabled by including the string ''<nowiki>~~NOTOC~~</nowiki>'' in the document.
@@ -132,20 +132,20 @@ You can use up to five different levels of headlines to structure your content. 
 ### Headline Level 3 
 #### Headline Level 4 
 ##### Headline Level 5 
-
+```
   ### Headline Level 3 
   #### Headline Level 4 
   ##### Headline Level 5 
-
+```
 By using four or more dashes, you can make a horizontal line:
 
 ----
 
 ## Media Files 
 
-You can include external and internal [[doku>images|images, videos and audio files]] with curly brackets. Optionally you can specify the size of them.
+You can include external and internal [[images, videos and audio files|https://www.dokuwiki.org/images]] with curly brackets. Optionally you can specify the size of them.
 
-Real size:                        {{wiki:dokuwiki-128.png}}
+Real size:                        {{![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)}}
 
 Resize to given width:            {{wiki:dokuwiki-128.png?50}}
 
