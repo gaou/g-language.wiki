@@ -149,8 +149,7 @@ Real size:                        ![dokuwiki-128](https://user-images.githubuser
 
 Resize to given width:            ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
 
-Resize to given width and height[^2]
-[^2]: ((when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing))
+Resize to given width and height[^2]： ((when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing))
 ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)  
 
 Resized external image:          
