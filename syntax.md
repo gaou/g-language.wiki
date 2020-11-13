@@ -147,21 +147,21 @@ You can include external and internal [[images, videos and audio files|https://w
 
 Real size:                        ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
 
-Resize to given width:            ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)50
+Resize to given width:            ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png=50)
 
-Resize to given width and height((when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing)):![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)200x50
+Resize to given width and height((when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing)):![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png=200x50)  
 
 Resized external image:           {{http://de3.php.net/images/php.gif?200x50}}
-
+```
   Real size:                        {{wiki:dokuwiki-128.png}}
   Resize to given width:            {{wiki:dokuwiki-128.png?50}}
   Resize to given width and height: {{wiki:dokuwiki-128.png?200x50}}
   Resized external image:           {{http://de3.php.net/images/php.gif?200x50}}
-
+```
 
 By using left or right whitespaces you can choose the alignment.
 
-{{ wiki:dokuwiki-128.png}}
+{{ wiki:![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)}}
 
 {{wiki:dokuwiki-128.png }}
 
