@@ -106,15 +106,16 @@ $lang['js']['nosmblinks'] = '';
 
 ### Image Links 
 
-You can also use an image to link to another internal or external page by combining the syntax for links and [[#images_and_other_files|images]] (see below) like this:
+You can also use an image to link to another internal or external page by combining the syntax for links and [[images|#images_and_other_files]] (see below) like this:
 
-  [[http://www.php.net|{{wiki:dokuwiki-128.png}}]]
-
+```
+  [[{{![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022429-101bfa80-25a6-11eb-9fd6-e52fef49e06e.png)}}|http://www.php.net|]]
+```
 [[http://www.php.net|{{wiki:dokuwiki-128.png}}]]
 
 Please note: The image formatting is the only formatting syntax accepted in link names.
 
-The whole [[#images_and_other_files|image]] and [[#links|link]] syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
+The whole [[images|#images_and_other_files]] and [[#links|link]] syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
 
 ## Footnotes 
 
