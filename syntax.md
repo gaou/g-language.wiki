@@ -121,7 +121,7 @@ The whole [[images|http://link.g-language.org/wiki/wiki/syntax#images_and_other_
 
 ## Footnotes 
 
-You can add footnotes ((This is a footnote)) by using double parentheses.
+You can add footnotes ((1)This is a footnote) by using double parentheses.
 ```
   You can add footnotes ((This is a footnote)) by using double parentheses.
 ```
@@ -167,11 +167,11 @@ By using left or right whitespaces you can choose the alignment.
 {{wiki:dokuwiki-128.png }}
 
 {{ wiki:dokuwiki-128.png }}
-
+```
   {{ wiki:dokuwiki-128.png}}
   {{wiki:dokuwiki-128.png }}
   {{ wiki:dokuwiki-128.png }}
-
+```
 Of course, you can add a title (displayed as a tooltip by most browsers), too.
 
 {{ wiki:dokuwiki-128.png |This is the caption}}
