@@ -92,7 +92,7 @@ Windows shares like [[this|\\server\share]] are recognized, too. Please note tha
 Notes:
 
   * For security reasons direct browsing of windows shares only works in Microsoft Internet Explorer per default (and only in the "local zone").
-  * For Mozilla and Firefox it can be enabled through different workaround mentioned in the [[Mozilla Knowledge Base｜http://kb.mozillazine.org/Links_to_local_pages_do_not_work]]. However, there will still be a JavaScript warning about trying to open a Windows Share. To remove this warning (for all users), put the following line in ''conf/lang/en/lang.php'' (more details at [[localization]｜https://www.dokuwiki.org/localization#changing_some_localized_texts_and_strings_in_your_installation]): <``` - 
+  * For Mozilla and Firefox it can be enabled through different workaround mentioned in the [[Mozilla Knowledge Base|http://kb.mozillazine.org/Links_to_local_pages_do_not_work]]. However, there will still be a JavaScript warning about trying to open a Windows Share. To remove this warning (for all users), put the following line in ''conf/lang/en/lang.php'' (more details at [[localization]｜https://www.dokuwiki.org/localization#changing_some_localized_texts_and_strings_in_your_installation]): <``` - 
 
 ```
 conf/lang/en/lang.php
@@ -112,7 +112,7 @@ You can also use an image to link to another internal or external page by combin
 [[http://www.php.net|{{wiki:dokuwiki-128.png}}]]
 
 ```
-[[![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png:http://www.php.net
+[[![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)|http://www.php.net
 ]]
 
 Please note: The image formatting is the only formatting syntax accepted in link names.
