@@ -182,11 +182,11 @@ For linking an image to another page see [[Image Links|http://link.g-language.or
 
 DokuWiki can embed the following media formats directly.
 
-| Image | ''gif'', ''jpg'', ''png''  |
-|:------|:---------------------------|
-| Video | ''webm'', ''ogv'', ''mp4'' |
-| Audio | ''ogg'', ''mp3'', ''wav''  |
-| Flash | ''swf''                    |
+| Image | gif, jpg, png  |
+|:------|:---------------|
+| Video | webm, ogv, mp4 |
+| Audio | ogg, mp3, wav  |
+| Flash | swf            |
 
 If you specify a filename that is not a supported media format, then it will be displayed as a link instead.
 
@@ -207,7 +207,7 @@ When you upload a ''video.webm'' and ''video.ogv'' next to the referenced ''vide
 
 Additionally DokuWiki supports a "poster" image which will be shown before the video has started. That image needs to have the same filename as the video and be either a jpg or png file. In the example above a ''video.jpg'' file would work.
 
-===== Lists =====
+## Lists 
 
 Dokuwiki supports ordered and unordered lists. To create a list item, indent your text by two spaces and use a ''*'' for unordered lists or a ''-'' for ordered ones.
 
@@ -221,7 +221,7 @@ Dokuwiki supports ordered and unordered lists. To create a list item, indent you
     - Just use indention for deeper levels
   - That's it
 
-<code>
+```
   * This is a list
   * The second item
     * You may have different levels
@@ -231,21 +231,21 @@ Dokuwiki supports ordered and unordered lists. To create a list item, indent you
   - Another item
     - Just use indention for deeper levels
   - That's it
-</code>
+```
 
-Also take a look at the [[doku>faq:lists|FAQ on list items]].
+Also take a look at the [[FAQ on list items|https://www.dokuwiki.org/faq%3Alists]].
 
-===== Text Conversions =====
+## Text Conversions 
 
 DokuWiki can convert certain pre-defined characters or strings into images or other text or HTML.
 
 The text to image conversion is mainly done for smileys. And the text to HTML conversion is used for typography replacements, but can be configured to use other HTML as well.
 
-==== Text to Image Conversions ====
+### Text to Image Conversions 
 
-DokuWiki converts commonly used [[wp>emoticon]]s to their graphical equivalents. Those [[doku>Smileys]] and other images can be configured and extended. Here is an overview of Smileys included in DokuWiki:
+DokuWiki converts commonly used [[emoticon|https://en.wikipedia.org/wiki/Emoticon]]s to their graphical equivalents. Those [[Smileys|https://www.dokuwiki.org/Smileys]] and other images can be configured and extended. Here is an overview of Smileys included in DokuWiki:
 
-  * 8-) %%  8-)  %%
+  *  :sunglasses: 8-)  %%  
   * 8-O %%  8-O  %%
   * :-( %%  :-(  %%
   * :-) %%  :-)  %%
