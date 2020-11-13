@@ -76,16 +76,18 @@ Notes:
 
 ### Interwiki 
 
-DokuWiki supports [[Interwiki|https://www.dokuwiki.org/Interwiki]] links. These are quick links to other Wikis. For example this is a link to Wikipedia's page about Wikis: [[wp>Wiki]].
+DokuWiki supports [[Interwiki|https://www.dokuwiki.org/Interwiki]] links. These are quick links to other Wikis. For example this is a link to Wikipedia's page about Wikis: [[Wiki|https://en.wikipedia.org/wiki/Wiki]].
 
+```
   DokuWiki supports [[doku>Interwiki]] links. These are quick links to other Wikis.
   For example this is a link to Wikipedia's page about Wikis: [[Wiki｜https://en.wikipedia.org/wiki/Wiki]].
+```
 
 ### Windows Shares 
 
-Windows shares like [[\\server\share|this]] are recognized, too. Please note that these only make sense in a homogeneous user group like a corporate [[wp>Intranet]].
+Windows shares like [[this|\\server\share]] are recognized, too. Please note that these only make sense in a homogeneous user group like a corporate [[Intranet|https://en.wikipedia.org/wiki/Intranet]].
 
-  Windows Shares like [[\\server\share|this]] are recognized, too.
+  Windows Shares like [[this|\\server\share]] are recognized, too.
 
 Notes:
 
