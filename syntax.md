@@ -117,7 +117,7 @@ You can also use an image to link to another internal or external page by combin
 
 Please note: The image formatting is the only formatting syntax accepted in link names.
 
-The whole [[images|#images_and_other_files]] and [[link｜http://link.g-language.org/wiki/wiki/syntax#links]] syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
+The whole [[images|#images_and_other_files]] and [[link｜syntax#links]] syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
 
 ## Footnotes 
 
