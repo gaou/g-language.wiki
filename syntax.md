@@ -248,12 +248,12 @@ DokuWiki converts commonly used [[emoticon|https://en.wikipedia.org/wiki/Emotico
   *  :sunglasses: 8-)   
   *  :open_mouth:  8-O 
   *  :worried:  :-( 
-  *  :smiley:  :-)  
+  *  :simple_smile:  :-)  
   * =)  %%  =)   
-  *  :grimacing:  
-  * :-\ %%  :-\  
-  * :-? %%  :-?  
-  * :-D %%  :-D  
+  *  :grimacing: :-/ 
+  *  :confused:  :-\  
+  *  :unamused:  :-?  
+  *  :smiley:  :-D  
   * :-P %%  :-P  
   *  :grinning:-O  
   *  :no_mouth:  :-X  
@@ -262,11 +262,11 @@ DokuWiki converts commonly used [[emoticon|https://en.wikipedia.org/wiki/Emotico
   *  :smile:  ^_^  
   *  :question:  :?:  
   *  :warning:  :!:  
-  * LOL %%  LOL  
-  * FIXME %%  FIXME 
-  * DELETEME %% DELETEME 
+  *  :laughing:  LOL  
+  *  :wrench: %%  FIXME 
+  *  :put_litter_in_its_place:%% DELETEME 
 
-==== Text to HTML Conversions ====
+### Text to HTML Conversions 
 
 Typography: [[DokuWiki]] can convert simple text characters to their typographically correct entities. Here is an example of recognized characters.
 
