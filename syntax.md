@@ -49,7 +49,7 @@ External links are recognized automagically: http://www.google.com or simply www
 
 ### Internal 
 
-Internal links are created by using square brackets. You can either just give a [[pagename|https://github.com/gaou/g-language/wiki/playground]] or use an additional [[link text|]].
+Internal links are created by using square brackets. You can either just give a [[pagename|https://github.com/gaou/g-language/wiki/playground]] or use an additional [[link text|https://github.com/gaou/g-language/wiki/playground]].
 
 ```
   Internal links are created by using square brackets. You can either just give
