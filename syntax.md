@@ -117,7 +117,7 @@ You can also use an image to link to another internal or external page by combin
 
 Please note: The image formatting is the only formatting syntax accepted in link names.
 
-The whole [[images|#images_and_other_files]] and [[link｜syntax#links]] syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
+The whole [[images|http://link.g-language.org/wiki/wiki/syntax#images_and_other_files]] and [[link｜http://link.g-language.org/wiki/wiki/syntax#links]] syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
 
 ## Footnotes 
 
@@ -145,11 +145,11 @@ By using four or more dashes, you can make a horizontal line:
 
 You can include external and internal [[images, videos and audio files|https://www.dokuwiki.org/images]] with curly brackets. Optionally you can specify the size of them.
 
-Real size:                        {{![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)}}
+Real size:                        ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
 
-Resize to given width:            {{wiki:dokuwiki-128.png?50}}
+Resize to given width:            ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)50
 
-Resize to given width and height((when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing)): {{wiki:dokuwiki-128.png?200x50}}
+Resize to given width and height((when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing)):![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)200x50
 
 Resized external image:           {{http://de3.php.net/images/php.gif?200x50}}
 
