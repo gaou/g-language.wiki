@@ -200,9 +200,9 @@ By adding ''?linkonly'' you provide a link to the media without displaying it in
 Unfortunately not all browsers understand all video and audio formats. To mitigate the problem, you can upload your file in different formats for maximum browser compatibility.
 
 For example consider this embedded mp4 video:
-
+```
   {{video.mp4|A funny video}}
-
+```
 When you upload a ''video.webm'' and ''video.ogv'' next to the referenced ''video.mp4'', DokuWiki will automatically add them as alternatives so that one of the three files is understood by your browser.
 
 Additionally DokuWiki supports a "poster" image which will be shown before the video has started. That image needs to have the same filename as the video and be either a jpg or png file. In the example above a ''video.jpg'' file would work.
@@ -377,14 +377,16 @@ You can align the table contents, too. Just add at least two whitespaces at the 
 
 This is how it looks in the source:
 
-  ^           Table with alignment           ^^^
+```
+  |           Table with alignment           |||
   |         right|    center    |left          |
   |left          |         right|    center    |
   | xxxxxxxxxxxx | xxxxxxxxxxxx | xxxxxxxxxxxx |
+```
 
 Note: Vertical alignment is not supported.
 
-===== No Formatting =====
+## No Formatting 
 
 If you need to display text exactly like it is typed (without any formatting), enclose the area either with ''%%<nowiki>%%'' tags or even simpler, with double percent signs ''<nowiki>%%</nowiki>''.
 
@@ -392,43 +394,44 @@ If you need to display text exactly like it is typed (without any formatting), e
 This is some text which contains addresses like this: http://www.splitbrain.org and **formatting**, but nothing is done with it.
 </nowiki>
 The same is true for %%//__this__ text// with a smiley ;-)%%.
-
+```
   <nowiki>
   This is some text which contains addresses like this: http://www.splitbrain.org and **formatting**, but nothing is done with it.
   </nowiki>
   The same is true for %%//__this__ text// with a smiley ;-)%%.
+```
 
-===== Code Blocks =====
+## Code Blocks 
 
 You can include code blocks into your documents by either indenting them by at least two spaces (like used for the previous examples) or by using the tags ''%%<code>%%'' or ''%%<file>%%''.
-
+```
   This is text is indented by two spaces.
-
-<code>
+```
+```
 This is preformatted code all spaces are preserved: like              <-this
-</code>
+```
 
-<file>
+```
 This is pretty much the same, but you could use it to show that you quoted a file.
-</file>
+```
 
 Those blocks were created by this source:
 
     This is text is indented by two spaces.
 
-  <code>
+```
   This is preformatted code all spaces are preserved: like              <-this
-  </code>
+```
 
-  <file>
+```
   This is pretty much the same, but you could use it to show that you quoted a file.
-  </file>
+```
 
-==== Syntax Highlighting ====
+### Syntax Highlighting 
 
-[[wiki:DokuWiki]] can highlight sourcecode, which makes it easier to read. It uses the [[http://qbnz.com/highlighter/|GeSHi]] Generic Syntax Highlighter -- so any language supported by GeSHi is supported. The syntax uses the same code and file blocks described in the previous section, but this time the name of the language syntax to be highlighted is included inside the tag, e.g. ''<nowiki><code java></nowiki>'' or ''<nowiki><file java></nowiki>''.
+[[DokuWikihttps://github.com/gaou/g-language/wiki/dokuwiki]] can highlight sourcecode, which makes it easier to read. It uses the [[GeSHi|http://qbnz.com/highlighter/]] Generic Syntax Highlighter -- so any language supported by GeSHi is supported. The syntax uses the same code and file blocks described in the previous section, but this time the name of the language syntax to be highlighted is included inside the tag, e.g. ''<nowiki><code java></nowiki>'' or ''<nowiki><file java></nowiki>''.
 
-<code java>
+```
 /**
  * The HelloWorldApp class implements an application that
  * simply displays "Hello World!" to the standard output.
@@ -438,41 +441,41 @@ class HelloWorldApp {
         System.out.println("Hello World!"); //Display the string.
     }
 }
-</code>
+```
 
-The following language strings are currently recognized: //4cs, 6502acme, 6502kickass, 6502tasm, 68000devpac, abap, actionscript-french, actionscript, actionscript3, ada, algol68, apache, applescript, asm, asp, autoconf, autohotkey, autoit, avisynth, awk, bascomavr, bash, basic4gl, bf, bibtex, blitzbasic, bnf, boo, c, c_loadrunner, c_mac, caddcl, cadlisp, cfdg, cfm, chaiscript, cil, clojure, cmake, cobol, coffeescript, cpp, cpp-qt, csharp, css, cuesheet, d, dcs, delphi, diff, div, dos, dot, e, epc, ecmascript, eiffel, email, erlang, euphoria, f1, falcon, fo, fortran, freebasic, fsharp, gambas, genero, genie, gdb, glsl, gml, gnuplot, go, groovy, gettext, gwbasic, haskell, hicest, hq9plus, html, html5, icon, idl, ini, inno, intercal, io, j, java5, java, javascript, jquery, kixtart, klonec, klonecpp, latex, lb, lisp, llvm, locobasic, logtalk, lolcode, lotusformulas, lotusscript, lscript, lsl2, lua, m68k, magiksf, make, mapbasic, matlab, mirc, modula2, modula3, mmix, mpasm, mxml, mysql, newlisp, nsis, oberon2, objc, objeck, ocaml-brief, ocaml, oobas, oracle8, oracle11, oxygene, oz, pascal, pcre, perl, perl6, per, pf, php-brief, php, pike, pic16, pixelbender, pli, plsql, postgresql, povray, powerbuilder, powershell, proftpd, progress, prolog, properties, providex, purebasic, pycon, python, q, qbasic, rails, rebol, reg, robots, rpmspec, rsplus, ruby, sas, scala, scheme, scilab, sdlbasic, smalltalk, smarty, sql, systemverilog, tcl, teraterm, text, thinbasic, tsql, typoscript, unicon, uscript, vala, vbnet, vb, verilog, vhdl, vim, visualfoxpro, visualprolog, whitespace, winbatch, whois, xbasic, xml, xorg_conf, xpp, yaml, z80, zxbasic//
+The following language strings are currently recognized: *4cs, 6502acme, 6502kickass, 6502tasm, 68000devpac, abap, actionscript-french, actionscript, actionscript3, ada, algol68, apache, applescript, asm, asp, autoconf, autohotkey, autoit, avisynth, awk, bascomavr, bash, basic4gl, bf, bibtex, blitzbasic, bnf, boo, c, c_loadrunner, c_mac, caddcl, cadlisp, cfdg, cfm, chaiscript, cil, clojure, cmake, cobol, coffeescript, cpp, cpp-qt, csharp, css, cuesheet, d, dcs, delphi, diff, div, dos, dot, e, epc, ecmascript, eiffel, email, erlang, euphoria, f1, falcon, fo, fortran, freebasic, fsharp, gambas, genero, genie, gdb, glsl, gml, gnuplot, go, groovy, gettext, gwbasic, haskell, hicest, hq9plus, html, html5, icon, idl, ini, inno, intercal, io, j, java5, java, javascript, jquery, kixtart, klonec, klonecpp, latex, lb, lisp, llvm, locobasic, logtalk, lolcode, lotusformulas, lotusscript, lscript, lsl2, lua, m68k, magiksf, make, mapbasic, matlab, mirc, modula2, modula3, mmix, mpasm, mxml, mysql, newlisp, nsis, oberon2, objc, objeck, ocaml-brief, ocaml, oobas, oracle8, oracle11, oxygene, oz, pascal, pcre, perl, perl6, per, pf, php-brief, php, pike, pic16, pixelbender, pli, plsql, postgresql, povray, powerbuilder, powershell, proftpd, progress, prolog, properties, providex, purebasic, pycon, python, q, qbasic, rails, rebol, reg, robots, rpmspec, rsplus, ruby, sas, scala, scheme, scilab, sdlbasic, smalltalk, smarty, sql, systemverilog, tcl, teraterm, text, thinbasic, tsql, typoscript, unicon, uscript, vala, vbnet, vb, verilog, vhdl, vim, visualfoxpro, visualprolog, whitespace, winbatch, whois, xbasic, xml, xorg_conf, xpp, yaml, z80, zxbasic*
 
-==== Downloadable Code Blocks ====
+### Downloadable Code Blocks 
 
 When you use the ''%%<code>%%'' or ''%%<file>%%'' syntax as above, you might want to make the shown code available for download as well. You can do this by specifying a file name after language code like this:
 
-<code>
+```
 <file php myexample.php>
 <?php echo "hello world!"; ?>
 </file>
-</code>
-
+```
+```
 <file php myexample.php>
 <?php echo "hello world!"; ?>
-</file>
+```
 
 If you don't want any highlighting but want a downloadable file, specify a dash (''-'') as the language code: ''%%<code - myfile.foo>%%''.
 
 
-===== Embedding HTML and PHP =====
+## Embedding HTML and PHP 
 
 You can embed raw HTML or PHP code into your documents by using the ''%%<html>%%'' or ''%%<php>%%'' tags. (Use uppercase tags if you need to enclose block level elements.)
 
 HTML example:
 
-<code>
+```
 <html>
 This is some <span style="color:red;font-size:150%;">inline HTML</span>
 </html>
 <HTML>
 <p style="border:2px dashed red;">And this is some block HTML</p>
 </HTML>
-</code>
+```
 
 <html>
 This is some <span style="color:red;font-size:150%;">inline HTML</span>
@@ -483,7 +486,7 @@ This is some <span style="color:red;font-size:150%;">inline HTML</span>
 
 PHP example:
 
-<code>
+```
 <php>
 echo 'The PHP version: ';
 echo phpversion();
@@ -494,7 +497,7 @@ echo '<table class="inline"><tr><td>The same, but inside a block level element:<
 echo '<td>'.phpversion().'</td>';
 echo '</tr></table>';
 </PHP>
-</code>
+```
 
 <php>
 echo 'The PHP version: ';
