@@ -56,8 +56,11 @@ All documentation and additional information besides the [[syntax|syntax descrip
 
 ## Copyright 
 
-2004-2015 (c) Andreas Gohr <andi@splitbrain.org>((Please do not contact me for help and support -- use the [[mailinglist|https://www.dokuwiki.org/mailinglist]] or [[forum|http://forum.dokuwiki.org]] instead)) and the DokuWiki Community
+2004-2015 (c) Andreas Gohr <andi@splitbrain.org>(1) and the DokuWiki Community
 
-The DokuWiki engine is licensed under [[GNU General Public License|http://www.gnu.org/licenses/gpl.html]] Version 2. If you use DokuWiki in your company, consider [[donating|https://www.dokuwiki.org/donate]] a few bucks ;-).
+The DokuWiki engine is licensed under [[GNU General Public License|http://www.gnu.org/licenses/gpl.html]] Version 2. If you use DokuWiki in your company, consider [[donating|https://www.dokuwiki.org/donate]] a few bucks :wink:.
 
-Not sure what this means? See the [[FAQ on the Licenses|https://www.dokuwiki.org/faq%3Alicense]].
+Not sure what this means? See the [[FAQ on the Licenses|https://www.dokuwiki.org/faq%3Alicense]].  
+
+
+(1)Please do not contact me for help and support -- use the [[mailinglist|https://www.dokuwiki.org/mailinglist]] or [[forum|http://forum.dokuwiki.org]] instead
