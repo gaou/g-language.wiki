@@ -48,7 +48,7 @@ All documentation and additional information besides the [[syntax|https://github
 
   * [[Subscribe to the newsletter|https://www.dokuwiki.org/newsletter]] :warning:
   * [[Join the mailing list|https://www.dokuwiki.org/mailinglist]]
-  * [[Check out the user forum|Check out the user forum|http://forum.dokuwiki.org]]
+  * [[Check out the user forum|http://forum.dokuwiki.org]]
   * [[Talk to other users in the IRC channel|https://www.dokuwiki.org/irc]]
   * [[Submit bugs and feature wishes|https://github.com/splitbrain/dokuwiki/issues]]
   * [[Share your experiences in the WikiMatrix forum|http://www.wikimatrix.org/forum/viewforum.php?id=10]]
