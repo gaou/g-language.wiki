@@ -545,11 +545,11 @@ Some syntax influences how DokuWiki renders a page without creating any output i
 
 | Macro           | Description |
 |:----------------------|:------------|
-| %%~~NOTOC~~%%   | If this macro is found on the page, no table of contents will be created |
-| %%~~NOCACHE~~%% | DokuWiki caches all output by default. Sometimes this might not be wanted (eg. when the %%<php>%% syntax above is used), adding this macro will force DokuWiki to rerender a page on every call |
+| ~~ NOTOC ~~   | If this macro is found on the page, no table of contents will be created |
+| ~~ NOCACHE ~~ | DokuWiki caches all output by default. Sometimes this might not be wanted (eg. when the %%<php>%% syntax above is used), adding this macro will force DokuWiki to rerender a page on every call |
 
 ## Syntax Plugins 
 
 DokuWiki's syntax can be extended by [[Plugins|https://www.dokuwiki.org/plugins]]. How the installed plugins are used is described on their appropriate description pages. The following syntax plugins are available in this particular DokuWiki installation:
 
-~~INFO:syntaxplugins~~
+~~ INFO:syntaxplugins ~~
