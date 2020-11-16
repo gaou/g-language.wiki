@@ -1,8 +1,8 @@
 # DokuWiki 
 
-[[wiki|https://en.wikipedia.org/wiki/Wiki]] DokuWiki is a simple to use and highly versatile Open Source [[wp>wiki]] software that doesn't require a database. It is loved by users for its clean and readable [[wiki:syntax]]. The ease of maintenance, backup and integration makes it an administrator's favorite. Built in [[doku>acl|access controls]] and [[doku>auth|authentication connectors]] make DokuWiki especially useful in the enterprise context and the large number of [[doku>plugins]] contributed by its vibrant community allow for a broad range of use cases beyond a traditional wiki.
+ DokuWiki is a simple to use and highly versatile Open Source [[wiki|https://en.wikipedia.org/wiki/Wiki]] software that doesn't require a database. It is loved by users for its clean and readable [[syntax|https://github.com/gaou/g-language/wiki/syntax]]. The ease of maintenance, backup and integration makes it an administrator's favorite. Built in [[access controls|https://www.dokuwiki.org/acl]] and [[authentication connectors|https://www.dokuwiki.org/auth]] make DokuWiki especially useful in the enterprise context and the large number of [[plugins|https://www.dokuwiki.org/plugins]] contributed by its vibrant community allow for a broad range of use cases beyond a traditional wiki.
 
-Read the [[doku>manual|DokuWiki Manual]] to unleash the full power of DokuWiki.
+Read the [[DokuWiki Manual|https://www.dokuwiki.org/manual]] to unleash the full power of DokuWiki.
 
 ## Download 
 
@@ -15,11 +15,11 @@ All documentation and additional information besides the [[syntax|syntax descrip
 
 **About DokuWiki**
 
-  * [[doku>features|A feature list]] :warning:
-  * [[doku>users|Happy Users]]
-  * [[doku>press|Who wrote about it]]
-  * [[doku>blogroll|What Bloggers think]]
-  * [[http://www.wikimatrix.org/show/DokuWiki|Compare it with other wiki software]]
+  * [[A feature list|https://www.dokuwiki.org/features]] :warning:
+  * [[Happy Users|https://www.dokuwiki.org/dokuinstall]]
+  * [[Who wrote about it|https://www.dokuwiki.org/press]]
+  * [[What Bloggers think|https://www.dokuwiki.org/blogroll]]
+  * [[Compare it with other wiki software|http://www.wikimatrix.org/show/DokuWiki|]]
 
 **Installing DokuWiki**
 
