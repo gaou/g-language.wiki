@@ -545,8 +545,8 @@ Some syntax influences how DokuWiki renders a page without creating any output i
 
 | Macro           | Description |
 |:----------------------|:------------|
-|　~~  NOTOC　~~  | If this macro is found on the page, no table of contents will be created |
-|　~~  NOCACHE~~  | DokuWiki caches all output by default. Sometimes this might not be wanted (eg. when the %%<php>%% syntax above is used), adding this macro will force DokuWiki to rerender a page on every call |
+|　~~NOTOC~~  | If this macro is found on the page, no table of contents will be created |
+|　~~NOCACHE~~  | DokuWiki caches all output by default. Sometimes this might not be wanted (eg. when the %%<php>%% syntax above is used), adding this macro will force DokuWiki to rerender a page on every call |
 
 ## Syntax Plugins 
 
