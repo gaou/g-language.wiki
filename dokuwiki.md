@@ -12,7 +12,7 @@ DokuWiki is available at http://download.dokuwiki.org/
 
 ## Read More 
 
-All documentation and additional information besides the [[syntax|https://github.com/gaou/g-language/wiki/syntax]] is maintained in the DokuWiki at [[www.dokuwiki.org|https://www.dokuwiki.org/dokuwiki]].
+All documentation and additional information besides the [[syntax description|https://github.com/gaou/g-language/wiki/syntax]] is maintained in the DokuWiki at [[www.dokuwiki.org|https://www.dokuwiki.org/dokuwiki]].
 
 **About DokuWiki**
 
