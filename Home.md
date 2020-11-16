@@ -105,13 +105,13 @@ See [Changelog](https://github.com/gaou/g-language/wiki/changelog) for details. 
 See [Changelog](https://github.com/gaou/g-language/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/09/9 v.1.7.4 released!  
 
-See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](https://github.com/gaou/g-language/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/09/8 v.1.7.3 released! 
  
-See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](https://github.com/gaou/g-language/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
   * 2007/08/30 v.1.7.2 released!  
 
-See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
+See [Changelog](https://github.com/gaou/g-language/wiki/changelog) for details. ([Download](https://sourceforge.jp/projects/glang/files/)).
 
   * 2007/08/28 Open-Bio-JP is featured in an article in Nikkei Biotech BTJ Journal.  [only available in Japanese. PDF](http://biotech.nikkeibp.co.jp/btjjn/pdf/btjjn0708b.pdf)
   * 2007/08/20 Two new tutorials ([GC Skew](http://www.g-language.org/wiki/tutorialgcskewenglish) and [Codon Usage](http://www.g-language.org/wiki/tutorialcodonusageenglish)) are posted.
@@ -119,7 +119,7 @@ See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Downlo
   * 2007/08/16 Web-page renewal.
 
   * 2007/07/20 v.1.7.1 released!  
-See [Changelog](http://link.g-language.org/wiki/changelog) for details. ([Download](http://bioinformatics.org/project/?group_id=133)).
+See [Changelog](https://github.com/gaou/g-language/wiki/changelog) for details. ([Download](http://bioinformatics.org/project/?group_id=133)).
 
   * 2007/06/11 MacOS X Tiger (Intel) binary released!
 Binary is available at the following URL. ([Download](http://www.g-language.org/data/G-languageGAE-1.6.10-MacOSX-Tiger-Intel.dmg)).
