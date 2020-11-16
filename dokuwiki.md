@@ -19,46 +19,45 @@ All documentation and additional information besides the [[syntax|syntax descrip
   * [[Happy Users|https://www.dokuwiki.org/dokuinstall]]
   * [[Who wrote about it|https://www.dokuwiki.org/press]]
   * [[What Bloggers think|https://www.dokuwiki.org/blogroll]]
-  * [[Compare it with other wiki software|http://www.wikimatrix.org/show/DokuWiki|]]
-
+  * [[Compare it with other wiki software|http://www.wikimatrix.org/show/DokuWiki]]
 **Installing DokuWiki**
 
-  * [[doku>requirements|System Requirements]]
+  * [[System Requirements|https://www.dokuwiki.org/requirements]]
   * [[http://download.dokuwiki.org/|Download DokuWiki]] :warning:
-  * [[doku>changes|Change Log]]
-  * [[doku>Install|How to install or upgrade]] :warning:
-  * [[doku>config|Configuration]]
+  * [[Change Log|https://www.dokuwiki.org/changes]]
+  * [[How to install or upgrade|https://www.dokuwiki.org/Install]] :warning:
+  * [[Configuration|https://www.dokuwiki.org/config]]
 
 **Using DokuWiki**
 
-  * [[doku>syntax|Wiki Syntax]]
-  * [[doku>manual|The manual]] :warning:
-  * [[doku>FAQ|Frequently Asked Questions (FAQ)]]
-  * [[doku>glossary|Glossary]]
-  * [[http://search.dokuwiki.org|Search for DokuWiki help and documentation]]
+  * [[Wiki Syntax|https://www.dokuwiki.org/wiki:syntax]]
+  * [[The manual|https://www.dokuwiki.org/manual]] :warning:
+  * [[Frequently Asked Questions (FAQ)|https://www.dokuwiki.org/FAQ]]
+  * [[Glossary|https://www.dokuwiki.org/glossary]]
+  * [[Search for DokuWiki help and documentation|http://search.dokuwiki.org|Search for DokuWiki help and documentation]]
 
 **Customizing DokuWiki**
 
-  * [[doku>tips|Tips and Tricks]]
-  * [[doku>Template|How to create and use templates]]
-  * [[doku>plugins|Installing plugins]]
-  * [[doku>development|Development Resources]]
+  * [[Tips and Tricks|https://www.dokuwiki.org/tips]]
+  * [[How to create and use templates|]]
+  * [[Installing plugins|https://www.dokuwiki.org/plugins]]
+  * [[Development Resources|https://www.dokuwiki.org/development]]
 
 **DokuWiki Feedback and Community**
 
-  * [[doku>newsletter|Subscribe to the newsletter]] :warning:
-  * [[doku>mailinglist|Join the mailing list]]
-  * [[http://forum.dokuwiki.org|Check out the user forum]]
-  * [[doku>irc|Talk to other users in the IRC channel]]
-  * [[https://github.com/splitbrain/dokuwiki/issues|Submit bugs and feature wishes]]
-  * [[http://www.wikimatrix.org/forum/viewforum.php?id=10|Share your experiences in the WikiMatrix forum]]
-  * [[doku>thanks|Some humble thanks]]
+  * [[Subscribe to the newsletter|https://www.dokuwiki.org/newsletter]] :warning:
+  * [[Join the mailing list|https://www.dokuwiki.org/mailinglist]]
+  * [[Check out the user forum|Check out the user forum|http://forum.dokuwiki.org]]
+  * [[Talk to other users in the IRC channel|https://www.dokuwiki.org/irc]]
+  * [[Submit bugs and feature wishes|https://github.com/splitbrain/dokuwiki/issues]]
+  * [[Share your experiences in the WikiMatrix forum|http://www.wikimatrix.org/forum/viewforum.php?id=10]]
+  * [[Some humble thanks|https://www.dokuwiki.org/thanks]]
 
 
 ## Copyright 
 
 2004-2015 (c) Andreas Gohr <andi@splitbrain.org>((Please do not contact me for help and support -- use the [[doku>mailinglist]] or [[http://forum.dokuwiki.org|forum]] instead)) and the DokuWiki Community
 
-The DokuWiki engine is licensed under [[http://www.gnu.org/licenses/gpl.html|GNU General Public License]] Version 2. If you use DokuWiki in your company, consider [[doku>donate|donating]] a few bucks ;-).
+The DokuWiki engine is licensed under [[GNU General Public License|http://www.gnu.org/licenses/gpl.html]] Version 2. If you use DokuWiki in your company, consider [[donating|https://www.dokuwiki.org/donate]] a few bucks ;-).
 
-Not sure what this means? See the [[doku>faq:license|FAQ on the Licenses]].
+Not sure what this means? See the [[FAQ on the Licenses|https://www.dokuwiki.org/faq%3Alicense]].
