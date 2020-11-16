@@ -268,7 +268,7 @@ DokuWiki converts commonly used [[emoticon|https://en.wikipedia.org/wiki/Emotico
 
 ### Text to HTML Conversions 
 
-Typography: [[DokuWiki｜https://github.com/gaou/g-language/wiki/dokuwiki]] can convert simple text characters to their typographically correct entities. Here is an example of recognized characters.
+Typography: [[DokuWiki|https://github.com/gaou/g-language/wiki/dokuwiki]] can convert simple text characters to their typographically correct entities. Here is an example of recognized characters.
 
 -> <- <-> => <= <=> >> << -- --- 640x480 (c) (tm) (r)
 "He thought 'It's a man's world'..."
