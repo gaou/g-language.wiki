@@ -358,16 +358,16 @@ You can have rowspans (vertically connected cells) by adding ''%%:::%%'' into th
 |  Heading 1     | Heading 2                  | Heading 3          |
 |:---------------|:---------------------------|:-------------------|
 | Row 1 Col 1    | this cell spans vertically | Row 1 Col 3        |
-| Row 2 Col 1    | :::                        | Row 2 Col 3        |
-| Row 3 Col 1    | :::                        | Row 2 Col 3        |
+| Row 2 Col 1    | this cell spans vertically | Row 2 Col 3        |
+| Row 3 Col 1    | this cell spans vertically | Row 2 Col 3        |
 
 Apart from the rowspan syntax those cells should not contain anything else.
 
   | Heading 1      | Heading 2                  | Heading 3          |
   |:---------------|:---------------------------|:-------------------|
   | Row 1 Col 1    | this cell spans vertically | Row 1 Col 3        |
-  | Row 2 Col 1    | :::                        | Row 2 Col 3        |
-  | Row 3 Col 1    | :::                        | Row 2 Col 3        |
+  | Row 2 Col 1    | this cell spans vertically | Row 2 Col 3        |
+  | Row 3 Col 1    | this cell spans vertically | Row 2 Col 3        |
 
 You can align the table contents, too. Just add at least two whitespaces at the opposite end of your text: Add two spaces on the left to align right, two spaces on the right to align left and two spaces at least at both ends for centered text.
 
