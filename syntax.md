@@ -278,9 +278,9 @@ Typography: [[DokuWiki|https://github.com/gaou/g-language/wiki/dokuwiki]] can co
 "He thought 'It's a man's world'..."
 ```
 
-The same can be done to produce any kind of HTML, it just needs to be added to the [[pattern file｜https://www.dokuwiki.org/entities]].
+The same can be done to produce any kind of HTML, it just needs to be added to the [[pattern file|https://www.dokuwiki.org/entities]].
 
-There are three exceptions which do not come from that pattern file: multiplication entity (640x480), 'single' and "double quotes". They can be turned off through a [[config option｜https://www.dokuwiki.org/config%3Atypography]].
+There are three exceptions which do not come from that pattern file: multiplication entity (640x480), 'single' and "double quotes". They can be turned off through a [[config option|https://www.dokuwiki.org/config%3Atypography]].
 
 ## Quoting 
 
