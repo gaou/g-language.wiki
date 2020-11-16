@@ -324,11 +324,13 @@ DokuWiki supports a simple syntax to create tables.
 
 Table rows have to start and end with a ''|'' for normal rows or a ''^'' for headers.
 
+```
   | Heading 1      | Heading 2       ｜ Heading 3     　  ｜
 　|:---------------|:-----------------|:------------------|
   | Row 1 Col 1    | Row 1 Col 2     | Row 1 Col 3        |
   | Row 2 Col 1    | some colspan (note the double pipe) ||
   | Row 3 Col 1    | Row 3 Col 2     | Row 3 Col 3        |
+```
 
 To connect cells horizontally, just make the next cell completely empty as shown above. Be sure to have always the same amount of cell separators!
 
