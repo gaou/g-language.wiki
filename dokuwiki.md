@@ -1,6 +1,7 @@
 # DokuWiki 
 
- DokuWiki is a simple to use and highly versatile Open Source [[wiki|https://en.wikipedia.org/wiki/Wiki]] software that doesn't require a database. It is loved by users for its clean and readable [[syntax|https://github.com/gaou/g-language/wiki/syntax]]. The ease of maintenance, backup and integration makes it an administrator's favorite. Built in [[access controls|https://www.dokuwiki.org/acl]] and [[authentication connectors|https://www.dokuwiki.org/auth]] make DokuWiki especially useful in the enterprise context and the large number of [[plugins|https://www.dokuwiki.org/plugins]] contributed by its vibrant community allow for a broad range of use cases beyond a traditional wiki.
+ ![dokuwiki-128](https://user-images.githubusercontent.com/1005880/99022564-4f4a4b80-25a6-11eb-97e5-4ad2afcbf6b7.png)
+DokuWiki is a simple to use and highly versatile Open Source [[wiki|https://en.wikipedia.org/wiki/Wiki]] software that doesn't require a database. It is loved by users for its clean and readable [[syntax|https://github.com/gaou/g-language/wiki/syntax]]. The ease of maintenance, backup and integration makes it an administrator's favorite. Built in [[access controls|https://www.dokuwiki.org/acl]] and [[authentication connectors|https://www.dokuwiki.org/auth]] make DokuWiki especially useful in the enterprise context and the large number of [[plugins|https://www.dokuwiki.org/plugins]] contributed by its vibrant community allow for a broad range of use cases beyond a traditional wiki.
 
 Read the [[DokuWiki Manual|https://www.dokuwiki.org/manual]] to unleash the full power of DokuWiki.
 
