@@ -539,16 +539,17 @@ By default the feed will be sorted by date, newest items first. You can sort it 
 {{rss>http://slashdot.org/index.rss 5 author date 1h }}
 
 
-===== Control Macros =====
+## Control Macros 
 
 Some syntax influences how DokuWiki renders a page without creating any output it self. The following control macros are availble:
 
-^ Macro           ^ Description |
+| Macro           | Description |
+|:----------------------|:------------|
 | %%~~NOTOC~~%%   | If this macro is found on the page, no table of contents will be created |
 | %%~~NOCACHE~~%% | DokuWiki caches all output by default. Sometimes this might not be wanted (eg. when the %%<php>%% syntax above is used), adding this macro will force DokuWiki to rerender a page on every call |
 
-===== Syntax Plugins =====
+## Syntax Plugins 
 
-DokuWiki's syntax can be extended by [[doku>plugins|Plugins]]. How the installed plugins are used is described on their appropriate description pages. The following syntax plugins are available in this particular DokuWiki installation:
+DokuWiki's syntax can be extended by [[Plugins|https://www.dokuwiki.org/plugins]]. How the installed plugins are used is described on their appropriate description pages. The following syntax plugins are available in this particular DokuWiki installation:
 
 ~~INFO:syntaxplugins~~
