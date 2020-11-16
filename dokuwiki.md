@@ -11,7 +11,7 @@ DokuWiki is available at http://download.dokuwiki.org/
 
 ## Read More 
 
-All documentation and additional information besides the [[syntax|syntax description]] is maintained in the DokuWiki at [[www.dokuwiki.org|https://www.dokuwiki.org/dokuwiki]].
+All documentation and additional information besides the [[syntax|https://github.com/gaou/g-language/wiki/syntax]] is maintained in the DokuWiki at [[www.dokuwiki.org|https://www.dokuwiki.org/dokuwiki]].
 
 **About DokuWiki**
 
@@ -19,7 +19,8 @@ All documentation and additional information besides the [[syntax|syntax descrip
   * [[Happy Users|https://www.dokuwiki.org/dokuinstall]]
   * [[Who wrote about it|https://www.dokuwiki.org/press]]
   * [[What Bloggers think|https://www.dokuwiki.org/blogroll]]
-  * [[Compare it with other wiki software|http://www.wikimatrix.org/show/DokuWiki]]
+  * [[Compare it with other wiki software|http://www.wikimatrix.org/show/DokuWiki]]  
+
 **Installing DokuWiki**
 
   * [[System Requirements|https://www.dokuwiki.org/requirements]]
