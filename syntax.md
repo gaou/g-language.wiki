@@ -431,7 +431,7 @@ Those blocks were created by this source:
 
 ### Syntax Highlighting 
 
-[[DokuWikihttps://github.com/gaou/g-language/wiki/dokuwiki]] can highlight sourcecode, which makes it easier to read. It uses the [[GeSHi|http://qbnz.com/highlighter/]] Generic Syntax Highlighter -- so any language supported by GeSHi is supported. The syntax uses the same code and file blocks described in the previous section, but this time the name of the language syntax to be highlighted is included inside the tag, e.g. ''<nowiki><code java></nowiki>'' or ''<nowiki><file java></nowiki>''.
+[[DokuWiki|https://github.com/gaou/g-language/wiki/dokuwiki]] can highlight sourcecode, which makes it easier to read. It uses the [[GeSHi|http://qbnz.com/highlighter/]] Generic Syntax Highlighter -- so any language supported by GeSHi is supported. The syntax uses the same code and file blocks described in the previous section, but this time the name of the language syntax to be highlighted is included inside the tag, e.g. ''<nowiki><code java></nowiki>'' or ''<nowiki><file java></nowiki>''.
 
 ```
 /**
@@ -501,28 +501,30 @@ echo '</tr></table>';
 </PHP>
 ```
 
-<php>
+```
 echo 'The PHP version: ';
 echo phpversion();
 echo ' (inline HTML)';
-</php>
-<PHP>
+```
+
+```
 echo '<table class="inline"><tr><td>The same, but inside a block level element:</td>';
 echo '<td>'.phpversion().'</td>';
 echo '</tr></table>';
-</PHP>
+```
 
 **Please Note**: HTML and PHP embedding is disabled by default in the configuration. If disabled, the code is displayed instead of executed.
 
-===== RSS/ATOM Feed Aggregation =====
-[[DokuWiki]] can integrate data from external XML feeds. For parsing the XML feeds, [[http://simplepie.org/|SimplePie]] is used. All formats understood by SimplePie can be used in DokuWiki as well. You can influence the rendering by multiple additional space separated parameters:
+## RSS/ATOM Feed Aggregation 
+[[DokuWiki|https://github.com/gaou/g-language/wiki/dokuwiki]] can integrate data from external XML feeds. For parsing the XML feeds, [[http://simplepie.org/|SimplePie]] is used. All formats understood by SimplePie can be used in DokuWiki as well. You can influence the rendering by multiple additional space separated parameters:
 
-^ Parameter  ^ Description ^
+| Parameter  | Description |
+|:-----------|:------------|
 | any number | will be used as maximum number items to show, defaults to 8 |
 | reverse    | display the last items in the feed first |
 | author     | show item authors names |
 | date       | show item dates |
-| description| show the item description. If [[doku>config:htmlok|HTML]] is disabled all tags will be stripped |
+| description| show the item description. If [[HTML|https://www.dokuwiki.org/config%3Ahtmlok]] is disabled all tags will be stripped |
 | nosort     | do not sort the items in the feed |
 | //n//[dhm] | refresh period, where d=days, h=hours, m=minutes. (e.g. 12h = 12 hours). |
 
@@ -531,9 +533,9 @@ The refresh period defaults to 4 hours. Any value below 10 minutes will be treat
 By default the feed will be sorted by date, newest items first. You can sort it by oldest first using the ''reverse'' parameter, or display the feed as is with ''nosort''.
 
 **Example:**
-
+```
   {{rss>http://slashdot.org/index.rss 5 author date 1h }}
-
+```
 {{rss>http://slashdot.org/index.rss 5 author date 1h }}
 
 
