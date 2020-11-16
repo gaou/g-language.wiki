@@ -11,7 +11,7 @@ DokuWiki is available at http://download.dokuwiki.org/
 
 ## Read More 
 
-All documentation and additional information besides the [[syntax|syntax description]] is maintained in the DokuWiki at [[doku>|www.dokuwiki.org]].
+All documentation and additional information besides the [[syntax|syntax description]] is maintained in the DokuWiki at [[www.dokuwiki.org|https://www.dokuwiki.org/dokuwiki]].
 
 **About DokuWiki**
 
@@ -23,7 +23,7 @@ All documentation and additional information besides the [[syntax|syntax descrip
 **Installing DokuWiki**
 
   * [[System Requirements|https://www.dokuwiki.org/requirements]]
-  * [[http://download.dokuwiki.org/|Download DokuWiki]] :warning:
+  * [[Download DokuWiki|https://download.dokuwiki.org/]] :warning:
   * [[Change Log|https://www.dokuwiki.org/changes]]
   * [[How to install or upgrade|https://www.dokuwiki.org/Install]] :warning:
   * [[Configuration|https://www.dokuwiki.org/config]]
@@ -39,7 +39,7 @@ All documentation and additional information besides the [[syntax|syntax descrip
 **Customizing DokuWiki**
 
   * [[Tips and Tricks|https://www.dokuwiki.org/tips]]
-  * [[How to create and use templates|]]
+  * [[How to create and use templates|https://www.dokuwiki.org/Template]]
   * [[Installing plugins|https://www.dokuwiki.org/plugins]]
   * [[Development Resources|https://www.dokuwiki.org/development]]
 
@@ -56,7 +56,7 @@ All documentation and additional information besides the [[syntax|syntax descrip
 
 ## Copyright 
 
-2004-2015 (c) Andreas Gohr <andi@splitbrain.org>((Please do not contact me for help and support -- use the [[doku>mailinglist]] or [[http://forum.dokuwiki.org|forum]] instead)) and the DokuWiki Community
+2004-2015 (c) Andreas Gohr <andi@splitbrain.org>((Please do not contact me for help and support -- use the [[mailinglist|https://www.dokuwiki.org/mailinglist]] or [[forum|http://forum.dokuwiki.org]] instead)) and the DokuWiki Community
 
 The DokuWiki engine is licensed under [[GNU General Public License|http://www.gnu.org/licenses/gpl.html]] Version 2. If you use DokuWiki in your company, consider [[donating|https://www.dokuwiki.org/donate]] a few bucks ;-).
 
