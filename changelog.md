@@ -2,7 +2,7 @@
 
 ## v.1.8.x 
 
-[Optimization work in progress list](http://link.g-language.org/wiki/optimization)
+[Optimization work in progress list](https://github.com/gaou/g-language/wiki/optimization)
 
 ## v.1.9.2    in development 
   * added .gbff extension to be interpreted as GenBank format
