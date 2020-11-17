@@ -48,7 +48,7 @@ Complete API (Pdoc)
 
 # Benchmark comparison with Bioperl 
 
-Benchmark | [English](https://github.com/gaou/g-language/wiki/Benchmark-of-G-language-GAE)|  
+Benchmark |[English](https://github.com/gaou/g-language/wiki/Benchmark)|  
 |:------------------------------|-------------------------------:|
 
 # Architecture and Design 
