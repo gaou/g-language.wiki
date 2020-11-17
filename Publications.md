@@ -74,12 +74,12 @@
 
   * "A problem in multivariate analysis of codon usage data and a possible solution.", Suzuki H, Saito R, Tomita M, *FEBS Lett*, 2005, 579(28):6499-6504. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=16289058))
 
-  * "The 'weighted sum of relative entropy': a new index for synonymous codon usage bias.", Suzuki H, Saito R, Tomita M, //Gene//, 2004, 335:19-23. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=15194186))
+  * "The 'weighted sum of relative entropy': a new index for synonymous codon usage bias.", Suzuki H, Saito R, Tomita M, *Gene*, 2004, 335:19-23. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=15194186))
 
 #### Gene structures: 
 
-  * "On the Interplay of Gene Positioning and the Role of Rho- Independent Terminators in Escherichia coli", Yachie N, Arakawa K, Tomita M, //FEBS Letters//, 2006, 580(30):6909-6914.([PubMed](https://pubmed.ncbi.nlm.nih.gov/17156778/))
-  * "On dynamics of overlapping genes in bacterial genomes.", Fukuda Y, Nakayama Y, Tomita M, //Gene//, 2003, 323:181-187. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=14659892))
+  * "On the Interplay of Gene Positioning and the Role of Rho- Independent Terminators in Escherichia coli", Yachie N, Arakawa K, Tomita M, *FEBS Letters*, 2006, 580(30):6909-6914.([PubMed](https://pubmed.ncbi.nlm.nih.gov/17156778/))
+  * "On dynamics of overlapping genes in bacterial genomes.", Fukuda Y, Nakayama Y, Tomita M, *Gene*, 2003, 323:181-187. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?Db=pubmed&Cmd=ShowDetailView&TermToSearch=14659892))
 
 #### Genomics: 
 
