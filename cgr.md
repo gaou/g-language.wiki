@@ -187,4 +187,4 @@ See the [G-language System tutorial](http://link.g-language.org/wiki/introductio
 
 
 
- * [G-language REST API documentations](http://link.g-language.org/wiki/rest)
+ * [G-language REST API documentations](https://github.com/gaou/g-language/wiki/Rest)
