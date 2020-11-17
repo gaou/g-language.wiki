@@ -249,7 +249,7 @@ system(qq!
 (rRNA-tRNAのプロットが相関係数r=0.9を示している)。同様に、別の先行研究で指摘されていますように(http://www.pnas.org/content/101/9/3160/F2.expansion.html)、 CDS数とゲノムサイズにも強い正の相関が見られます(cds-sizeのプロットが相関係数r=1を示している)。
 # Example 5 - 遺伝子情報の統計解析 
 
-以下のスクリプトは、マイコプラズマ菌(Mycoplasma genitalium)の遺伝子についてさまざまな統計的な解析をおこなったものです。この解析には開始位置、コドンの3番目の塩基におけるGC組成、コドンの3番目の塩基におけるGC skew、遺伝子発現量を推定するcodon adaptation index (cai; http://www.ncbi.nlm.nih.gov/pubmed/3547335)、同義コドンの均一性を示す重み付けされた相対エントロピーの和(http://www.ncbi.nlm.nih.gov/pubmed/15194186) が含まれます。
+以下のスクリプトは、マイコプラズマ菌(Mycoplasma genitalium)の遺伝子についてさまざまな統計的な解析をおこなったものです。この解析には開始位置、コドンの3番目の塩基におけるGC組成、コドンの3番目の塩基におけるGC skew、遺伝子発現量を推定するcodon adaptation index (cai; http://www.ncbi.nlm.nih.gov/pubmed/3547335)、 同義コドンの均一性を示す重み付けされた相対エントロピーの和(http://www.ncbi.nlm.nih.gov/pubmed/15194186)  が含まれます。
 
 ```
   use G;
