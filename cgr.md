@@ -177,7 +177,7 @@ unix % G
 
 Follow the instructions of the above Perl API once you enter the G-language Shell. 
 
-See the [G-language System tutorial](http://link.g-language.org/wiki/introductiontog-languageenglish#g-language_shell).
+See the [G-language System tutorial](https://github.com/gaou/g-language/wiki/introductiontog-languageenglish#g-language_shell).
 
 ### API Documentations 
 
