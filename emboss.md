@@ -5,11 +5,11 @@ EMBOSS is "The European Molecular Biology Open Software Suite". EMBOSS is a free
 We here provide a REST service for this EMBOSS software suite as well as Keio Bioinformatics Web Services (KBWS) EMBASSY package.
 
   * EMBOSS Project home: http://emboss.sourceforge.net
-  * KBWS: http://www.g-language.org/kbws/
+  * KBWS: https://github.com/gaou/g-language/wiki/kbws
 
 Users of this service should also consult the original documentations of EMBOSS, and cite the following article.
 
-  * Rice P., Longden I., Bleasby A. (2000). EMBOSS: the European Molecular Biology Open Software Suite. //Trends Genet// **16**, 276-7. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/10827456/))
+  * Rice P., Longden I., Bleasby A. (2000). EMBOSS: the European Molecular Biology Open Software Suite. *Trends Genet* **16**, 276-7. ([PubMed](https://pubmed.ncbi.nlm.nih.gov/10827456/))
 
 ### Overview 
 ##### Base URL 
