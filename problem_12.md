@@ -1,5 +1,5 @@
 ## Practice 1-2 - Basic DNA sequence analysis (2) 
-**Refine previous program that enables to load whole genome sequence of //M. genitalium// and compare the compositional difference (bias).
+**Refine previous program that enables to load whole genome sequence of *M. genitalium* and compare the compositional difference (bias).
 
 Practices 1-1 and 1-2 are similar, and the major difference comes from the type of DNA sequence format. In Problem 1-1 data are already prepared by cutting and pasting target sequence from data, but in Practice 1-2, users need to acquire the DNA sequence from genome data format which includes annotations and other information. If the DNA sequence is parsed out, counting can be done in the same way as done in 1-1.
 
@@ -82,7 +82,7 @@ If users are to count adenine for instance then the script should look like this
 ```
   $percent=($A/length($seq))*100;
 ```
-length() function returns the length of a variable. If the variable was a string then it returns the number of characters so that length() function for $seq returns number of nucleotide in //M. genitalium//.
+length() function returns the length of a variable. If the variable was a string then it returns the number of characters so that length() function for $seq returns number of nucleotide in *M. genitalium*.
 
 ### 2.2 Output of decimals 
 
