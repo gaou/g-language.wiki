@@ -100,7 +100,7 @@ For example, for **Mycoplasma genitalium// genome (RefSeq: NC_000908),
   * [[http://rest.g-language.org/NC_000908/cgr/]]
   * [[http://rest.g-language.org/NC_000908/kmer_table/]]
 
-You can simply change the genome ID for other species. For example, for //Carsonella ruddii// (RefSeq: NC_008512),
+You can simply change the genome ID for other species. For example, for *Carsonella ruddii* (RefSeq: NC_008512),
   * [[http://rest.g-language.org/NC_008512/cgr/]]
   * [[http://rest.g-language.org/NC_008512/kmer_table/]]
 
