@@ -4,7 +4,7 @@ Cut out a piece of sequence from specific area of Mycoplasma genitalium whole ge
 
 ## 0.1 - Genome file 
 
-First obtain a flatfile for //M. genitalium// genome (~0.6 Mbp).
+First obtain a flatfile for *M. genitalium* genome (~0.6 Mbp).
 
 ```
 wget http://rest.g-language.org/togoWS/NC_000908
@@ -43,8 +43,8 @@ Write a program that counts all the number of each base from given specific area
 
 
 ## Practice 1-2 [Basic] 
-Refine previous program that enables to load whole genome sequence of //M. genitalium// and compare the compositional difference (bias).
+Refine previous program that enables to load whole genome sequence of *M. genitalium* and compare the compositional difference (bias).
 
 
 ## Practice 1-3 [Advanced] 
-Two-letter nucleotides are called dinucleotide and there are 16 types of nucleotides as a combination of four types of bases. In Practice 1-3, modify the previous program for dinucleotide frequency analysis. Check out the entire dinucleotide frequency pattern in the //Mycoplasma// genome and compare with the result for the Practice 1-2.
+Two-letter nucleotides are called dinucleotide and there are 16 types of nucleotides as a combination of four types of bases. In Practice 1-3, modify the previous program for dinucleotide frequency analysis. Check out the entire dinucleotide frequency pattern in the *Mycoplasma* genome and compare with the result for the Practice 1-2.
