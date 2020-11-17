@@ -139,7 +139,7 @@ Since this feature requires a lot of computational power, web service is limited
 ### Perl API 
 
 For usage through Perl API, firstly download and install G-language Genome Analysis Environment v.1.8.9 or above following the instructions in:
-http://www.g-language.org/wiki/software
+https://github.com/gaou/g-language/wiki/Software
 
 Then, create the following script:
 ```
@@ -167,7 +167,7 @@ See the API documentation for further details about the optional parameters.
 ### G-language Shell 
 
 For usage through G-language Shell, firstly download and install G-language Genome Analysis Environment v.1.8.9 or above following the instructions in:
-http://www.g-language.org/wiki/software
+https://github.com/gaou/g-language/wiki/Software
 
 Then, start the G-language Shell by typing **G** in your UNIX shell:
 
