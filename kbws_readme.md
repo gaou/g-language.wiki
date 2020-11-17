@@ -17,7 +17,7 @@ KBWS SOAP services, which are web APIs to access numerous bioinformatics
 web services under unified interface with SOAP 1.1.
 
 Detailed documentation about KBWS SOAP services are available at
-http://www.g-language.org/kbws/.
+https://github.com/gaou/g-language/wiki/kbws.
 ## Installation 
 
 #### REQUIREMENT 
