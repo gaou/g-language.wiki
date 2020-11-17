@@ -1,7 +1,7 @@
 # An introduction of G-language GAE 
 ## Step 0 - Install 
 
-Users can simply download G-language GAE package either from the KNOB Project (http://knob.sourceforge.jp/en/) or the project official page (http://www.g-language.org/wiki/). Follow README file for installing the package.
+Users can simply download G-language GAE package either from the KNOB Project (http://knob.sourceforge.jp/en/) or the project official page (https://github.com/gaou/g-language/wiki). Follow README file for installing the package.
 
 ## Step 1 - Start 
 
