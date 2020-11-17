@@ -1,5 +1,5 @@
 # KBWS EMBASSY package ver. 1.0.9 
-KEIO Bioinformatics Web Service (http://www.g-language.org/kbws/)
+KEIO Bioinformatics Web Service (https://github.com/gaou/g-language/wiki/kbws)
 
 ## Copyright 
 All rights reserved. Copyright (C) 2010 by OSHITA Kazuki.
