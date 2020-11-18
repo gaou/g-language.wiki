@@ -308,7 +308,7 @@ The mean distance (Dmean) between all pairs of genes can be used to measure the 
 
 ##### Synonymous codon usage evenness  
 
-Several measures have been used to estimate the degree of deviation from equal usage of synonymous codons, including [ENC (Effective Number of Codons), SCS (Scaled Chi-Square), CBI (Codon Bias Index), ICDI (Intrinsic Codon Deviation Index)](https://pubmed.ncbi.nlm.nih.gov/9732453/), and [Ew (weighted sum of relative entropy)](Ew (weighted sum of relative entropy)). Ew ranges from 0 (maximum bias) to 1 (no bias). Ew takes into account all three aspects of amino acid usage (i.e., the number of different amino acids, their relative frequency, and their codon degeneracy), and indeed is little affected by amino acid usage biases [(Suzuki H et al., 2004)](https://pubmed.ncbi.nlm.nih.gov/15194186/).
+Several measures have been used to estimate the degree of deviation from equal usage of synonymous codons, including [ENC (Effective Number of Codons), SCS (Scaled Chi-Square), CBI (Codon Bias Index), ICDI (Intrinsic Codon Deviation Index)](https://pubmed.ncbi.nlm.nih.gov/9732453/), and [Ew (weighted sum of relative entropy)](https://pubmed.ncbi.nlm.nih.gov/18350114/). Ew ranges from 0 (maximum bias) to 1 (no bias). Ew takes into account all three aspects of amino acid usage (i.e., the number of different amino acids, their relative frequency, and their codon degeneracy), and indeed is little affected by amino acid usage biases [(Suzuki H et al., 2004)](https://pubmed.ncbi.nlm.nih.gov/15194186/).
 
 For plasmid F (plasmidf), values of ENC, SCS, CBI, ICDI, and Ew for each gene are calculated by  
 
