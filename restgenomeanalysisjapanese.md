@@ -25,9 +25,10 @@ http://useG.jp/ecoli/gcwin
 ゲノムの領域毎にGC skew (C-G)/(C+G) を計算するには
 http://useG.jp/ecoli/gcskew
 と入力します。
-
+```
 手法のヘルプを見るには
   http://useG.jp/[method]
+```
 と入力します。
 
 例えば、関数 gcskew のヘルプを見るには
