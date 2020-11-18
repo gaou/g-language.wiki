@@ -320,7 +320,7 @@ For plasmid F (plasmidf), values of ENC, SCS, CBI, ICDI, and Ew for each gene ar
 
 
 ##### Predicting gene expression level =
-Various methods of predicting gene expression level from codon usage bias have been proposed, including [P2 index](https://pubmed.ncbi.nlm.nih.gov/3118331/), [Fop (Frequency of OPtimal codons)](https://pubmed.ncbi.nlm.nih.gov/3916708/), [CAI (Codon Adaptation Index)](CAI (Codon Adaptation Index)), [tAI (tRNA adaptation index)](https://pubmed.ncbi.nlm.nih.gov/15448185/), and [PHX (Predicted Highly eXpressed)](https://www.cmbl.uga.edu//software/PHX-PA-guide.htm).
+Various methods of predicting gene expression level from codon usage bias have been proposed, including [P2 index](https://pubmed.ncbi.nlm.nih.gov/3118331/), [Fop (Frequency of OPtimal codons)](https://pubmed.ncbi.nlm.nih.gov/3916708/), [CAI (Codon Adaptation Index)](https://pubmed.ncbi.nlm.nih.gov/18350114/), [tAI (tRNA adaptation index)](https://pubmed.ncbi.nlm.nih.gov/15448185/), and [PHX (Predicted Highly eXpressed)](https://www.cmbl.uga.edu//software/PHX-PA-guide.htm).
 
 For *E.coli* (ecoli), P2, Fop, CAI, tAI, and PHX are implemented by
   * http://rest.g-language.org/ecoli/P2
