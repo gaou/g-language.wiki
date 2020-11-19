@@ -268,7 +268,7 @@ http://rest.g-language.org/plasmidf/find_iteron
 
 
 # 塩基組成の解析 
-##### ゲノム領域毎のG+C含量の解析 ==
+##### ゲノム領域毎のG+C含量の解析 
 ゲノムのG+C含量 (G+C)/(A+T+G+C) は、様々な因子（ゲノムサイズ、酸素要求性、窒素利用能、生育温度、自由生活性か否か等）と相関を示します [(Hildebrand F et al., 2010)](https://pubmed.ncbi.nlm.nih.gov/20838593/)。ゲノム内のG+C含量の変動は、外来性遺伝子クラスター (genomic islands) の検出に利用されています [(Karlin S., 2001)](https://pubmed.ncbi.nlm.nih.gov/11435108/)。
 
 Mycoplasma genitalium (mgen) ゲノムで領域毎にG+C含量を計算するには
