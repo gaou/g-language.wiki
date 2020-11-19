@@ -3,7 +3,7 @@
   * [[Software |Software / Download]]
       * [[changelog|Changelogs]]
       * [[Mailing Lists|https://github.com/gaou/g-language/wiki/Software#mailing-lists]]
-      * [[Development |software#development_web_site]]
+      * [[Development |https://github.com/gaou/g-language/wiki/Software#development-web-site]]
       * [[Screenshots]]
   * [[Documentations|documents]]
       * [[AJAX Document Center|http://ws.g-language.org/gdoc/]]
