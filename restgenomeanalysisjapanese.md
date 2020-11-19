@@ -242,7 +242,7 @@ http://rest.g-language.org/ecoli/gcskew/cumulative=1
 と入力します。
 ゲノムの座標3.9(Mbp)と1.5(Mbp)は、累積GC skewが最大値と最小値をとり、DNA複製の開始点と終止点に対応しています。
 
-累積GC skewの明瞭さの程度を測る[GC Skew Index (GCSI)](http://www.iab.keio.ac.jp/jp/content/view/300/141/) を計算するには、
+累積GC skewの明瞭さの程度を測る[GC Skew Index (GCSI)](http://www.iab.keio.ac.jp/) を計算するには、
 http://rest.g-language.org/ecoli/gcsi
 と入力します。大腸菌ゲノムではGCSI = 0.09666を示します。
 
