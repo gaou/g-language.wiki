@@ -2,7 +2,7 @@
   * [[home|Home]]
   * [[Software |Software / Download]]
       * [[changelog|Changelogs]]
-      * [[Mailing Lists|software#mailing_lists]]
+      * [[Mailing Lists|https://github.com/gaou/g-language/wiki/Software#mailing-lists]]
       * [[Development |software#development_web_site]]
       * [[Screenshots]]
   * [[Documentations|documents]]
