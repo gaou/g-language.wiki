@@ -328,7 +328,7 @@ http://rest.g-language.org/mgen/aaui
 
 
 ##### アミノ酸使用データの多変量解析 
-タンパク質間のアミノ酸使用の変動要因を同定するために、多変量解析手法 (対応分析や主成分分析) が利用されています[(Lobry JR et al., 1994)](https://pubmed.ncbi.nlm.nih.gov/8065933/)[(Zavala A et al., 2002)](https://pubmed.ncbi.nlm.nih.gov/11965430/)。例えば、M.genitalium (mgen) でアミノ酸使用データの対応分析を実行するには　http://rest.g-language.org/mgen/codon_mva/method=coa/data=A0　と入力します。第1軸はgravy (平均疎水度) と高い相関（r = 0.8585）を示し、内在性膜タンパク質 (integral membrane protein) と他のタンパク質を分ける軸と解釈できます。
+タンパク質間のアミノ酸使用の変動要因を同定するために、多変量解析手法 (対応分析や主成分分析) が利用されています[(Lobry JR et al., 1994)](https://pubmed.ncbi.nlm.nih.gov/8065933/)[(Zavala A et al., 2002)](https://pubmed.ncbi.nlm.nih.gov/11965430/)。例えば、M.genitalium (mgen) でアミノ酸使用データの対応分析を実行するには　http://rest.g-language.org/mgen/codon_mva/method=coa/data=A0　 と入力します。第1軸はgravy (平均疎水度) と高い相関（r = 0.8585）を示し、内在性膜タンパク質 (integral membrane protein) と他のタンパク質を分ける軸と解釈できます。
 
 
 # コドン使用の解析 
