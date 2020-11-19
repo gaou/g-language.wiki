@@ -12,7 +12,7 @@
 | [SWISS-PROT at ExPASy](https://www.ncbi.nlm.nih.gov/protein)	|Protein sequence	| | | |
 | [PIR](http://www-nbrf.georgetown.edu/)	|Protein sequence	|http://pir.georgetown.edu/pirwww/aboutpir/publication.html|http://pir.georgetown.edu/pirwww/aboutpir/publication.html	| | |
 | [Protein Data Bank](http://www.rcsb.org/pdb/)	|Protein sequence	| | | |
-| [http://www.rcsb.org/pdb/](http://www-nbrf.georgetown.edu/pirwww/search/textresid.html)	|Post-translational modifications	|http://pir.georgetown.edu/pirwww/dbinfo/resid.html|http://pir.georgetown.edu/pirwww/dbinfo/resid.html	| | |
+| [RESID](http://www-nbrf.georgetown.edu/pirwww/search/textresid.html)	|Post-translational modifications	|http://pir.georgetown.edu/pirwww/dbinfo/resid.html|http://pir.georgetown.edu/pirwww/dbinfo/resid.html	| | |
 | [ENZYME](https://www.expasy.org/enzyme)	|Biochemical and biophysical information	| | | |
 | [BIND](https://www.ncbi.nlm.nih.gov/Structure/index.shtml)	|Biochemical and biophysical information	| | | |
 | [KEGG](https://www.genome.jp/kegg/)	|Biochemical pathways	| http://www.genome.ad.jp/kegg/kegg1.html	| | |
