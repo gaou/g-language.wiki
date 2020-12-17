@@ -82,7 +82,7 @@ See [Changelog](https://github.com/gaou/g-language/wiki/changelog) for details. 
 
   * 2008/02/14 AJAX Document Center 
  
-New AJAX Document Center is now available [here](http://www.g-language.org/gdoc/!).
+New AJAX Document Center is now available [here](https://rest.g-language.org/gdoc/).
 
   * 2008/02/14 v.1.8.1 released!  
 
