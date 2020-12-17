@@ -10,7 +10,7 @@ Introduction to G-language GAE      | [English](https://github.com/gaou/g-langua
 |:--------------------------------------|---------:|:--------:| 
 GCskew Basics	  | [English](https://github.com/gaou/g-language/wiki/tutorialgcskewenglish) | [Japanese](https://github.com/gaou/g-language/wiki/tutorialcodonusagejapanese)  |
 GCskew Advanced	  | [English](https://github.com/gaou/g-language/wiki/gcskewanalysisenglish) | [Japanese](https://github.com/gaou/g-language/wiki/gcskewodysseyjapanese)  |
-GCskew Developer's Guide	  | [English](https://github.com/gaou/g-language/wiki/gcskewodysseyenglish) | [Japanese](http://link.g-language.org/wiki/gcskewodysseyjapanese)  |
+GCskew Developer's Guide	  | [English](https://github.com/gaou/g-language/wiki/gcskewodysseyenglish) | [Japanese](https://github.com/gaou/g-language/wiki/gcskewodysseyjapanese)  |
 Codon usage	  | [English](https://github.com/gaou/g-language/wiki/tutorialcodonusageenglish) | [Japanese](https://github.com/gaou/g-language/wiki/tutorialcodonusagejapanese) |
 Bacteria analysis system	  | [English](https://github.com/gaou/g-language/wiki/bacteriaanalysissystemenglish) | [Japanese](https://github.com/gaou/g-language/wiki/bacteriaanalysissystemjapanese) |
 Learning Perl for genome analysis | [English](https://github.com/gaou/g-language/wiki/lerningperl)| [Japanese](http://web.sfc.keio.ac.jp/~gaou/wiki/wiki.cgi?page=%B8%A6%B5%E6%B4%D8%CF%A2%BB%F1%CE%C1)|
