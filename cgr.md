@@ -4,19 +4,6 @@
 This software is described in the following manuscript: 
 [Arakawa K, Oshita K, Tomita M, "A web server for interactive and zoomable Chaos Game Representation images", Source Code for Biology and Medicine, 2009, 4:6.](https://scfbm.biomedcentral.com/articles/10.1186/1751-0473-4-6)
 
-## Browser Compatibility 
-**Internet Explorer is NOT supported for Google Map view. Please use Safari or Firefox.**
-## Quick Demo 
-  * [Escherichia coli K12 genome](http://ws.g-language.org/db/cgr/NC_000913/)
-  * [Bacillus subtillis genome](http://ws.g-language.org/db/cgr/NC_000964/)
-  * [Synechococcus sp. genome](http://ws.g-language.org/db/cgr/NC_005070/)
-  * [Pyrococcus furiosus genome](http://ws.g-language.org/db/cgr/NC_003413/)
-  * [Mycoplasma genitalium genome](http://ws.g-language.org/db/cgr/NC_000908/)
-  * [Saccharomyces cerevisiae chromosome I](http://ws.g-language.org/db/cgr/NC_001133/)
-  * [Drosophila melanogaster chromosome 2R](http://ws.g-language.org/db/cgr/NT_033778/)
-  * [Homo sapiens chromosome 21](http://ws.g-language.org/db/cgr/NT_011512/)
-
-
 ## Overview 
 ### Chaos Game Representation 
 
