@@ -32,19 +32,10 @@
 
 # Related Projects
   * [Institute for Advanced Biosciences](http://www.iab.keio.ac.jp/en/)
-  * [GEM System](http://www.g-language.org/gem/models/static.cgi)
-  * [GenomeProjector](http://www.g-language.org/GenomeProjector)
-  * [PathwayProjector](http://www.g-language.org/PathwayProjector/)
-  * [Microarray Visualization System](http://www.g-language.org/data/marray/)
-  * [MEGU:Pathway Visualization System](http://megu.iab.keio.ac.jp)
-  * [Restauro-G:Reannotation System](http://restauro-g.iab.keio.ac.jp)
-  * [cDNA Analysis Package](http://www.g-language.org/data/cdna/)
-  * [SPLITS:tRNA search for Archaea](http://splits.iab.keio.ac.jp)
   * [E-Cell Simulation Environment](https://www.e-cell.org/)
-  * [E-Cell 3D](http://ecell3d.iab.keio.ac.jp/)
-  * [Bio::ECell (CPAN)](https://metacpan.org/release/GAOU/Bio-ECell-0.02)
   * [E.coli multi-omics database](http://ecoli.iab.keio.ac.jp/)
   * [Genomic compositional skews](http://www.g-language.org/data/oriter/)
+  * [Database of bacterial replication terminus](http://web.sfc.keio.ac.jp/~ciconia/Repter/home.html)
 
 
 
