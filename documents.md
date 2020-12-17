@@ -14,7 +14,6 @@ GCskew Developer's Guide	  | [English](https://github.com/gaou/g-language/wiki/g
 Codon usage	  | [English](https://github.com/gaou/g-language/wiki/tutorialcodonusageenglish) | [Japanese](https://github.com/gaou/g-language/wiki/tutorialcodonusagejapanese) |
 Bacteria analysis system	  | [English](https://github.com/gaou/g-language/wiki/bacteriaanalysissystemenglish) | [Japanese](https://github.com/gaou/g-language/wiki/bacteriaanalysissystemjapanese) |
 Learning Perl for genome analysis | [English](https://github.com/gaou/g-language/wiki/lerningperl)| [Japanese](http://web.sfc.keio.ac.jp/~gaou/wiki/wiki.cgi?page=%B8%A6%B5%E6%B4%D8%CF%A2%BB%F1%CE%C1)|
-Using BioMOBY with G-language GAE | [English](https://github.com/gaou/g-language/wiki/biomobyenglish) | [Japanese](https://github.com/gaou/g-language/wiki/biomobyjapanese)|
 Various Perl scripts	  | [English](https://github.com/gaou/g-language/wiki/variousperlscriptsenglish)  | [Japanese](https://github.com/gaou/g-language/wiki/variousperlscriptsjapanese) |
 REST Web Service for Genome Analysis | [English](https://github.com/gaou/g-language/wiki/restgenomeanalysisenglish) | [Japanese](https://github.com/gaou/g-language/wiki/restgenomeanalysisjapanese) |
 # Manual 
