@@ -52,13 +52,13 @@
 Kazuharu Arakawa, Ph.D. 
 
 G-language Project Leader
-Assistant Professor
+Associate Professor
 
 Institute for Advanced Biosciences
 Keio University
 
-252-8520 Japan
-Tel/Fax: +81-466-47-5099 
+997-0017 Japan
+Tel/Fax: +81-235-29-0800 
 <gaou@sfc.keio.ac.jp>
 
 
