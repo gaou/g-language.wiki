@@ -67,7 +67,7 @@ Benchmark |[English](https://github.com/gaou/g-language/wiki/Benchmark)|
 
 > This is the main article. Please cite this paper when you publish your research work using G-language System.
 
-  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, *Journal of Pesticide Science*, 2006, 31(3):282-288([PDF](http://www.jstage.jst.go.jp/article/jpestics/31/3/282/_pdf)).
+  * "G-language System as a platform for large-scale analysis of high-throughput omics data", Arakawa K, Tomita M, *Journal of Pesticide Science*, 2006, 31(3):282-288([PDF](https://www.jstage.jst.go.jp/article/jpestics/31/3/31_3_282/_pdf/-char/ja)).
 
 > This is a review describing G-language System and related software packages. Please also cite this article.
 
