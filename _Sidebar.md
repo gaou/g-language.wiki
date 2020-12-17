@@ -10,7 +10,6 @@
       * [G-language Cookbook](cookbook)
       * [Chaos Game Representation](https://github.com/gaou/g-language/wiki/cgr)
   * [G-language Bookmarklet](Bookmarklet)
-      * [Custom Bookmarklet Generator](http://www.g-language.org/cube/generator/)
   * [G-Links annotation aggregator service](G-Links)
   * [REST Web Service](Rest)
       * [REST Web Service for Restauro-G](http://www.g-language.org/wiki/restaurog)
