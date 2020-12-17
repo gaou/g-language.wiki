@@ -25,7 +25,7 @@ Rcmd API   | [English](http://www.g-language.org/documentation/1.7.2/SubOpt.html
 Messenger API	| [English](http://www.g-language.org/documentation/1.7.2/G/Messenger.html#SYNOPSIS)	|
 Analysis Methods API	| [English](http://www.g-language.org/data/gaou/doc/asimo/odyssey.pdf)	|
 GUI	| [English (PDF)](http://www.g-language.org/documentation/BAS.pdf)	 |
-GenomeProjector API| [English](http://www.g-language.org/GenomeProjector/wiki/Documents#development_api)     |
+
 # Complete API 
 Complete API (Pdoc)
 |:---------------------|
