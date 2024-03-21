@@ -2,18 +2,18 @@
 
 G-Links is a rapid data "broker" service that collects and adds related information to a given gene (or gene set).
 
-With the availability of numerous curated databases, researchers are nowadays able to efficiently utilize the multitude of biological data by integrating these resources by hyperlinks and cross references. A large proportion of bioinformatics research tasks, however, is comprised of labor-intensive tasks in fetching, parsing, and merging of these datasets and functional annotations from dispersed databases and web-based services. Therefore, data integration is one of the key challenges of bioinformatics. We here present G-Links, a gateway server for querying and retrieving gene annotation data. The system supports rapid querying with numerous gene IDs from multiple databases or nucleotide/amino acid sequences, by internally centralizing gene annotations based on UniProt entries. This system therefore first converts the query into UniProt ID by ID conversion or by sequence similarity search, and returns related annotations and cross references. Moreover, users are able to run external web-based tools based on the query gene. G-Links is implemented as a RESTful service, so users can easily access this tool from any web browser. This service and documentations are freely available at http://link.g-language.org/.
+With the availability of numerous curated databases, researchers are nowadays able to efficiently utilize the multitude of biological data by integrating these resources by hyperlinks and cross references. A large proportion of bioinformatics research tasks, however, is comprised of labor-intensive tasks in fetching, parsing, and merging of these datasets and functional annotations from dispersed databases and web-based services. Therefore, data integration is one of the key challenges of bioinformatics. We here present G-Links, a gateway server for querying and retrieving gene annotation data. The system supports rapid querying with numerous gene IDs from multiple databases or nucleotide/amino acid sequences, by internally centralizing gene annotations based on UniProt entries. This system therefore first converts the query into UniProt ID by ID conversion or by sequence similarity search, and returns related annotations and cross references. Moreover, users are able to run external web-based tools based on the query gene. G-Links is implemented as a RESTful service, so users can easily access this tool from any web browser. This service and documentations are freely available at https://link.g-language.org/.
 
 
 
 ##### Base URL 
-   * http://link.g-language.org/
+   * https://link.g-language.org/
 
 
 
 # Documentations 
-   * [Tutorial document (English) is available from here](http://www.g-language.org/data/cory/glinks_tutorial_en.pdf). (PDF, 10 pages)
-   * Tutorial document (Japanese) is available from [here](http://www.g-language.org/data/cory/glinks_tutorial_ja.pdf). (PDF, 12 pages)
+   * [Tutorial document (English) is available from here](https://www.g-language.org/data/cory/glinks_tutorial_en.pdf). (PDF, 10 pages)
+   * Tutorial document (Japanese) is available from [here](https://www.g-language.org/data/cory/glinks_tutorial_ja.pdf). (PDF, 12 pages)
 # Usage (Syntax) 
 **This section describes the G-Links URI syntax conventions: for usage examples, scroll below.** G-Link is provided by REST interface. Database cross-references information related as given gene ID or sequence (nucleotide or amino acid) can be accessed through HTTP GET/POST request using unique URI.
 
@@ -24,7 +24,7 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
 ![figure1](https://user-images.githubusercontent.com/1005880/96087438-cedcf000-0efe-11eb-8b37-d3ee7c576d5d.png)
 
 ## HTML output 
- HTML output example of BRCA1_HUMAN (UniProt ID of BRCA1 gene in humans). By default, access to G-Links with web browsers display the results in interactive HTML, with related image gallery implemented with CoverFlow (http://imageflow.finnrudolph.de/) on the top, followed by a large table of annotations and cross-references. 
+ HTML output example of BRCA1_HUMAN (UniProt ID of BRCA1 gene in humans). By default, access to G-Links with web browsers display the results in interactive HTML, with related image gallery implemented with CoverFlow (https://imageflow.finnrudolph.de/) on the top, followed by a large table of annotations and cross-references. 
 
 ![figure2](https://user-images.githubusercontent.com/1005880/96087802-68a49d00-0eff-11eb-8093-3a3314586439.png)
 
@@ -33,7 +33,7 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
 ##### Standard qualifiers 
   * GENE  
     * Sequence (nucleotide or amino acid)  
-    * Gene ID (Available ID list is [here](http://link.g-language.org/input_list))
+    * Gene ID (Available ID list is [here](https://link.g-language.org/input_list))
        * Note: NCBI Entrez Gene ID needs to be specified as "GeneID:¥d", since G-Links considers IDs in numbers-only as taxonomy ID.   
     * NCBI tax ID (i.e. [9606](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9606))  
     * RefSeq Genome ID (i.e. NC_000913)  
@@ -48,17 +48,17 @@ URL Syntax of G-Links. G-Links is implemented as a RESTful service that can be q
     * slim (Tabular format without URL (URI)
   * /filter=[FILTER] (FILTER="DB_NAME:keyrowd" or "DB_NAME" or ":keyword")
     * Filtering genes by database name or keywords.
-      * <html><a href="http://link.g-language.org/NC_000913/filter=GeneID">http://link.g-language.org/NC_000913/filter=GeneID</a></html> (Genes which has GeneID entry)
-      * <html><a href="http://link.g-language.org/NC_000913/filter=:transport">http://link.g-language.org/NC_000913/filter=:transport</a></html> (Genes which are relate with "transport")
-      * <html><a href="http://link.g-language.org/NC_000913/filter=GO_process:transport">http://link.g-language.org/NC_000913/filter=GO_process:transport</a></html> (Genes which has GO_process entries which are relate with transport)
+      * <html><a href="https://link.g-language.org/NC_000913/filter=GeneID">https://link.g-language.org/NC_000913/filter=GeneID</a></html> (Genes which has GeneID entry)
+      * <html><a href="https://link.g-language.org/NC_000913/filter=:transport">https://link.g-language.org/NC_000913/filter=:transport</a></html> (Genes which are relate with "transport")
+      * <html><a href="https://link.g-language.org/NC_000913/filter=GO_process:transport">https://link.g-language.org/NC_000913/filter=GO_process:transport</a></html> (Genes which has GO_process entries which are relate with transport)
     * This option is available with multiple-filter ("AND" filtering). Separater is "|".
-      * <html><a href="http://link.g-language.org/NC_000913/filter=GO_process|GOslim_function|KEGG_Brite:replication">http://link.g-language.org/NC_000913/filter=GO_process|GOslim_function|KEGG_Brite:replication</a></html>
+      * <html><a href="https://link.g-language.org/NC_000913/filter=GO_process|GOslim_function|KEGG_Brite:replication">https://link.g-language.org/NC_000913/filter=GO_process|GOslim_function|KEGG_Brite:replication</a></html>
   * /extract=[EXTRACTE]
     * Extract report items by DB or column name
-      * <html><a href="http://link.g-language.org/hsa:128/extract=Pfam">http://link.g-language.org/hsa:128/extract=Pfam</a></html> (convert KEGG Gene ID to Pram ID)
-      * <html><a href="http://link.g-language.org/NC_000913/extract=GO_process">http://link.g-language.org/NC_000913/extract=GO_process</a></html> (report only GO_process)
+      * <html><a href="https://link.g-language.org/hsa:128/extract=Pfam">https://link.g-language.org/hsa:128/extract=Pfam</a></html> (convert KEGG Gene ID to Pram ID)
+      * <html><a href="https://link.g-language.org/NC_000913/extract=GO_process">https://link.g-language.org/NC_000913/extract=GO_process</a></html> (report only GO_process)
     * This option is available with multiple-filter ("OR" filtering). Separater is "|".
-      * <html><a href="http://link.g-language.org/9606/filter=DISEASE|KEGG_Disease">http://link.g-language.org/9606/filter=DISEASE|KEGG_Disease</a></html> (report only DISEASE section and KEGG_Disease)
+      * <html><a href="https://link.g-language.org/9606/filter=DISEASE|KEGG_Disease">https://link.g-language.org/9606/filter=DISEASE|KEGG_Disease</a></html> (report only DISEASE section and KEGG_Disease)
   * /evalue=[E-VALUE THRESHOLD]
     * default: /evalue=1e-70
     * E-value threshold for similarity search by BLAT against Swiss-Prot
@@ -76,27 +76,27 @@ Overview of supported databases and web services in G-Links:
 ![table1](https://user-images.githubusercontent.com/1005880/96090665-85db6a80-0f03-11eb-8f59-c09e0700888b.png)
 
 Detailed list is as follows:
-  * INPUT  : http://link.g-language.org/input_list
-  * OUTPUT : http://link.g-language.org/output_list
+  * INPUT  : https://link.g-language.org/input_list
+  * OUTPUT : https://link.g-language.org/output_list
 ## Usage Examples 
 ### Query URLs 
 
-  * <html><a href="http://link.g-language.org/GeneID:947170">http://link.g-language.org/GeneID:947170</a></html>   
+  * <html><a href="https://link.g-language.org/GeneID:947170">https://link.g-language.org/GeneID:947170</a></html>   
    
     * Related information to GeneID:947170 as tabular format.
-  * <html><a href="http://link.g-language.org/eco:b2699/format=nt/extract=GOslim">http://link.g-language.org/eco:b2699/format=nt/extract=GOslim</a></html>
+  * <html><a href="https://link.g-language.org/eco:b2699/format=nt/extract=GOslim">https://link.g-language.org/eco:b2699/format=nt/extract=GOslim</a></html>
   
     * GO slim about eco:b2699 (KEGG Gene) as N-Triple format.
-  * <html><a href="http://link.g-language.org/MMQESATETISNSSMNQNGMSTLSSQLDAGSRDGRSSGDTSSEVSTVELLHLQQQQALQAARQLLLQQQTSGLKSPKSSDKQRPLQVPVSVAMMTPQVITPQQMQQILQQQVLSPQQLQALLQQQQAVMLQQQQLQEFYKKQQEQLHLQLLQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQHPGKQAKEQQQQQQQQQQLAAQQLVFQQQLLQMQQLQQQQHLLSLQ">http://link.g-language.org/MMQESATETISNSSMNQNGMSTLSSQLDAGSRDGRSSG...</a></html>  
+  * <html><a href="https://link.g-language.org/MMQESATETISNSSMNQNGMSTLSSQLDAGSRDGRSSGDTSSEVSTVELLHLQQQQALQAARQLLLQQQTSGLKSPKSSDKQRPLQVPVSVAMMTPQVITPQQMQQILQQQVLSPQQLQALLQQQQAVMLQQQQLQEFYKKQQEQLHLQLLQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQHPGKQAKEQQQQQQQQQQLAAQQLVFQQQLLQMQQLQQQQHLLSLQ">https://link.g-language.org/MMQESATETISNSSMNQNGMSTLSSQLDAGSRDGRSSG...</a></html>  
   
     * Information table about UniProt IDs which is reported by BLAT search about given AminoSeq against Swiss-Prot.
     
-  * <html><a href="http://link.g-language.org/9606/format=text/filter=:cancer|KEGG_Disease/extract=DISEASE|KEGG_Disease">http://link.g-language.org/9606/format=text/filter=:cancer|KEGG_Disease/extract=DISEASE|KEGG_Disease</a></html>  
+  * <html><a href="https://link.g-language.org/9606/format=text/filter=:cancer|KEGG_Disease/extract=DISEASE|KEGG_Disease">https://link.g-language.org/9606/format=text/filter=:cancer|KEGG_Disease/extract=DISEASE|KEGG_Disease</a></html>  
   
      * DISEASE information which is gene sets related to cancer  
 
 ## Sample Scripts 
-  * http://gist.github.com/cory-ko/4753253
+  * https://gist.github.com/cory-ko/4753253
     * Perl script to get related information to top-hit UniProt ID by BLAT search against Swiss-Prot.
 
   * https://gist.github.com/cory-ko/4753374
@@ -111,11 +111,11 @@ Detailed list is as follows:
 ## Example of programatic access 
 
 One of the strength of G-Links is its programmatic access. For example, GO slim classification of all genes of E.coli for GO:Process ontology can be retrieved from the following URL:
-  * http://link.g-language.org/NC_000913/extract=GOslim_process 
+  * https://link.g-language.org/NC_000913/extract=GOslim_process 
 This result is shown as a formatted HTML page when viewed in a browser, but when it is accessed from the command line or from programs, the result is automatically returned as TSV file. Using this, simple combination of UNIX commands can produce a classification summary of all genes in E.coli with GOslim:Process terms. Here is an example:
 
 ```
-$ curl -v http://link.g-language.org/NC_000913/extract=GOslim_process  |grep \# |cut -f 2,3 |grep GO: |sort |uniq -c |sort -rn
+$ curl -v https://link.g-language.org/NC_000913/extract=GOslim_process  |grep \# |cut -f 2,3 |grep GO: |sort |uniq -c |sort -rn
 ```
 
 Here, G-Links is accessed from the command line, producing the result to standard output via "curl -v", and the sections containing GO terms and its descriptions are extracted ("|grep \# |cut -f 2,3 |grep GO:). Then, the terms are sorted and counted ("|sort |uniq -c"), and printed in a descending order ("|sort -rn").
@@ -181,7 +181,7 @@ Following is the output of the above line of commands:
 If you have a specific set of genes, such as RECA_ECOLI,RUVB_ECOLI,LEXA_ECOLI,UMUD_ECOLI, that may be over represented in a microarray experiment, running the same routine with this list of genes can produce the Gene Ontology classification of these genes of interest.
 
 ```
-$ curl -v http://link.g-language.org/RECA_ECOLI,RUVB_ECOLI,LEXA_ECOLI,UMUD_ECOLI/extract=GOslim_process  |grep \# |cut -f 2,3 |grep GO: |sort |uniq -c |sort -rn
+$ curl -v https://link.g-language.org/RECA_ECOLI,RUVB_ECOLI,LEXA_ECOLI,UMUD_ECOLI/extract=GOslim_process  |grep \# |cut -f 2,3 |grep GO: |sort |uniq -c |sort -rn
 ```
 
 This will produce:
@@ -201,7 +201,7 @@ Now these values are readily used to test its enrichment by Fisher's exact test,
 If alternative classification is desirable, simply change the extracting term from GOslim_process to, for example, KEGG BRITE hierarchy.
 
 ```
-$ curl -v http://link.g-language.org/NC_000913/extract=KEGG_Brite  |grep \# |cut -f 2,3 |grep ko |sort |uniq -c |sort -rn
+$ curl -v https://link.g-language.org/NC_000913/extract=KEGG_Brite  |grep \# |cut -f 2,3 |grep ko |sort |uniq -c |sort -rn
 ```
 
 This will produce: 
@@ -391,10 +391,10 @@ G-Links database is updated once every six month. Next update is Feb 2016.
 
 # License 
   * Data and images from UniProt: [Creative Commons Attribution-NoDerivs](https://www.uniprot.org/help/license)
-  * Data and images from Coxpresdb: [Creative Commons Attribution 2.1](http://coxpresdb.jp/license.shtml)
+  * Data and images from Coxpresdb: [Creative Commons Attribution 2.1](https://coxpresdb.jp/license.shtml)
   * Data and images from PDB: [Free of all copyright restrictions](https://www.rcsb.org/pages/policies)
-  * Data and images from STRING API: [N.A. for individual items](http://string-db.org/help/index.jsp?topic=/org.string-db.docs/api.html)
+  * Data and images from STRING API: [N.A. for individual items](https://string-db.org/help/index.jsp?topic=/org.string-db.docs/api.html)
   * Data and images from KEGG: [Commercial users should obtain a license](https://www.kegg.jp/kegg/legal.html)
 
 # Reference 
-  * [Poster (BMB2012)](http://www.g-language.org/data/cory/glinks_poster.pdf)
+  * [Poster (BMB2012)](https://www.g-language.org/data/cory/glinks_poster.pdf)
