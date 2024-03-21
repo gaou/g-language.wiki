@@ -10,9 +10,9 @@
       * [G-language Cookbook](cookbook)
       * [Chaos Game Representation](https://github.com/gaou/g-language/wiki/cgr)
   * [G-language Bookmarklet](Bookmarklet)
-  * [G-Links annotation aggregator service](http://www.g-language.org/wiki/glinks)
+  * [G-Links annotation aggregator service](https://github.com/gaou/g-language/wiki/glinks)
   * [REST Web Service](Rest)
-      * [REST Web Service for Restauro-G](http://www.g-language.org/wiki/restaurog)
+      * [REST Web Service for Restauro-G](https://github.com/gaou/g-language/wiki/restaurog)
 
   * [SOAP Web Service](Soap)
   * G-language Maps
